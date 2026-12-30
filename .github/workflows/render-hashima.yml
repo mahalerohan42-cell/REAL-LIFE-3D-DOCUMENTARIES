@@ -1,0 +1,159 @@
+name: Render Hashima Island Documentary (Parallel Cloud)
+
+on:
+  workflow_dispatch:
+    inputs:
+      quality:
+        description: Render quality
+        required: true
+        default: full-1080p
+        type: choice
+        options:
+          - full-1080p
+          - draft-540p
+      source_run_id:
+        description: Optional existing run ID to re-assemble without re-rendering chunks
+        required: false
+        default: ''
+        type: string
+
+jobs:
+  # Renders all 10 frame chunks (390 frames = 13 seconds each) simultaneously in parallel.
+  # Skipped automatically when source_run_id is provided to repackage existing chunks.
+  render-chunk:
+    if: ${{ inputs.source_run_id == '' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install system OpenGL & ffmpeg tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg libgl1 libegl1 libxkbcommon0 libnss3 libgbm1
+
+      - name: Install npm dependencies
+        run: npm ci --legacy-peer-deps || npm install --legacy-peer-deps
+
+      - name: Render 13s chunk (${{ matrix.chunk }} / 9)
+        run: |
+          START=$(( ${{ matrix.chunk }} * 390 ))
+          END=$(( START + 389 ))
+          SCALE_FLAG=""
+          CRF_VAL="20"
+          if [ "${{ inputs.quality }}" = "draft-540p" ]; then
+            SCALE_FLAG="--scale=0.5"
+            CRF_VAL="26"
+          fi
+          mkdir -p out/hashima/chunks
+          echo "Rendering frames ${START}-${END}..."
+          npx remotion render src/hashima/index.ts Hashima-Full-Documentary \
+            "out/hashima/chunks/chunk-$(printf '%02d' ${{ matrix.chunk }}).mp4" \
+            --frames="${START}-${END}" \
+            --codec=h264 --pixel-format=yuv420p --crf="${CRF_VAL}" ${SCALE_FLAG} \
+            --concurrency=1 --muted
+
+      - name: Upload rendered chunk (uncompressed archive)
+        uses: actions/upload-artifact@v7
+        with:
+          name: hashima-chunk-${{ matrix.chunk }}
+          path: out/hashima/chunks/chunk-*.mp4
+          compression-level: 0
+          if-no-files-found: error
+          retention-days: 3
+
+  # Joins all 10 rendered chunks cleanly, verifies full playback, and uploads the raw MP4 directly (no ZIP)
+  assemble:
+    needs: render-chunk
+    if: always() && (needs.render-chunk.result == 'success' || needs.render-chunk.result == 'skipped')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      actions: read
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+
+      - name: Download all 10 rendered video chunks (current run)
+        if: ${{ inputs.source_run_id == '' }}
+        uses: actions/download-artifact@v8
+        with:
+          pattern: hashima-chunk-*
+          path: out/hashima/chunks
+          merge-multiple: true
+
+      - name: Download all 10 rendered video chunks (existing run)
+        if: ${{ inputs.source_run_id != '' }}
+        uses: actions/download-artifact@v8
+        with:
+          pattern: hashima-chunk-*
+          path: out/hashima/chunks
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          run-id: ${{ inputs.source_run_id }}
+
+      - name: Build 130s master soundtrack & assemble final MP4
+        run: |
+          if [ ! -f scripts/hashima/mix-audio.sh ]; then
+            echo "scripts/hashima/mix-audio.sh not found yet. Add Hashima narration and audio mix script before rendering."
+            exit 1
+          fi
+          bash scripts/hashima/mix-audio.sh
+          ls -lh out/hashima/chunks/
+          > out/hashima/concat.txt
+          for i in 00 01 02 03 04 05 06 07 08 09; do
+            CHUNK_FILE="$(pwd)/out/hashima/chunks/chunk-${i}.mp4"
+            test -s "$CHUNK_FILE" || { echo "Missing or empty chunk: $CHUNK_FILE"; exit 1; }
+            echo "file '${CHUNK_FILE}'" >> out/hashima/concat.txt
+          done
+          mkdir -p out/hashima/final
+          FINAL_MP4="out/hashima/final/hashima-island-the-forgotten-island-${{ inputs.quality }}.mp4"
+          ffmpeg -y -f concat -safe 0 -i out/hashima/concat.txt \
+            -i public/hashima/audio/master-mix.wav \
+            -map 0:v:0 -map 1:a:0 \
+            -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart \
+            "$FINAL_MP4" -loglevel error
+          echo "FINAL_MP4=${FINAL_MP4}" >> "$GITHUB_ENV"
+
+      - name: Independently verify final MP4 integrity & metadata
+        run: |
+          test -s "$FINAL_MP4"
+          ls -lh "$FINAL_MP4"
+          sha256sum "$FINAL_MP4"
+          PROBE="$(ffprobe -v error -count_frames \
+            -show_entries format=format_name,duration,size,bit_rate \
+            -show_entries stream=index,codec_type,codec_name,width,height,pix_fmt,r_frame_rate,nb_read_frames,duration,sample_rate,channels \
+            -of default=noprint_wrappers=1 "$FINAL_MP4")"
+          echo "$PROBE"
+          echo "$PROBE" | grep -q "codec_name=h264"
+          echo "$PROBE" | grep -q "codec_name=aac"
+          echo "$PROBE" | grep -q "nb_read_frames=3900"
+          echo "Running full frame-by-frame decode check..."
+          ffmpeg -hide_banner -v error -i "$FINAL_MP4" -f null -
+          echo "MP4 verification passed (3900 frames, H.264 + AAC, zero decode errors)."
+
+      - name: Upload final Hashima Island documentary MP4 directly (no ZIP)
+        uses: actions/upload-artifact@v7
+        with:
+          # When archive is false, GitHub uses the file's basename as the artifact name
+          path: ${{ env.FINAL_MP4 }}
+          archive: false
+          if-no-files-found: error
+          retention-days: 30
