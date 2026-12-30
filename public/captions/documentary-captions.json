@@ -1,0 +1,1892 @@
+[
+  {
+    "text": " High",
+    "startMs": 0,
+    "endMs": 340,
+    "timestampMs": 170,
+    "confidence": 0.095
+  },
+  {
+    "text": " above",
+    "startMs": 340,
+    "endMs": 640,
+    "timestampMs": 490,
+    "confidence": 0.12
+  },
+  {
+    "text": " the",
+    "startMs": 640,
+    "endMs": 920,
+    "timestampMs": 780,
+    "confidence": 0.964
+  },
+  {
+    "text": " cloud",
+    "startMs": 920,
+    "endMs": 1200,
+    "timestampMs": 1060,
+    "confidence": 0.77
+  },
+  {
+    "text": " line",
+    "startMs": 1200,
+    "endMs": 1660,
+    "timestampMs": 1430,
+    "confidence": 0.873
+  },
+  {
+    "text": " at",
+    "startMs": 1660,
+    "endMs": 2780,
+    "timestampMs": 2220,
+    "confidence": 0.632
+  },
+  {
+    "text": " 4",
+    "startMs": 2780,
+    "endMs": 2980,
+    "timestampMs": 2880,
+    "confidence": 0.912
+  },
+  {
+    "text": " ,120",
+    "startMs": 2980,
+    "endMs": 4140,
+    "timestampMs": 3560,
+    "confidence": 0.547
+  },
+  {
+    "text": " meters",
+    "startMs": 4140,
+    "endMs": 5120,
+    "timestampMs": 4630,
+    "confidence": 0.794
+  },
+  {
+    "text": " Wind",
+    "startMs": 5120,
+    "endMs": 5780,
+    "timestampMs": 5450,
+    "confidence": 0.025
+  },
+  {
+    "text": " carrying",
+    "startMs": 5780,
+    "endMs": 6200,
+    "timestampMs": 5990,
+    "confidence": 0.287
+  },
+  {
+    "text": " stories",
+    "startMs": 6200,
+    "endMs": 6660,
+    "timestampMs": 6430,
+    "confidence": 0.404
+  },
+  {
+    "text": " few",
+    "startMs": 6660,
+    "endMs": 7040,
+    "timestampMs": 6850,
+    "confidence": 0.697
+  },
+  {
+    "text": " people",
+    "startMs": 7040,
+    "endMs": 7360,
+    "timestampMs": 7200,
+    "confidence": 0.997
+  },
+  {
+    "text": " ever",
+    "startMs": 7360,
+    "endMs": 7740,
+    "timestampMs": 7550,
+    "confidence": 0.875
+  },
+  {
+    "text": " hear",
+    "startMs": 7740,
+    "endMs": 8500,
+    "timestampMs": 8120,
+    "confidence": 0.499
+  },
+  {
+    "text": " This",
+    "startMs": 8500,
+    "endMs": 8780,
+    "timestampMs": 8640,
+    "confidence": 0.369
+  },
+  {
+    "text": " mountain",
+    "startMs": 8780,
+    "endMs": 9180,
+    "timestampMs": 8980,
+    "confidence": 0.977
+  },
+  {
+    "text": " -rigam",
+    "startMs": 9180,
+    "endMs": 9600,
+    "timestampMs": 9390,
+    "confidence": 0.154
+  },
+  {
+    "text": " -servatory",
+    "startMs": 9600,
+    "endMs": 10200,
+    "timestampMs": 9900,
+    "confidence": 0.675
+  },
+  {
+    "text": " watch",
+    "startMs": 10200,
+    "endMs": 10560,
+    "timestampMs": 10380,
+    "confidence": 0.424
+  },
+  {
+    "text": " is",
+    "startMs": 10560,
+    "endMs": 10820,
+    "timestampMs": 10690,
+    "confidence": 0.954
+  },
+  {
+    "text": " the",
+    "startMs": 10820,
+    "endMs": 10960,
+    "timestampMs": 10890,
+    "confidence": 0.497
+  },
+  {
+    "text": " sky",
+    "startMs": 10960,
+    "endMs": 11200,
+    "timestampMs": 11080,
+    "confidence": 0.911
+  },
+  {
+    "text": " hour",
+    "startMs": 11200,
+    "endMs": 11520,
+    "timestampMs": 11360,
+    "confidence": 0.966
+  },
+  {
+    "text": " after",
+    "startMs": 11520,
+    "endMs": 11900,
+    "timestampMs": 11710,
+    "confidence": 0.99
+  },
+  {
+    "text": " hour",
+    "startMs": 11900,
+    "endMs": 12400,
+    "timestampMs": 12150,
+    "confidence": 0.986
+  },
+  {
+    "text": " Recording",
+    "startMs": 12400,
+    "endMs": 12920,
+    "timestampMs": 12660,
+    "confidence": 0.334
+  },
+  {
+    "text": " invisible",
+    "startMs": 12920,
+    "endMs": 13540,
+    "timestampMs": 13230,
+    "confidence": 0.988
+  },
+  {
+    "text": " shifts",
+    "startMs": 13540,
+    "endMs": 14040,
+    "timestampMs": 13790,
+    "confidence": 0.965
+  },
+  {
+    "text": " in",
+    "startMs": 14040,
+    "endMs": 14400,
+    "timestampMs": 14220,
+    "confidence": 0.975
+  },
+  {
+    "text": " temperature,",
+    "startMs": 14400,
+    "endMs": 14880,
+    "timestampMs": 14640,
+    "confidence": 0.997
+  },
+  {
+    "text": " pressure,",
+    "startMs": 15360,
+    "endMs": 15820,
+    "timestampMs": 15590,
+    "confidence": 0.999
+  },
+  {
+    "text": " and",
+    "startMs": 16140,
+    "endMs": 16420,
+    "timestampMs": 16280,
+    "confidence": 0.969
+  },
+  {
+    "text": " high",
+    "startMs": 16420,
+    "endMs": 16600,
+    "timestampMs": 16510,
+    "confidence": 0.864
+  },
+  {
+    "text": " altitude",
+    "startMs": 16600,
+    "endMs": 16940,
+    "timestampMs": 16770,
+    "confidence": 0.935
+  },
+  {
+    "text": " airflow",
+    "startMs": 16940,
+    "endMs": 17820,
+    "timestampMs": 17380,
+    "confidence": 0.801
+  },
+  {
+    "text": " Every",
+    "startMs": 17820,
+    "endMs": 18440,
+    "timestampMs": 18130,
+    "confidence": 0.435
+  },
+  {
+    "text": " morning",
+    "startMs": 18440,
+    "endMs": 18800,
+    "timestampMs": 18620,
+    "confidence": 0.999
+  },
+  {
+    "text": " begins",
+    "startMs": 18800,
+    "endMs": 19320,
+    "timestampMs": 19060,
+    "confidence": 0.934
+  },
+  {
+    "text": " in",
+    "startMs": 19320,
+    "endMs": 19700,
+    "timestampMs": 19510,
+    "confidence": 0.955
+  },
+  {
+    "text": " silence",
+    "startMs": 19700,
+    "endMs": 19980,
+    "timestampMs": 19840,
+    "confidence": 0.991
+  },
+  {
+    "text": " before",
+    "startMs": 19980,
+    "endMs": 20360,
+    "timestampMs": 20170,
+    "confidence": 0.977
+  },
+  {
+    "text": " the",
+    "startMs": 20360,
+    "endMs": 20580,
+    "timestampMs": 20470,
+    "confidence": 0.95
+  },
+  {
+    "text": " instrument's",
+    "startMs": 20580,
+    "endMs": 21320,
+    "timestampMs": 20950,
+    "confidence": 0.496
+  },
+  {
+    "text": " wake",
+    "startMs": 21320,
+    "endMs": 22040,
+    "timestampMs": 21680,
+    "confidence": 0.826
+  },
+  {
+    "text": " At",
+    "startMs": 22040,
+    "endMs": 22680,
+    "timestampMs": 22360,
+    "confidence": 0.535
+  },
+  {
+    "text": " long,",
+    "startMs": 22680,
+    "endMs": 23180,
+    "timestampMs": 22930,
+    "confidence": 0.648
+  },
+  {
+    "text": " atmospheric",
+    "startMs": 23640,
+    "endMs": 23900,
+    "timestampMs": 23770,
+    "confidence": 0.991
+  },
+  {
+    "text": " scientist",
+    "startMs": 23900,
+    "endMs": 24580,
+    "timestampMs": 24240,
+    "confidence": 0.708
+  },
+  {
+    "text": " Dr.",
+    "startMs": 24580,
+    "endMs": 25080,
+    "timestampMs": 24830,
+    "confidence": 0.516
+  },
+  {
+    "text": " Myrao",
+    "startMs": 25360,
+    "endMs": 25780,
+    "timestampMs": 25570,
+    "confidence": 0.438
+  },
+  {
+    "text": " and",
+    "startMs": 25780,
+    "endMs": 26020,
+    "timestampMs": 25900,
+    "confidence": 0.879
+  },
+  {
+    "text": " Roma",
+    "startMs": 26020,
+    "endMs": 26320,
+    "timestampMs": 26170,
+    "confidence": 0.402
+  },
+  {
+    "text": " Exengineer",
+    "startMs": 26320,
+    "endMs": 27200,
+    "timestampMs": 26760,
+    "confidence": 0.31
+  },
+  {
+    "text": " -Rama",
+    "startMs": 27200,
+    "endMs": 27580,
+    "timestampMs": 27390,
+    "confidence": 0.109
+  },
+  {
+    "text": " and",
+    "startMs": 27580,
+    "endMs": 27960,
+    "timestampMs": 27770,
+    "confidence": 0.073
+  },
+  {
+    "text": " begin",
+    "startMs": 27960,
+    "endMs": 28380,
+    "timestampMs": 28170,
+    "confidence": 0.694
+  },
+  {
+    "text": " the",
+    "startMs": 28380,
+    "endMs": 28640,
+    "timestampMs": 28510,
+    "confidence": 0.561
+  },
+  {
+    "text": " long",
+    "startMs": 28640,
+    "endMs": 28780,
+    "timestampMs": 28710,
+    "confidence": 0.274
+  },
+  {
+    "text": " ascent",
+    "startMs": 28780,
+    "endMs": 29200,
+    "timestampMs": 28990,
+    "confidence": 0.711
+  },
+  {
+    "text": " along",
+    "startMs": 29200,
+    "endMs": 29640,
+    "timestampMs": 29420,
+    "confidence": 0.946
+  },
+  {
+    "text": " the",
+    "startMs": 29640,
+    "endMs": 29860,
+    "timestampMs": 29750,
+    "confidence": 0.966
+  },
+  {
+    "text": " glacier",
+    "startMs": 29860,
+    "endMs": 30240,
+    "timestampMs": 30050,
+    "confidence": 0.441
+  },
+  {
+    "text": " valley",
+    "startMs": 30240,
+    "endMs": 30600,
+    "timestampMs": 30420,
+    "confidence": 0.609
+  },
+  {
+    "text": " trail",
+    "startMs": 30600,
+    "endMs": 31340,
+    "timestampMs": 30970,
+    "confidence": 0.986
+  },
+  {
+    "text": " Carrying",
+    "startMs": 31340,
+    "endMs": 32040,
+    "timestampMs": 31690,
+    "confidence": 0.633
+  },
+  {
+    "text": " calibrated",
+    "startMs": 32040,
+    "endMs": 32540,
+    "timestampMs": 32290,
+    "confidence": 0.981
+  },
+  {
+    "text": " field",
+    "startMs": 32540,
+    "endMs": 33180,
+    "timestampMs": 32860,
+    "confidence": 0.902
+  },
+  {
+    "text": " sensors",
+    "startMs": 33180,
+    "endMs": 33640,
+    "timestampMs": 33410,
+    "confidence": 0.965
+  },
+  {
+    "text": " and",
+    "startMs": 33640,
+    "endMs": 34220,
+    "timestampMs": 33930,
+    "confidence": 0.917
+  },
+  {
+    "text": " portable",
+    "startMs": 34220,
+    "endMs": 34640,
+    "timestampMs": 34430,
+    "confidence": 0.49
+  },
+  {
+    "text": " telemetry",
+    "startMs": 34640,
+    "endMs": 35260,
+    "timestampMs": 34950,
+    "confidence": 0.966
+  },
+  {
+    "text": " packs",
+    "startMs": 35260,
+    "endMs": 35800,
+    "timestampMs": 35530,
+    "confidence": 0.981
+  },
+  {
+    "text": " Name",
+    "startMs": 35800,
+    "endMs": 36220,
+    "timestampMs": 36010,
+    "confidence": 0.041
+  },
+  {
+    "text": " walk",
+    "startMs": 36220,
+    "endMs": 36540,
+    "timestampMs": 36380,
+    "confidence": 0.803
+  },
+  {
+    "text": " past",
+    "startMs": 36540,
+    "endMs": 36960,
+    "timestampMs": 36750,
+    "confidence": 0.971
+  },
+  {
+    "text": " ancient",
+    "startMs": 36960,
+    "endMs": 37360,
+    "timestampMs": 37160,
+    "confidence": 0.992
+  },
+  {
+    "text": " pines",
+    "startMs": 37360,
+    "endMs": 37860,
+    "timestampMs": 37610,
+    "confidence": 0.743
+  },
+  {
+    "text": " and",
+    "startMs": 37860,
+    "endMs": 38400,
+    "timestampMs": 38130,
+    "confidence": 0.921
+  },
+  {
+    "text": " branded",
+    "startMs": 38400,
+    "endMs": 38700,
+    "timestampMs": 38550,
+    "confidence": 0.532
+  },
+  {
+    "text": " folders",
+    "startMs": 38700,
+    "endMs": 39300,
+    "timestampMs": 39000,
+    "confidence": 0.555
+  },
+  {
+    "text": " Checking",
+    "startMs": 39300,
+    "endMs": 39980,
+    "timestampMs": 39640,
+    "confidence": 0.379
+  },
+  {
+    "text": " every",
+    "startMs": 39980,
+    "endMs": 40520,
+    "timestampMs": 40250,
+    "confidence": 0.51
+  },
+  {
+    "text": " weather",
+    "startMs": 40520,
+    "endMs": 40800,
+    "timestampMs": 40660,
+    "confidence": 0.67
+  },
+  {
+    "text": " marker",
+    "startMs": 40800,
+    "endMs": 41200,
+    "timestampMs": 41000,
+    "confidence": 0.989
+  },
+  {
+    "text": " before",
+    "startMs": 41200,
+    "endMs": 41640,
+    "timestampMs": 41420,
+    "confidence": 0.987
+  },
+  {
+    "text": " afternoon",
+    "startMs": 41640,
+    "endMs": 42180,
+    "timestampMs": 41910,
+    "confidence": 0.983
+  },
+  {
+    "text": " storms",
+    "startMs": 42180,
+    "endMs": 42760,
+    "timestampMs": 42470,
+    "confidence": 0.971
+  },
+  {
+    "text": " build",
+    "startMs": 42760,
+    "endMs": 43120,
+    "timestampMs": 42940,
+    "confidence": 0.663
+  },
+  {
+    "text": " across",
+    "startMs": 43120,
+    "endMs": 43520,
+    "timestampMs": 43320,
+    "confidence": 0.979
+  },
+  {
+    "text": " the",
+    "startMs": 43520,
+    "endMs": 43740,
+    "timestampMs": 43630,
+    "confidence": 0.969
+  },
+  {
+    "text": " ridge",
+    "startMs": 43740,
+    "endMs": 44560,
+    "timestampMs": 44150,
+    "confidence": 0.911
+  },
+  {
+    "text": " When",
+    "startMs": 44560,
+    "endMs": 45120,
+    "timestampMs": 44840,
+    "confidence": 0.66
+  },
+  {
+    "text": " twilight",
+    "startMs": 45120,
+    "endMs": 45580,
+    "timestampMs": 45350,
+    "confidence": 0.99
+  },
+  {
+    "text": " sandals",
+    "startMs": 45580,
+    "endMs": 46140,
+    "timestampMs": 45860,
+    "confidence": 0.606
+  },
+  {
+    "text": " over",
+    "startMs": 46140,
+    "endMs": 46380,
+    "timestampMs": 46260,
+    "confidence": 0.953
+  },
+  {
+    "text": " mace",
+    "startMs": 46380,
+    "endMs": 46700,
+    "timestampMs": 46540,
+    "confidence": 0.527
+  },
+  {
+    "text": " can",
+    "startMs": 46700,
+    "endMs": 47100,
+    "timestampMs": 46900,
+    "confidence": 0.333
+  },
+  {
+    "text": " pelt",
+    "startMs": 47100,
+    "endMs": 47360,
+    "timestampMs": 47230,
+    "confidence": 0.447
+  },
+  {
+    "text": " a",
+    "startMs": 47360,
+    "endMs": 47860,
+    "timestampMs": 47610,
+    "confidence": 0.536
+  },
+  {
+    "text": " soft",
+    "startMs": 47860,
+    "endMs": 48280,
+    "timestampMs": 48070,
+    "confidence": 0.983
+  },
+  {
+    "text": " low",
+    "startMs": 48280,
+    "endMs": 48580,
+    "timestampMs": 48430,
+    "confidence": 0.472
+  },
+  {
+    "text": " rises",
+    "startMs": 48580,
+    "endMs": 48860,
+    "timestampMs": 48720,
+    "confidence": 0.657
+  },
+  {
+    "text": " from",
+    "startMs": 48860,
+    "endMs": 49260,
+    "timestampMs": 49060,
+    "confidence": 0.987
+  },
+  {
+    "text": " the",
+    "startMs": 49260,
+    "endMs": 49480,
+    "timestampMs": 49370,
+    "confidence": 0.994
+  },
+  {
+    "text": " research",
+    "startMs": 49480,
+    "endMs": 49880,
+    "timestampMs": 49680,
+    "confidence": 0.917
+  },
+  {
+    "text": " And",
+    "startMs": 49880,
+    "endMs": 50340,
+    "timestampMs": 50110,
+    "confidence": 0.137
+  },
+  {
+    "text": " swell",
+    "startMs": 50340,
+    "endMs": 50680,
+    "timestampMs": 50510,
+    "confidence": 0.202
+  },
+  {
+    "text": " a",
+    "startMs": 50680,
+    "endMs": 50880,
+    "timestampMs": 50780,
+    "confidence": 0.462
+  },
+  {
+    "text": " pulsing",
+    "startMs": 50880,
+    "endMs": 51320,
+    "timestampMs": 51100,
+    "confidence": 0.916
+  },
+  {
+    "text": " blue",
+    "startMs": 51320,
+    "endMs": 51600,
+    "timestampMs": 51460,
+    "confidence": 0.867
+  },
+  {
+    "text": " beacon",
+    "startMs": 51600,
+    "endMs": 52020,
+    "timestampMs": 51810,
+    "confidence": 0.293
+  },
+  {
+    "text": " suddenly",
+    "startMs": 52020,
+    "endMs": 52420,
+    "timestampMs": 52220,
+    "confidence": 0.958
+  },
+  {
+    "text": " illuminates",
+    "startMs": 52420,
+    "endMs": 53100,
+    "timestampMs": 52760,
+    "confidence": 0.863
+  },
+  {
+    "text": " the",
+    "startMs": 53100,
+    "endMs": 53400,
+    "timestampMs": 53250,
+    "confidence": 0.982
+  },
+  {
+    "text": " valley",
+    "startMs": 53400,
+    "endMs": 54040,
+    "timestampMs": 53720,
+    "confidence": 0.998
+  },
+  {
+    "text": " A",
+    "startMs": 54040,
+    "endMs": 54280,
+    "timestampMs": 54160,
+    "confidence": 0.151
+  },
+  {
+    "text": " faint",
+    "startMs": 54280,
+    "endMs": 54620,
+    "timestampMs": 54450,
+    "confidence": 0.491
+  },
+  {
+    "text": " repeating",
+    "startMs": 54620,
+    "endMs": 55060,
+    "timestampMs": 54840,
+    "confidence": 0.932
+  },
+  {
+    "text": " signal",
+    "startMs": 55060,
+    "endMs": 55580,
+    "timestampMs": 55320,
+    "confidence": 0.995
+  },
+  {
+    "text": " that",
+    "startMs": 55580,
+    "endMs": 55760,
+    "timestampMs": 55670,
+    "confidence": 0.515
+  },
+  {
+    "text": " arrived",
+    "startMs": 55760,
+    "endMs": 56120,
+    "timestampMs": 55940,
+    "confidence": 0.934
+  },
+  {
+    "text": " from",
+    "startMs": 56120,
+    "endMs": 56500,
+    "timestampMs": 56310,
+    "confidence": 0.887
+  },
+  {
+    "text": " a",
+    "startMs": 56500,
+    "endMs": 56700,
+    "timestampMs": 56600,
+    "confidence": 0.977
+  },
+  {
+    "text": " upper",
+    "startMs": 56700,
+    "endMs": 56900,
+    "timestampMs": 56800,
+    "confidence": 0.49
+  },
+  {
+    "text": " ridge",
+    "startMs": 56900,
+    "endMs": 57200,
+    "timestampMs": 57050,
+    "confidence": 0.324
+  },
+  {
+    "text": " sensor",
+    "startMs": 57200,
+    "endMs": 57660,
+    "timestampMs": 57430,
+    "confidence": 0.715
+  },
+  {
+    "text": " That",
+    "startMs": 57660,
+    "endMs": 57920,
+    "timestampMs": 57790,
+    "confidence": 0.046
+  },
+  {
+    "text": " went",
+    "startMs": 57920,
+    "endMs": 58200,
+    "timestampMs": 58060,
+    "confidence": 0.996
+  },
+  {
+    "text": " silent",
+    "startMs": 58200,
+    "endMs": 58640,
+    "timestampMs": 58420,
+    "confidence": 0.997
+  },
+  {
+    "text": " three",
+    "startMs": 58640,
+    "endMs": 59040,
+    "timestampMs": 58840,
+    "confidence": 0.578
+  },
+  {
+    "text": " weeks",
+    "startMs": 59040,
+    "endMs": 59420,
+    "timestampMs": 59230,
+    "confidence": 0.991
+  },
+  {
+    "text": " ago",
+    "startMs": 59420,
+    "endMs": 60100,
+    "timestampMs": 59760,
+    "confidence": 0.963
+  },
+  {
+    "text": " Mya",
+    "startMs": 60100,
+    "endMs": 60740,
+    "timestampMs": 60420,
+    "confidence": 0.31
+  },
+  {
+    "text": " -neo",
+    "startMs": 60740,
+    "endMs": 61000,
+    "timestampMs": 60870,
+    "confidence": 0.297
+  },
+  {
+    "text": " took",
+    "startMs": 61000,
+    "endMs": 61340,
+    "timestampMs": 61170,
+    "confidence": 0.395
+  },
+  {
+    "text": " mam",
+    "startMs": 61340,
+    "endMs": 61640,
+    "timestampMs": 61490,
+    "confidence": 0.492
+  },
+  {
+    "text": " in",
+    "startMs": 61640,
+    "endMs": 61820,
+    "timestampMs": 61730,
+    "confidence": 0.875
+  },
+  {
+    "text": " the",
+    "startMs": 61820,
+    "endMs": 62060,
+    "timestampMs": 61940,
+    "confidence": 0.955
+  },
+  {
+    "text": " incoming",
+    "startMs": 62060,
+    "endMs": 62460,
+    "timestampMs": 62260,
+    "confidence": 0.988
+  },
+  {
+    "text": " packet",
+    "startMs": 62460,
+    "endMs": 62940,
+    "timestampMs": 62700,
+    "confidence": 0.988
+  },
+  {
+    "text": " closely",
+    "startMs": 62940,
+    "endMs": 63600,
+    "timestampMs": 63270,
+    "confidence": 0.689
+  },
+  {
+    "text": " While",
+    "startMs": 63600,
+    "endMs": 64120,
+    "timestampMs": 63860,
+    "confidence": 0.78
+  },
+  {
+    "text": " our",
+    "startMs": 64120,
+    "endMs": 64380,
+    "timestampMs": 64250,
+    "confidence": 0.773
+  },
+  {
+    "text": " launches",
+    "startMs": 64380,
+    "endMs": 64820,
+    "timestampMs": 64600,
+    "confidence": 0.529
+  },
+  {
+    "text": " may",
+    "startMs": 64820,
+    "endMs": 65200,
+    "timestampMs": 65010,
+    "confidence": 0.117
+  },
+  {
+    "text": " autonomous",
+    "startMs": 65200,
+    "endMs": 65560,
+    "timestampMs": 65380,
+    "confidence": 0.607
+  },
+  {
+    "text": " survey",
+    "startMs": 65560,
+    "endMs": 66120,
+    "timestampMs": 65840,
+    "confidence": 0.837
+  },
+  {
+    "text": " grown",
+    "startMs": 66120,
+    "endMs": 66480,
+    "timestampMs": 66300,
+    "confidence": 0.424
+  },
+  {
+    "text": " to",
+    "startMs": 66480,
+    "endMs": 66700,
+    "timestampMs": 66590,
+    "confidence": 0.951
+  },
+  {
+    "text": " map",
+    "startMs": 66700,
+    "endMs": 66980,
+    "timestampMs": 66840,
+    "confidence": 0.891
+  },
+  {
+    "text": " the",
+    "startMs": 66980,
+    "endMs": 67180,
+    "timestampMs": 67080,
+    "confidence": 0.854
+  },
+  {
+    "text": " surrounding",
+    "startMs": 67180,
+    "endMs": 67600,
+    "timestampMs": 67390,
+    "confidence": 0.885
+  },
+  {
+    "text": " slopes",
+    "startMs": 67600,
+    "endMs": 68740,
+    "timestampMs": 68170,
+    "confidence": 0.937
+  },
+  {
+    "text": " My",
+    "startMs": 68740,
+    "endMs": 69340,
+    "timestampMs": 69040,
+    "confidence": 0.895
+  },
+  {
+    "text": " goal",
+    "startMs": 69340,
+    "endMs": 69600,
+    "timestampMs": 69470,
+    "confidence": 0.451
+  },
+  {
+    "text": " to",
+    "startMs": 69600,
+    "endMs": 69760,
+    "timestampMs": 69680,
+    "confidence": 0.948
+  },
+  {
+    "text": " now",
+    "startMs": 69760,
+    "endMs": 69920,
+    "timestampMs": 69840,
+    "confidence": 0.09
+  },
+  {
+    "text": " are",
+    "startMs": 69920,
+    "endMs": 70060,
+    "timestampMs": 69990,
+    "confidence": 0.266
+  },
+  {
+    "text": " at",
+    "startMs": 70060,
+    "endMs": 70220,
+    "timestampMs": 70140,
+    "confidence": 0.97
+  },
+  {
+    "text": " the",
+    "startMs": 70220,
+    "endMs": 70400,
+    "timestampMs": 70310,
+    "confidence": 0.967
+  },
+  {
+    "text": " coastal",
+    "startMs": 70400,
+    "endMs": 70780,
+    "timestampMs": 70590,
+    "confidence": 0.963
+  },
+  {
+    "text": " telemetry",
+    "startMs": 70780,
+    "endMs": 71340,
+    "timestampMs": 71060,
+    "confidence": 0.845
+  },
+  {
+    "text": " station",
+    "startMs": 71340,
+    "endMs": 72180,
+    "timestampMs": 71760,
+    "confidence": 0.994
+  },
+  {
+    "text": " Station",
+    "startMs": 72180,
+    "endMs": 72820,
+    "timestampMs": 72500,
+    "confidence": 0.839
+  },
+  {
+    "text": " director",
+    "startMs": 72820,
+    "endMs": 73240,
+    "timestampMs": 73030,
+    "confidence": 0.263
+  },
+  {
+    "text": " Captain",
+    "startMs": 73240,
+    "endMs": 73840,
+    "timestampMs": 73540,
+    "confidence": 0.501
+  },
+  {
+    "text": " Elena",
+    "startMs": 73840,
+    "endMs": 74240,
+    "timestampMs": 74040,
+    "confidence": 0.295
+  },
+  {
+    "text": " Parak",
+    "startMs": 74240,
+    "endMs": 74600,
+    "timestampMs": 74420,
+    "confidence": 0.425
+  },
+  {
+    "text": " joins",
+    "startMs": 74600,
+    "endMs": 75040,
+    "timestampMs": 74820,
+    "confidence": 0.746
+  },
+  {
+    "text": " the",
+    "startMs": 75040,
+    "endMs": 75340,
+    "timestampMs": 75190,
+    "confidence": 0.911
+  },
+  {
+    "text": " expedition",
+    "startMs": 75340,
+    "endMs": 75760,
+    "timestampMs": 75550,
+    "confidence": 0.973
+  },
+  {
+    "text": " team",
+    "startMs": 75760,
+    "endMs": 76280,
+    "timestampMs": 76020,
+    "confidence": 0.97
+  },
+  {
+    "text": " on",
+    "startMs": 76280,
+    "endMs": 76500,
+    "timestampMs": 76390,
+    "confidence": 0.976
+  },
+  {
+    "text": " the",
+    "startMs": 76500,
+    "endMs": 76660,
+    "timestampMs": 76580,
+    "confidence": 0.991
+  },
+  {
+    "text": " northern",
+    "startMs": 76660,
+    "endMs": 76900,
+    "timestampMs": 76780,
+    "confidence": 0.375
+  },
+  {
+    "text": " pier",
+    "startMs": 76900,
+    "endMs": 77580,
+    "timestampMs": 77240,
+    "confidence": 0.941
+  },
+  {
+    "text": " Together,",
+    "startMs": 77580,
+    "endMs": 78340,
+    "timestampMs": 77960,
+    "confidence": 0.813
+  },
+  {
+    "text": " may",
+    "startMs": 78720,
+    "endMs": 78860,
+    "timestampMs": 78790,
+    "confidence": 0.368
+  },
+  {
+    "text": " line",
+    "startMs": 78860,
+    "endMs": 79180,
+    "timestampMs": 79020,
+    "confidence": 0.315
+  },
+  {
+    "text": " the",
+    "startMs": 79180,
+    "endMs": 79320,
+    "timestampMs": 79250,
+    "confidence": 0.956
+  },
+  {
+    "text": " rotating",
+    "startMs": 79320,
+    "endMs": 79680,
+    "timestampMs": 79500,
+    "confidence": 0.997
+  },
+  {
+    "text": " radar",
+    "startMs": 79680,
+    "endMs": 80200,
+    "timestampMs": 79940,
+    "confidence": 0.968
+  },
+  {
+    "text": " dish",
+    "startMs": 80200,
+    "endMs": 80540,
+    "timestampMs": 80370,
+    "confidence": 0.376
+  },
+  {
+    "text": " toward",
+    "startMs": 80540,
+    "endMs": 80980,
+    "timestampMs": 80760,
+    "confidence": 0.589
+  },
+  {
+    "text": " the",
+    "startMs": 80980,
+    "endMs": 81200,
+    "timestampMs": 81090,
+    "confidence": 0.924
+  },
+  {
+    "text": " open",
+    "startMs": 81200,
+    "endMs": 81500,
+    "timestampMs": 81350,
+    "confidence": 0.875
+  },
+  {
+    "text": " sea",
+    "startMs": 81500,
+    "endMs": 81920,
+    "timestampMs": 81710,
+    "confidence": 0.983
+  },
+  {
+    "text": " And",
+    "startMs": 81920,
+    "endMs": 82160,
+    "timestampMs": 82040,
+    "confidence": 0.079
+  },
+  {
+    "text": " compare",
+    "startMs": 82160,
+    "endMs": 82580,
+    "timestampMs": 82370,
+    "confidence": 0.751
+  },
+  {
+    "text": " weeks",
+    "startMs": 82580,
+    "endMs": 82980,
+    "timestampMs": 82780,
+    "confidence": 0.456
+  },
+  {
+    "text": " on",
+    "startMs": 82980,
+    "endMs": 83260,
+    "timestampMs": 83120,
+    "confidence": 0.447
+  },
+  {
+    "text": " atmospheric",
+    "startMs": 83260,
+    "endMs": 83780,
+    "timestampMs": 83520,
+    "confidence": 0.997
+  },
+  {
+    "text": " measurements",
+    "startMs": 83780,
+    "endMs": 84520,
+    "timestampMs": 84150,
+    "confidence": 0.511
+  },
+  {
+    "text": " on",
+    "startMs": 84520,
+    "endMs": 84840,
+    "timestampMs": 84680,
+    "confidence": 0.943
+  },
+  {
+    "text": " the",
+    "startMs": 84840,
+    "endMs": 85020,
+    "timestampMs": 84930,
+    "confidence": 0.972
+  },
+  {
+    "text": " glowing",
+    "startMs": 85020,
+    "endMs": 85340,
+    "timestampMs": 85180,
+    "confidence": 0.602
+  },
+  {
+    "text": " console",
+    "startMs": 85340,
+    "endMs": 86080,
+    "timestampMs": 85710,
+    "confidence": 0.909
+  },
+  {
+    "text": " Every",
+    "startMs": 86080,
+    "endMs": 86800,
+    "timestampMs": 86440,
+    "confidence": 0.182
+  },
+  {
+    "text": " spike",
+    "startMs": 86800,
+    "endMs": 87140,
+    "timestampMs": 86970,
+    "confidence": 0.988
+  },
+  {
+    "text": " in",
+    "startMs": 87140,
+    "endMs": 87380,
+    "timestampMs": 87260,
+    "confidence": 0.989
+  },
+  {
+    "text": " the",
+    "startMs": 87380,
+    "endMs": 87560,
+    "timestampMs": 87470,
+    "confidence": 0.97
+  },
+  {
+    "text": " chart",
+    "startMs": 87560,
+    "endMs": 87780,
+    "timestampMs": 87670,
+    "confidence": 0.66
+  },
+  {
+    "text": " reveal",
+    "startMs": 87780,
+    "endMs": 88160,
+    "timestampMs": 87970,
+    "confidence": 0.786
+  },
+  {
+    "text": " that",
+    "startMs": 88160,
+    "endMs": 88480,
+    "timestampMs": 88320,
+    "confidence": 0.182
+  },
+  {
+    "text": " crisp",
+    "startMs": 88480,
+    "endMs": 88800,
+    "timestampMs": 88640,
+    "confidence": 0.83
+  },
+  {
+    "text": " new",
+    "startMs": 88800,
+    "endMs": 89120,
+    "timestampMs": 88960,
+    "confidence": 0.867
+  },
+  {
+    "text": " packet",
+    "startMs": 89120,
+    "endMs": 89460,
+    "timestampMs": 89290,
+    "confidence": 0.017
+  },
+  {
+    "text": " on",
+    "startMs": 89460,
+    "endMs": 89760,
+    "timestampMs": 89610,
+    "confidence": 0.56
+  },
+  {
+    "text": " thermal",
+    "startMs": 89760,
+    "endMs": 90100,
+    "timestampMs": 89930,
+    "confidence": 0.986
+  },
+  {
+    "text": " current",
+    "startMs": 90100,
+    "endMs": 90540,
+    "timestampMs": 90320,
+    "confidence": 0.809
+  },
+  {
+    "text": " slinking",
+    "startMs": 90540,
+    "endMs": 90980,
+    "timestampMs": 90760,
+    "confidence": 0.82
+  },
+  {
+    "text": " mountain",
+    "startMs": 90980,
+    "endMs": 91520,
+    "timestampMs": 91250,
+    "confidence": 0.799
+  },
+  {
+    "text": " peak",
+    "startMs": 91520,
+    "endMs": 91940,
+    "timestampMs": 91730,
+    "confidence": 0.9
+  },
+  {
+    "text": " storion",
+    "startMs": 91940,
+    "endMs": 92420,
+    "timestampMs": 92180,
+    "confidence": 0.288
+  },
+  {
+    "text": " winds",
+    "startMs": 92420,
+    "endMs": 93180,
+    "timestampMs": 92800,
+    "confidence": 0.781
+  },
+  {
+    "text": " As",
+    "startMs": 93180,
+    "endMs": 93960,
+    "timestampMs": 93570,
+    "confidence": 0.238
+  },
+  {
+    "text": " first",
+    "startMs": 93960,
+    "endMs": 94280,
+    "timestampMs": 94120,
+    "confidence": 0.922
+  },
+  {
+    "text": " light",
+    "startMs": 94280,
+    "endMs": 94660,
+    "timestampMs": 94470,
+    "confidence": 0.956
+  },
+  {
+    "text": " warms",
+    "startMs": 94660,
+    "endMs": 95120,
+    "timestampMs": 94890,
+    "confidence": 0.707
+  },
+  {
+    "text": " the",
+    "startMs": 95120,
+    "endMs": 95300,
+    "timestampMs": 95210,
+    "confidence": 0.468
+  },
+  {
+    "text": " eastern",
+    "startMs": 95300,
+    "endMs": 95640,
+    "timestampMs": 95470,
+    "confidence": 0.859
+  },
+  {
+    "text": " summit",
+    "startMs": 95640,
+    "endMs": 96060,
+    "timestampMs": 95850,
+    "confidence": 0.734
+  },
+  {
+    "text": " overlook",
+    "startMs": 96060,
+    "endMs": 96600,
+    "timestampMs": 96330,
+    "confidence": 0.96
+  },
+  {
+    "text": " The",
+    "startMs": 96600,
+    "endMs": 97180,
+    "timestampMs": 96890,
+    "confidence": 0.435
+  },
+  {
+    "text": " free",
+    "startMs": 97180,
+    "endMs": 97400,
+    "timestampMs": 97290,
+    "confidence": 0.774
+  },
+  {
+    "text": " researchers",
+    "startMs": 97400,
+    "endMs": 97860,
+    "timestampMs": 97630,
+    "confidence": 0.842
+  },
+  {
+    "text": " pause",
+    "startMs": 97860,
+    "endMs": 98320,
+    "timestampMs": 98090,
+    "confidence": 0.247
+  },
+  {
+    "text": " among",
+    "startMs": 98320,
+    "endMs": 98640,
+    "timestampMs": 98480,
+    "confidence": 0.653
+  },
+  {
+    "text": " the",
+    "startMs": 98640,
+    "endMs": 98840,
+    "timestampMs": 98740,
+    "confidence": 0.867
+  },
+  {
+    "text": " drifting",
+    "startMs": 98840,
+    "endMs": 99240,
+    "timestampMs": 99040,
+    "confidence": 0.904
+  },
+  {
+    "text": " clouds",
+    "startMs": 99240,
+    "endMs": 99740,
+    "timestampMs": 99490,
+    "confidence": 0.998
+  },
+  {
+    "text": " with",
+    "startMs": 99740,
+    "endMs": 99940,
+    "timestampMs": 99840,
+    "confidence": 0.48
+  },
+  {
+    "text": " a",
+    "startMs": 99940,
+    "endMs": 100240,
+    "timestampMs": 100090,
+    "confidence": 0.969
+  },
+  {
+    "text": " complete",
+    "startMs": 100240,
+    "endMs": 100540,
+    "timestampMs": 100390,
+    "confidence": 0.998
+  },
+  {
+    "text": " map",
+    "startMs": 100540,
+    "endMs": 100900,
+    "timestampMs": 100720,
+    "confidence": 0.998
+  },
+  {
+    "text": " on",
+    "startMs": 100900,
+    "endMs": 101120,
+    "timestampMs": 101010,
+    "confidence": 0.763
+  },
+  {
+    "text": " the",
+    "startMs": 101120,
+    "endMs": 101240,
+    "timestampMs": 101180,
+    "confidence": 0.992
+  },
+  {
+    "text": " living",
+    "startMs": 101240,
+    "endMs": 101500,
+    "timestampMs": 101370,
+    "confidence": 0.965
+  },
+  {
+    "text": " sky",
+    "startMs": 101500,
+    "endMs": 102180,
+    "timestampMs": 101840,
+    "confidence": 0.993
+  },
+  {
+    "text": " Real",
+    "startMs": 102180,
+    "endMs": 102740,
+    "timestampMs": 102460,
+    "confidence": 0.87
+  },
+  {
+    "text": " life",
+    "startMs": 102740,
+    "endMs": 103140,
+    "timestampMs": 102940,
+    "confidence": 0.813
+  },
+  {
+    "text": " 3D",
+    "startMs": 103140,
+    "endMs": 103700,
+    "timestampMs": 103420,
+    "confidence": 0.668
+  },
+  {
+    "text": " documentary's",
+    "startMs": 103700,
+    "endMs": 104640,
+    "timestampMs": 104170,
+    "confidence": 0.412
+  },
+  {
+    "text": " proves",
+    "startMs": 104640,
+    "endMs": 104980,
+    "timestampMs": 104810,
+    "confidence": 0.498
+  },
+  {
+    "text": " that",
+    "startMs": 104980,
+    "endMs": 105260,
+    "timestampMs": 105120,
+    "confidence": 0.809
+  },
+  {
+    "text": " ambitious",
+    "startMs": 105260,
+    "endMs": 105660,
+    "timestampMs": 105460,
+    "confidence": 0.96
+  },
+  {
+    "text": " storytelling",
+    "startMs": 105660,
+    "endMs": 106400,
+    "timestampMs": 106030,
+    "confidence": 0.847
+  },
+  {
+    "text": " does",
+    "startMs": 106400,
+    "endMs": 106800,
+    "timestampMs": 106600,
+    "confidence": 0.98
+  },
+  {
+    "text": " not",
+    "startMs": 106800,
+    "endMs": 107040,
+    "timestampMs": 106920,
+    "confidence": 0.988
+  },
+  {
+    "text": " require",
+    "startMs": 107040,
+    "endMs": 107440,
+    "timestampMs": 107240,
+    "confidence": 0.998
+  },
+  {
+    "text": " an",
+    "startMs": 107440,
+    "endMs": 107740,
+    "timestampMs": 107590,
+    "confidence": 0.904
+  },
+  {
+    "text": " expensive",
+    "startMs": 107740,
+    "endMs": 108220,
+    "timestampMs": 107980,
+    "confidence": 0.45
+  },
+  {
+    "text": " tool",
+    "startMs": 108220,
+    "endMs": 109000,
+    "timestampMs": 108610,
+    "confidence": 0.157
+  },
+  {
+    "text": " Even",
+    "startMs": 109000,
+    "endMs": 109660,
+    "timestampMs": 109330,
+    "confidence": 0.471
+  },
+  {
+    "text": " from",
+    "startMs": 109660,
+    "endMs": 109940,
+    "timestampMs": 109800,
+    "confidence": 0.989
+  },
+  {
+    "text": " a",
+    "startMs": 109940,
+    "endMs": 110120,
+    "timestampMs": 110030,
+    "confidence": 0.976
+  },
+  {
+    "text": " single",
+    "startMs": 110120,
+    "endMs": 110400,
+    "timestampMs": 110260,
+    "confidence": 0.97
+  },
+  {
+    "text": " android",
+    "startMs": 110400,
+    "endMs": 110820,
+    "timestampMs": 110610,
+    "confidence": 0.456
+  },
+  {
+    "text": " phone",
+    "startMs": 110820,
+    "endMs": 111520,
+    "timestampMs": 111170,
+    "confidence": 0.983
+  },
+  {
+    "text": " open",
+    "startMs": 111520,
+    "endMs": 111980,
+    "timestampMs": 111750,
+    "confidence": 0.127
+  },
+  {
+    "text": " source",
+    "startMs": 111980,
+    "endMs": 112340,
+    "timestampMs": 112160,
+    "confidence": 0.912
+  },
+  {
+    "text": " tools",
+    "startMs": 112340,
+    "endMs": 112740,
+    "timestampMs": 112540,
+    "confidence": 0.929
+  },
+  {
+    "text": " bring",
+    "startMs": 112740,
+    "endMs": 113080,
+    "timestampMs": 112910,
+    "confidence": 0.445
+  },
+  {
+    "text": " cinema",
+    "startMs": 113080,
+    "endMs": 113420,
+    "timestampMs": 113250,
+    "confidence": 0.255
+  },
+  {
+    "text": " directly",
+    "startMs": 113420,
+    "endMs": 113900,
+    "timestampMs": 113660,
+    "confidence": 0.053
+  },
+  {
+    "text": " to",
+    "startMs": 113900,
+    "endMs": 114160,
+    "timestampMs": 114030,
+    "confidence": 0.976
+  },
+  {
+    "text": " the",
+    "startMs": 114160,
+    "endMs": 114360,
+    "timestampMs": 114260,
+    "confidence": 0.876
+  },
+  {
+    "text": " cloud",
+    "startMs": 114360,
+    "endMs": 114720,
+    "timestampMs": 114540,
+    "confidence": 0.985
+  }
+]

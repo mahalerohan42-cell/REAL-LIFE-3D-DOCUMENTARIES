@@ -1,0 +1,76 @@
+name: Render 3D Documentary
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: What do you want to render?
+        required: true
+        default: test-scene
+        type: choice
+        options:
+          - test-scene
+          - scene-previews
+          - draft-full
+          - full-documentary
+      regenerate_audio:
+        description: Regenerate free SFX, narration, and Whisper captions first?
+        required: false
+        default: false
+        type: boolean
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install system tools (ffmpeg, espeak-ng, OpenGL)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg espeak-ng libgl1 libegl1 libxkbcommon0 libnss3 libgbm1
+
+      - name: Install npm dependencies
+        run: npm ci --legacy-peer-deps || npm install --legacy-peer-deps
+
+      - name: Regenerate audio & Whisper captions (optional)
+        if: ${{ inputs.regenerate_audio }}
+        run: |
+          python3 -m venv .venv
+          .venv/bin/pip install --quiet --upgrade pip faster-whisper
+          npm run audio:all
+
+      - name: Type-check TypeScript
+        run: npm run typecheck
+
+      - name: Render Test Scene (10s, 1080p, 30 FPS, H.264 MP4)
+        if: ${{ inputs.mode == 'test-scene' }}
+        run: npm run render:test
+
+      - name: Render Scene-by-Scene Preview PNGs
+        if: ${{ inputs.mode == 'scene-previews' }}
+        run: npm run preview:scenes
+
+      - name: Render Fast Draft of Full Documentary (540p)
+        if: ${{ inputs.mode == 'draft-full' }}
+        run: npm run render:draft
+
+      - name: Render Full 2m10s Documentary (1080p, 30 FPS, H.264 MP4)
+        if: ${{ inputs.mode == 'full-documentary' }}
+        run: npm run render:full
+
+      - name: Upload rendered files for download on your phone
+        uses: actions/upload-artifact@v4
+        with:
+          name: documentary-${{ inputs.mode }}
+          path: out/
+          retention-days: 14

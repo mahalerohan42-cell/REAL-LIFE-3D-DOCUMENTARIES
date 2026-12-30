@@ -1,0 +1,42 @@
+{
+  "name": "real-life-3d-documentaries",
+  "version": "1.0.0",
+  "description": "Cloud-based procedural 3D documentary video production pipeline built with Node.js, React, Remotion, Three.js, and Whisper.",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "sfx:generate": "node scripts/generate-sfx.mjs",
+    "narration:generate": "bash scripts/generate-narration.sh",
+    "captions:whisper": "bash scripts/run-whisper.sh",
+    "audio:all": "npm run sfx:generate && npm run narration:generate && npm run captions:whisper",
+    "preview:test": "remotion still src/index.ts Test-Scene out/previews/test-scene.png --frame=90",
+    "preview:scenes": "node scripts/render-previews.mjs",
+    "render:test": "remotion render src/index.ts Test-Scene out/test-scene.mp4 --codec=h264",
+    "render:scene1": "remotion render src/index.ts Scene-01-Intro out/scene-01-intro.mp4 --codec=h264",
+    "render:scene2": "remotion render src/index.ts Scene-02-Expedition out/scene-02-expedition.mp4 --codec=h264",
+    "render:scene3": "remotion render src/index.ts Scene-03-Discovery out/scene-03-discovery.mp4 --codec=h264",
+    "render:scene4": "remotion render src/index.ts Scene-04-Analysis out/scene-04-analysis.mp4 --codec=h264",
+    "render:scene5": "remotion render src/index.ts Scene-05-Conclusion out/scene-05-conclusion.mp4 --codec=h264",
+    "render:draft": "remotion render src/index.ts Full-Documentary out/documentary-draft.mp4 --codec=h264 --scale=0.5 --crf=28",
+    "render:full": "remotion render src/index.ts Full-Documentary out/real-life-3d-documentary.mp4 --codec=h264 --crf=20"
+  },
+  "dependencies": {
+    "@react-three/fiber": "9.8.2",
+    "@remotion/bundler": "4.0.552",
+    "@remotion/captions": "4.0.552",
+    "@remotion/cli": "4.0.552",
+    "@remotion/three": "4.0.552",
+    "react": "19.2.9",
+    "react-dom": "19.2.9",
+    "remotion": "4.0.552",
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@types/three": "^0.184.0",
+    "typescript": "^5.7.2"
+  }
+}

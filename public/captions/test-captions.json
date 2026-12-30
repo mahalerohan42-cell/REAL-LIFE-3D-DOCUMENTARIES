@@ -1,0 +1,135 @@
+[
+  {
+    "text": " Welcome",
+    "startMs": 0,
+    "endMs": 380,
+    "timestampMs": 190,
+    "confidence": 0.486
+  },
+  {
+    "text": " to",
+    "startMs": 380,
+    "endMs": 740,
+    "timestampMs": 560,
+    "confidence": 0.98
+  },
+  {
+    "text": " Real",
+    "startMs": 740,
+    "endMs": 940,
+    "timestampMs": 840,
+    "confidence": 0.803
+  },
+  {
+    "text": " Life",
+    "startMs": 940,
+    "endMs": 1260,
+    "timestampMs": 1100,
+    "confidence": 0.44
+  },
+  {
+    "text": " 3D",
+    "startMs": 1260,
+    "endMs": 1760,
+    "timestampMs": 1510,
+    "confidence": 0.904
+  },
+  {
+    "text": " Documentaries.",
+    "startMs": 1760,
+    "endMs": 2700,
+    "timestampMs": 2230,
+    "confidence": 0.786
+  },
+  {
+    "text": " This",
+    "startMs": 3120,
+    "endMs": 3200,
+    "timestampMs": 3160,
+    "confidence": 0.704
+  },
+  {
+    "text": " testing",
+    "startMs": 3200,
+    "endMs": 3760,
+    "timestampMs": 3480,
+    "confidence": 0.276
+  },
+  {
+    "text": " verify",
+    "startMs": 3760,
+    "endMs": 4140,
+    "timestampMs": 3950,
+    "confidence": 0.28
+  },
+  {
+    "text": " our",
+    "startMs": 4140,
+    "endMs": 4560,
+    "timestampMs": 4350,
+    "confidence": 0.905
+  },
+  {
+    "text": " 3D",
+    "startMs": 4560,
+    "endMs": 5080,
+    "timestampMs": 4820,
+    "confidence": 0.967
+  },
+  {
+    "text": " character,",
+    "startMs": 5080,
+    "endMs": 5460,
+    "timestampMs": 5270,
+    "confidence": 0.861
+  },
+  {
+    "text": " environment,",
+    "startMs": 5860,
+    "endMs": 6280,
+    "timestampMs": 6070,
+    "confidence": 0.954
+  },
+  {
+    "text": " camera",
+    "startMs": 6880,
+    "endMs": 7020,
+    "timestampMs": 6950,
+    "confidence": 0.869
+  },
+  {
+    "text": " motion,",
+    "startMs": 7020,
+    "endMs": 7560,
+    "timestampMs": 7290,
+    "confidence": 0.905
+  },
+  {
+    "text": " audio,",
+    "startMs": 7900,
+    "endMs": 8020,
+    "timestampMs": 7960,
+    "confidence": 0.919
+  },
+  {
+    "text": " and",
+    "startMs": 8480,
+    "endMs": 8620,
+    "timestampMs": 8550,
+    "confidence": 0.982
+  },
+  {
+    "text": " whisper",
+    "startMs": 8620,
+    "endMs": 8900,
+    "timestampMs": 8760,
+    "confidence": 0.988
+  },
+  {
+    "text": " captions.",
+    "startMs": 8900,
+    "endMs": 9540,
+    "timestampMs": 9220,
+    "confidence": 0.93
+  }
+]

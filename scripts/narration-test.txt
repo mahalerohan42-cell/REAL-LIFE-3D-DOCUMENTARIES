@@ -1,0 +1,1 @@
+Welcome to Real Life 3D Documentaries. This test scene verifies our 3D character, environment, camera motion, audio, and Whisper captions.
