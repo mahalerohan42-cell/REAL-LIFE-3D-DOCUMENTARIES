@@ -16,8 +16,8 @@ const SPEC = PRIPYAT_SCENES[2];
 
 const CAMERA: CameraKeyframe[] = [
   {time: 0, position: [-36, 12.5, 62], lookAt: [8, 19.5, -14], fov: 44},
-  {time: 4.5, position: [-28, 11.8, 56], lookAt: [6, 20.0, -14], fov: 43},
-  {time: 9, position: [-20, 11.2, 50], lookAt: [4, 20.5, -14], fov: 42},
+  {time: 3.75, position: [-28, 11.8, 56], lookAt: [6, 20.0, -14], fov: 43},
+  {time: 7.5, position: [-20, 11.2, 50], lookAt: [4, 20.5, -14], fov: 42},
 ];
 
 export const Scene03PowerPlant: React.FC<{standalone?: boolean}> = ({standalone = true}) => {

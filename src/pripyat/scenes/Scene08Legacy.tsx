@@ -17,8 +17,8 @@ const SPEC = PRIPYAT_SCENES[7];
 
 const CAMERA: CameraKeyframe[] = [
   {time: 0, position: [14, 5.2, 28], lookAt: [2, 8.8, -18], fov: 39},
-  {time: 15, position: [10, 7.6, 36], lookAt: [0, 9.5, -20], fov: 40},
-  {time: 31, position: [4, 11.4, 48], lookAt: [-2, 10.5, -22], fov: 42},
+  {time: 19.5, position: [10, 7.6, 36], lookAt: [0, 9.5, -20], fov: 40},
+  {time: 39.0, position: [4, 11.4, 48], lookAt: [-2, 10.5, -22], fov: 42},
 ];
 
 export const Scene08Legacy: React.FC<{standalone?: boolean}> = ({standalone = true}) => {
@@ -66,6 +66,6 @@ export const PripyatClosingTitle: React.FC = () => (
     title="Pripyat"
     subtitle="The City That Time Forgot • 1970 – Present"
     startSec={21.5}
-    durationSec={8.5}
+    durationSec={14.5}
   />
 );

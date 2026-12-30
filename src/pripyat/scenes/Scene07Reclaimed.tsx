@@ -19,8 +19,8 @@ const SPEC = PRIPYAT_SCENES[6];
 
 const CAMERA: CameraKeyframe[] = [
   {time: 0, position: [6.8, 2.8, 24], lookAt: [-1, 5.5, -16], fov: 39},
-  {time: 8.5, position: [2.2, 3.2, 17], lookAt: [-0.5, 5.8, -18], fov: 37},
-  {time: 17, position: [-2.8, 3.6, 12], lookAt: [1.5, 6.2, -22], fov: 36},
+  {time: 9.0, position: [2.2, 3.2, 17], lookAt: [-0.5, 5.8, -18], fov: 37},
+  {time: 18.0, position: [-2.8, 3.6, 12], lookAt: [1.5, 6.2, -22], fov: 36},
 ];
 
 export const Scene07Reclaimed: React.FC<{standalone?: boolean}> = ({standalone = true}) => {

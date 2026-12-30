@@ -18,8 +18,8 @@ const SPEC = PRIPYAT_SCENES[5];
 
 const CAMERA: CameraKeyframe[] = [
   {time: 0, position: [12, 3.2, 23], lookAt: [-2, 2.2, -6], fov: 38},
-  {time: 10.5, position: [8.5, 2.8, 17], lookAt: [-2, 2.0, -4], fov: 36},
-  {time: 21, position: [5.5, 2.5, 13], lookAt: [-2.5, 1.9, -2], fov: 35},
+  {time: 9.25, position: [8.5, 2.8, 17], lookAt: [-2, 2.0, -4], fov: 36},
+  {time: 18.5, position: [5.5, 2.5, 13], lookAt: [-2.5, 1.9, -2], fov: 35},
 ];
 
 export const Scene06Evacuation: React.FC<{standalone?: boolean}> = ({standalone = true}) => {

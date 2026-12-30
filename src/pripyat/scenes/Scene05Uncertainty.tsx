@@ -18,8 +18,8 @@ const SPEC = PRIPYAT_SCENES[4];
 
 const CAMERA: CameraKeyframe[] = [
   {time: 0, position: [11, 2.8, 19], lookAt: [-1, 3.8, -16], fov: 38},
-  {time: 4, position: [6.5, 2.6, 16], lookAt: [-1, 4.2, -18], fov: 37},
-  {time: 8, position: [3.2, 2.5, 14], lookAt: [-1, 4.6, -20], fov: 36},
+  {time: 4.0, position: [6.5, 2.6, 16], lookAt: [-1, 4.2, -18], fov: 37},
+  {time: 8.0, position: [3.2, 2.5, 14], lookAt: [-1, 4.6, -20], fov: 36},
 ];
 
 export const Scene05Uncertainty: React.FC<{standalone?: boolean}> = ({standalone = true}) => {

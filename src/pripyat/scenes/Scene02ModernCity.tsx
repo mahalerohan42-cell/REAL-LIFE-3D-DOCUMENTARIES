@@ -19,8 +19,8 @@ const SPEC = PRIPYAT_SCENES[1];
 
 const CAMERA: CameraKeyframe[] = [
   {time: 0, position: [14, 3.6, 26], lookAt: [0, 4.2, -16], fov: 39},
-  {time: 11, position: [6.5, 2.8, 19], lookAt: [-1, 3.8, -14], fov: 37},
-  {time: 22, position: [-2.5, 2.6, 15], lookAt: [-1, 3.4, -12], fov: 36},
+  {time: 9.75, position: [6.5, 2.8, 19], lookAt: [-1, 3.8, -14], fov: 37},
+  {time: 19.5, position: [-2.5, 2.6, 15], lookAt: [-1, 3.4, -12], fov: 36},
 ];
 
 export const Scene02ModernCity: React.FC<{standalone?: boolean}> = ({standalone = true}) => {

@@ -2,1618 +2,1618 @@
   {
     "text": " Imagine",
     "startMs": 0,
-    "endMs": 480,
-    "timestampMs": 240,
-    "confidence": 0.045
+    "endMs": 500,
+    "timestampMs": 250,
+    "confidence": 0.978
   },
   {
     "text": " waking",
-    "startMs": 480,
+    "startMs": 500,
     "endMs": 940,
-    "timestampMs": 710,
-    "confidence": 0.923
+    "timestampMs": 720,
+    "confidence": 0.996
   },
   {
     "text": " up",
     "startMs": 940,
-    "endMs": 1360,
-    "timestampMs": 1150,
-    "confidence": 0.985
-  },
-  {
-    "text": " in",
-    "startMs": 1360,
-    "endMs": 1520,
-    "timestampMs": 1440,
-    "confidence": 0.98
-  },
-  {
-    "text": " a",
-    "startMs": 1520,
-    "endMs": 1740,
-    "timestampMs": 1630,
-    "confidence": 0.86
-  },
-  {
-    "text": " city",
-    "startMs": 1740,
-    "endMs": 2100,
-    "timestampMs": 1920,
-    "confidence": 0.997
-  },
-  {
-    "text": " where",
-    "startMs": 2100,
-    "endMs": 2500,
-    "timestampMs": 2300,
-    "confidence": 0.876
-  },
-  {
-    "text": " everything",
-    "startMs": 2500,
-    "endMs": 2960,
-    "timestampMs": 2730,
+    "endMs": 1180,
+    "timestampMs": 1060,
     "confidence": 0.996
   },
   {
+    "text": " in",
+    "startMs": 1180,
+    "endMs": 1260,
+    "timestampMs": 1220,
+    "confidence": 0.999
+  },
+  {
+    "text": " a",
+    "startMs": 1260,
+    "endMs": 1480,
+    "timestampMs": 1370,
+    "confidence": 0.998
+  },
+  {
+    "text": " city",
+    "startMs": 1480,
+    "endMs": 1780,
+    "timestampMs": 1630,
+    "confidence": 0.998
+  },
+  {
+    "text": " where",
+    "startMs": 1780,
+    "endMs": 2200,
+    "timestampMs": 1990,
+    "confidence": 0.963
+  },
+  {
+    "text": " everything",
+    "startMs": 2200,
+    "endMs": 2600,
+    "timestampMs": 2400,
+    "confidence": 0.997
+  },
+  {
     "text": " seems",
-    "startMs": 2960,
-    "endMs": 3540,
-    "timestampMs": 3250,
-    "confidence": 0.99
+    "startMs": 2600,
+    "endMs": 3080,
+    "timestampMs": 2840,
+    "confidence": 0.998
   },
   {
     "text": " normal,",
-    "startMs": 3540,
-    "endMs": 4020,
-    "timestampMs": 3780,
+    "startMs": 3080,
+    "endMs": 3560,
+    "timestampMs": 3320,
     "confidence": 0.998
   },
   {
     "text": " but",
-    "startMs": 4440,
-    "endMs": 4520,
-    "timestampMs": 4480,
-    "confidence": 0.945
+    "startMs": 4020,
+    "endMs": 4240,
+    "timestampMs": 4130,
+    "confidence": 0.995
   },
   {
     "text": " within",
-    "startMs": 4520,
-    "endMs": 4920,
-    "timestampMs": 4720,
-    "confidence": 0.99
+    "startMs": 4240,
+    "endMs": 4600,
+    "timestampMs": 4420,
+    "confidence": 0.954
   },
   {
     "text": " hours",
-    "startMs": 4920,
-    "endMs": 5500,
-    "timestampMs": 5210,
-    "confidence": 0.987
+    "startMs": 4600,
+    "endMs": 5120,
+    "timestampMs": 4860,
+    "confidence": 0.992
   },
   {
     "text": " your",
-    "startMs": 5500,
-    "endMs": 5920,
-    "timestampMs": 5710,
-    "confidence": 0.704
+    "startMs": 5120,
+    "endMs": 5680,
+    "timestampMs": 5400,
+    "confidence": 0.609
   },
   {
     "text": " entire",
-    "startMs": 5920,
-    "endMs": 6280,
-    "timestampMs": 6100,
+    "startMs": 5680,
+    "endMs": 6140,
+    "timestampMs": 5910,
     "confidence": 0.999
   },
   {
     "text": " life",
-    "startMs": 6280,
-    "endMs": 6640,
-    "timestampMs": 6460,
-    "confidence": 1.0
+    "startMs": 6140,
+    "endMs": 6660,
+    "timestampMs": 6400,
+    "confidence": 0.999
   },
   {
     "text": " is",
-    "startMs": 6640,
+    "startMs": 6660,
     "endMs": 6880,
-    "timestampMs": 6760,
-    "confidence": 0.994
+    "timestampMs": 6770,
+    "confidence": 0.998
   },
   {
     "text": " about",
     "startMs": 6880,
-    "endMs": 7260,
-    "timestampMs": 7070,
-    "confidence": 0.996
+    "endMs": 7120,
+    "timestampMs": 7000,
+    "confidence": 0.999
   },
   {
     "text": " to",
-    "startMs": 7260,
-    "endMs": 7480,
-    "timestampMs": 7370,
-    "confidence": 0.993
+    "startMs": 7120,
+    "endMs": 7320,
+    "timestampMs": 7220,
+    "confidence": 0.999
   },
   {
     "text": " change.",
-    "startMs": 7480,
-    "endMs": 8260,
-    "timestampMs": 7870,
-    "confidence": 0.997
+    "startMs": 7320,
+    "endMs": 7880,
+    "timestampMs": 7600,
+    "confidence": 1.0
   },
   {
     "text": " This",
-    "startMs": 8820,
+    "startMs": 8880,
     "endMs": 8900,
-    "timestampMs": 8860,
-    "confidence": 0.98
+    "timestampMs": 8890,
+    "confidence": 0.973
   },
   {
     "text": " is",
     "startMs": 8900,
-    "endMs": 9260,
-    "timestampMs": 9080,
-    "confidence": 0.992
+    "endMs": 9360,
+    "timestampMs": 9130,
+    "confidence": 0.997
   },
   {
     "text": " Pripyat,",
-    "startMs": 9260,
-    "endMs": 9880,
-    "timestampMs": 9570,
-    "confidence": 0.548
+    "startMs": 9360,
+    "endMs": 9920,
+    "timestampMs": 9640,
+    "confidence": 0.888
   },
   {
-    "text": " Ukraine",
-    "startMs": 10040,
-    "endMs": 10640,
-    "timestampMs": 10340,
+    "text": " Ukraine.",
+    "startMs": 10140,
+    "endMs": 10560,
+    "timestampMs": 10350,
+    "confidence": 0.98
+  },
+  {
+    "text": " Built",
+    "startMs": 11340,
+    "endMs": 11560,
+    "timestampMs": 11450,
     "confidence": 0.996
-  },
-  {
-    "text": " built",
-    "startMs": 10640,
-    "endMs": 11680,
-    "timestampMs": 11160,
-    "confidence": 0.752
   },
   {
     "text": " in",
-    "startMs": 11680,
-    "endMs": 12260,
-    "timestampMs": 11970,
-    "confidence": 0.969
-  },
-  {
-    "text": " 1970,",
-    "startMs": 12260,
-    "endMs": 12900,
-    "timestampMs": 12580,
-    "confidence": 0.237
-  },
-  {
-    "text": " Pripyat",
-    "startMs": 13580,
-    "endMs": 14140,
-    "timestampMs": 13860,
-    "confidence": 0.988
-  },
-  {
-    "text": " was",
-    "startMs": 14140,
-    "endMs": 14420,
-    "timestampMs": 14280,
-    "confidence": 0.322
-  },
-  {
-    "text": " a",
-    "startMs": 14420,
-    "endMs": 14680,
-    "timestampMs": 14550,
-    "confidence": 0.966
-  },
-  {
-    "text": " modern",
-    "startMs": 14680,
-    "endMs": 14960,
-    "timestampMs": 14820,
-    "confidence": 0.989
-  },
-  {
-    "text": " city",
-    "startMs": 14960,
-    "endMs": 15300,
-    "timestampMs": 15130,
-    "confidence": 0.977
-  },
-  {
-    "text": " designed",
-    "startMs": 15300,
-    "endMs": 15820,
-    "timestampMs": 15560,
-    "confidence": 0.798
-  },
-  {
-    "text": " for",
-    "startMs": 15820,
-    "endMs": 16160,
-    "timestampMs": 15990,
-    "confidence": 0.995
-  },
-  {
-    "text": " workers",
-    "startMs": 16160,
-    "endMs": 16540,
-    "timestampMs": 16350,
-    "confidence": 0.988
-  },
-  {
-    "text": " of",
-    "startMs": 16540,
-    "endMs": 16940,
-    "timestampMs": 16740,
-    "confidence": 0.815
-  },
-  {
-    "text": " a",
-    "startMs": 16940,
-    "endMs": 17040,
-    "timestampMs": 16990,
-    "confidence": 0.559
-  },
-  {
-    "text": " nearby",
-    "startMs": 17040,
-    "endMs": 17420,
-    "timestampMs": 17230,
-    "confidence": 0.994
-  },
-  {
-    "text": " Chernobyl",
-    "startMs": 17420,
-    "endMs": 17920,
-    "timestampMs": 17670,
-    "confidence": 0.909
-  },
-  {
-    "text": " nuclear",
-    "startMs": 17920,
-    "endMs": 18400,
-    "timestampMs": 18160,
-    "confidence": 0.986
-  },
-  {
-    "text": " power",
-    "startMs": 18400,
-    "endMs": 18900,
-    "timestampMs": 18650,
-    "confidence": 0.945
-  },
-  {
-    "text": " plant",
-    "startMs": 18900,
-    "endMs": 19260,
-    "timestampMs": 19080,
-    "confidence": 0.978
-  },
-  {
-    "text": " and",
-    "startMs": 19260,
-    "endMs": 19720,
-    "timestampMs": 19490,
-    "confidence": 0.928
-  },
-  {
-    "text": " their",
-    "startMs": 19720,
-    "endMs": 19960,
-    "timestampMs": 19840,
-    "confidence": 0.97
-  },
-  {
-    "text": " families.",
-    "startMs": 19960,
-    "endMs": 20380,
-    "timestampMs": 20170,
-    "confidence": 0.987
-  },
-  {
-    "text": " It",
-    "startMs": 20380,
-    "endMs": 21280,
-    "timestampMs": 20830,
-    "confidence": 0.202
-  },
-  {
-    "text": " had",
-    "startMs": 21280,
-    "endMs": 21740,
-    "timestampMs": 21510,
-    "confidence": 0.943
-  },
-  {
-    "text": " apartment",
-    "startMs": 21740,
-    "endMs": 22300,
-    "timestampMs": 22020,
-    "confidence": 0.962
-  },
-  {
-    "text": " buildings,",
-    "startMs": 22300,
-    "endMs": 22960,
-    "timestampMs": 22630,
-    "confidence": 0.977
-  },
-  {
-    "text": " schools,",
-    "startMs": 23300,
-    "endMs": 23720,
-    "timestampMs": 23510,
-    "confidence": 0.824
-  },
-  {
-    "text": " hospitals,",
-    "startMs": 24580,
-    "endMs": 24660,
-    "timestampMs": 24620,
-    "confidence": 0.993
-  },
-  {
-    "text": " shops,",
-    "startMs": 25500,
-    "endMs": 25580,
-    "timestampMs": 25540,
-    "confidence": 0.853
-  },
-  {
-    "text": " parks",
-    "startMs": 26080,
-    "endMs": 26140,
-    "timestampMs": 26110,
-    "confidence": 0.971
-  },
-  {
-    "text": " and",
-    "startMs": 26140,
-    "endMs": 26520,
-    "timestampMs": 26330,
-    "confidence": 0.709
-  },
-  {
-    "text": " places",
-    "startMs": 26520,
-    "endMs": 26940,
-    "timestampMs": 26730,
-    "confidence": 0.997
-  },
-  {
-    "text": " for",
-    "startMs": 26940,
-    "endMs": 27420,
-    "timestampMs": 27180,
-    "confidence": 0.971
-  },
-  {
-    "text": " entertainment.",
-    "startMs": 27420,
-    "endMs": 28080,
-    "timestampMs": 27750,
-    "confidence": 0.996
-  },
-  {
-    "text": " Nearly",
-    "startMs": 28920,
-    "endMs": 29040,
-    "timestampMs": 28980,
-    "confidence": 0.988
-  },
-  {
-    "text": " 49",
-    "startMs": 29040,
-    "endMs": 29780,
-    "timestampMs": 29410,
-    "confidence": 0.689
-  },
-  {
-    "text": " ,000",
-    "startMs": 29780,
-    "endMs": 30280,
-    "timestampMs": 30030,
-    "confidence": 0.95
-  },
-  {
-    "text": " people",
-    "startMs": 30280,
-    "endMs": 30700,
-    "timestampMs": 30490,
-    "confidence": 0.997
-  },
-  {
-    "text": " called",
-    "startMs": 30700,
-    "endMs": 31100,
-    "timestampMs": 30900,
-    "confidence": 0.964
-  },
-  {
-    "text": " this",
-    "startMs": 31100,
-    "endMs": 31440,
-    "timestampMs": 31270,
-    "confidence": 0.236
-  },
-  {
-    "text": " city",
-    "startMs": 31440,
-    "endMs": 31780,
-    "timestampMs": 31610,
-    "confidence": 0.944
-  },
-  {
-    "text": " home.",
-    "startMs": 31780,
-    "endMs": 32640,
-    "timestampMs": 32210,
-    "confidence": 0.934
-  },
-  {
-    "text": " But",
-    "startMs": 33040,
-    "endMs": 33200,
-    "timestampMs": 33120,
-    "confidence": 0.943
-  },
-  {
-    "text": " on",
-    "startMs": 33200,
-    "endMs": 33400,
-    "timestampMs": 33300,
-    "confidence": 0.899
-  },
-  {
-    "text": " April",
-    "startMs": 33400,
-    "endMs": 33820,
-    "timestampMs": 33610,
-    "confidence": 0.999
-  },
-  {
-    "text": " 26,",
-    "startMs": 33820,
-    "endMs": 34480,
-    "timestampMs": 34150,
-    "confidence": 0.978
-  },
-  {
-    "text": " 1986,",
-    "startMs": 36620,
-    "endMs": 36700,
-    "timestampMs": 36660,
-    "confidence": 0.93
-  },
-  {
-    "text": " a",
-    "startMs": 37140,
-    "endMs": 37220,
-    "timestampMs": 37180,
-    "confidence": 0.538
-  },
-  {
-    "text": " devastating",
-    "startMs": 37140,
-    "endMs": 37540,
-    "timestampMs": 37340,
-    "confidence": 0.955
-  },
-  {
-    "text": " accident",
-    "startMs": 37540,
-    "endMs": 38300,
-    "timestampMs": 37920,
+    "startMs": 11560,
+    "endMs": 11800,
+    "timestampMs": 11680,
     "confidence": 0.998
   },
   {
+    "text": " 1970,",
+    "startMs": 11800,
+    "endMs": 12600,
+    "timestampMs": 12200,
+    "confidence": 0.99
+  },
+  {
+    "text": " Pripyat",
+    "startMs": 13100,
+    "endMs": 13480,
+    "timestampMs": 13290,
+    "confidence": 0.997
+  },
+  {
+    "text": " was",
+    "startMs": 13480,
+    "endMs": 13720,
+    "timestampMs": 13600,
+    "confidence": 0.999
+  },
+  {
+    "text": " a",
+    "startMs": 13720,
+    "endMs": 14000,
+    "timestampMs": 13860,
+    "confidence": 0.999
+  },
+  {
+    "text": " modern",
+    "startMs": 14000,
+    "endMs": 14260,
+    "timestampMs": 14130,
+    "confidence": 0.999
+  },
+  {
+    "text": " city",
+    "startMs": 14260,
+    "endMs": 14620,
+    "timestampMs": 14440,
+    "confidence": 0.994
+  },
+  {
+    "text": " designed",
+    "startMs": 14620,
+    "endMs": 15000,
+    "timestampMs": 14810,
+    "confidence": 0.973
+  },
+  {
+    "text": " for",
+    "startMs": 15000,
+    "endMs": 15340,
+    "timestampMs": 15170,
+    "confidence": 1.0
+  },
+  {
+    "text": " workers",
+    "startMs": 15340,
+    "endMs": 15660,
+    "timestampMs": 15500,
+    "confidence": 0.999
+  },
+  {
+    "text": " of",
+    "startMs": 15660,
+    "endMs": 15940,
+    "timestampMs": 15800,
+    "confidence": 0.994
+  },
+  {
+    "text": " the",
+    "startMs": 15940,
+    "endMs": 16100,
+    "timestampMs": 16020,
+    "confidence": 0.996
+  },
+  {
+    "text": " nearby",
+    "startMs": 16100,
+    "endMs": 16460,
+    "timestampMs": 16280,
+    "confidence": 0.962
+  },
+  {
+    "text": " Chernobyl",
+    "startMs": 16460,
+    "endMs": 16980,
+    "timestampMs": 16720,
+    "confidence": 0.989
+  },
+  {
+    "text": " nuclear",
+    "startMs": 16980,
+    "endMs": 17380,
+    "timestampMs": 17180,
+    "confidence": 0.8
+  },
+  {
+    "text": " power",
+    "startMs": 17380,
+    "endMs": 17900,
+    "timestampMs": 17640,
+    "confidence": 0.995
+  },
+  {
+    "text": " plant",
+    "startMs": 17900,
+    "endMs": 18180,
+    "timestampMs": 18040,
+    "confidence": 0.989
+  },
+  {
+    "text": " and",
+    "startMs": 18180,
+    "endMs": 18400,
+    "timestampMs": 18290,
+    "confidence": 0.994
+  },
+  {
+    "text": " their",
+    "startMs": 18400,
+    "endMs": 18640,
+    "timestampMs": 18520,
+    "confidence": 0.998
+  },
+  {
+    "text": " families.",
+    "startMs": 18640,
+    "endMs": 18980,
+    "timestampMs": 18810,
+    "confidence": 0.998
+  },
+  {
+    "text": " It",
+    "startMs": 19680,
+    "endMs": 19780,
+    "timestampMs": 19730,
+    "confidence": 0.998
+  },
+  {
+    "text": " had",
+    "startMs": 19780,
+    "endMs": 20000,
+    "timestampMs": 19890,
+    "confidence": 0.998
+  },
+  {
+    "text": " apartment",
+    "startMs": 20000,
+    "endMs": 20360,
+    "timestampMs": 20180,
+    "confidence": 0.999
+  },
+  {
+    "text": " buildings,",
+    "startMs": 20360,
+    "endMs": 20840,
+    "timestampMs": 20600,
+    "confidence": 0.997
+  },
+  {
+    "text": " schools,",
+    "startMs": 21280,
+    "endMs": 21720,
+    "timestampMs": 21500,
+    "confidence": 0.994
+  },
+  {
+    "text": " hospitals,",
+    "startMs": 22300,
+    "endMs": 22520,
+    "timestampMs": 22410,
+    "confidence": 0.997
+  },
+  {
+    "text": " shops,",
+    "startMs": 23100,
+    "endMs": 23420,
+    "timestampMs": 23260,
+    "confidence": 0.999
+  },
+  {
+    "text": " parks,",
+    "startMs": 24300,
+    "endMs": 24380,
+    "timestampMs": 24340,
+    "confidence": 0.996
+  },
+  {
+    "text": " and",
+    "startMs": 24340,
+    "endMs": 24680,
+    "timestampMs": 24510,
+    "confidence": 0.992
+  },
+  {
+    "text": " places",
+    "startMs": 24680,
+    "endMs": 24960,
+    "timestampMs": 24820,
+    "confidence": 0.999
+  },
+  {
+    "text": " for",
+    "startMs": 24960,
+    "endMs": 25280,
+    "timestampMs": 25120,
+    "confidence": 1.0
+  },
+  {
+    "text": " entertainment.",
+    "startMs": 25280,
+    "endMs": 25720,
+    "timestampMs": 25500,
+    "confidence": 0.999
+  },
+  {
+    "text": " Nearly",
+    "startMs": 25720,
+    "endMs": 26680,
+    "timestampMs": 26200,
+    "confidence": 0.251
+  },
+  {
+    "text": " 49,000",
+    "startMs": 26680,
+    "endMs": 28240,
+    "timestampMs": 27460,
+    "confidence": 0.931
+  },
+  {
+    "text": " people",
+    "startMs": 28240,
+    "endMs": 28640,
+    "timestampMs": 28440,
+    "confidence": 0.998
+  },
+  {
+    "text": " called",
+    "startMs": 28640,
+    "endMs": 29040,
+    "timestampMs": 28840,
+    "confidence": 0.936
+  },
+  {
+    "text": " this",
+    "startMs": 29040,
+    "endMs": 29340,
+    "timestampMs": 29190,
+    "confidence": 0.946
+  },
+  {
+    "text": " city",
+    "startMs": 29340,
+    "endMs": 29580,
+    "timestampMs": 29460,
+    "confidence": 0.835
+  },
+  {
+    "text": " home.",
+    "startMs": 29580,
+    "endMs": 30120,
+    "timestampMs": 29850,
+    "confidence": 0.924
+  },
+  {
+    "text": " But",
+    "startMs": 30720,
+    "endMs": 30840,
+    "timestampMs": 30780,
+    "confidence": 0.964
+  },
+  {
+    "text": " on",
+    "startMs": 30840,
+    "endMs": 31060,
+    "timestampMs": 30950,
+    "confidence": 0.985
+  },
+  {
+    "text": " April",
+    "startMs": 31060,
+    "endMs": 31320,
+    "timestampMs": 31190,
+    "confidence": 0.998
+  },
+  {
+    "text": " 26,",
+    "startMs": 31320,
+    "endMs": 31980,
+    "timestampMs": 31650,
+    "confidence": 0.996
+  },
+  {
+    "text": " 1986,",
+    "startMs": 33060,
+    "endMs": 33220,
+    "timestampMs": 33140,
+    "confidence": 0.994
+  },
+  {
+    "text": " a",
+    "startMs": 34060,
+    "endMs": 34240,
+    "timestampMs": 34150,
+    "confidence": 0.999
+  },
+  {
+    "text": " devastating",
+    "startMs": 34240,
+    "endMs": 34620,
+    "timestampMs": 34430,
+    "confidence": 0.992
+  },
+  {
+    "text": " accident",
+    "startMs": 34620,
+    "endMs": 35240,
+    "timestampMs": 34930,
+    "confidence": 0.999
+  },
+  {
     "text": " occurred",
-    "startMs": 38300,
-    "endMs": 38760,
-    "timestampMs": 38530,
+    "startMs": 35240,
+    "endMs": 35620,
+    "timestampMs": 35430,
     "confidence": 0.997
   },
   {
     "text": " at",
-    "startMs": 38760,
-    "endMs": 39140,
-    "timestampMs": 38950,
-    "confidence": 0.987
-  },
-  {
-    "text": " the",
-    "startMs": 39140,
-    "endMs": 39320,
-    "timestampMs": 39230,
-    "confidence": 0.691
-  },
-  {
-    "text": " Chernobyl",
-    "startMs": 39320,
-    "endMs": 39740,
-    "timestampMs": 39530,
-    "confidence": 0.852
-  },
-  {
-    "text": " nuclear",
-    "startMs": 39740,
-    "endMs": 40260,
-    "timestampMs": 40000,
-    "confidence": 0.853
-  },
-  {
-    "text": " power",
-    "startMs": 40260,
-    "endMs": 40700,
-    "timestampMs": 40480,
-    "confidence": 0.984
-  },
-  {
-    "text": " plant.",
-    "startMs": 40700,
-    "endMs": 41380,
-    "timestampMs": 41040,
-    "confidence": 0.952
-  },
-  {
-    "text": " Reactor",
-    "startMs": 41380,
-    "endMs": 42240,
-    "timestampMs": 41810,
-    "confidence": 0.071
-  },
-  {
-    "text": " number",
-    "startMs": 42240,
-    "endMs": 42860,
-    "timestampMs": 42550,
-    "confidence": 0.566
-  },
-  {
-    "text": " four",
-    "startMs": 42860,
-    "endMs": 43200,
-    "timestampMs": 43030,
-    "confidence": 0.547
-  },
-  {
-    "text": " was",
-    "startMs": 43200,
-    "endMs": 43520,
-    "timestampMs": 43360,
-    "confidence": 0.969
-  },
-  {
-    "text": " destroyed,",
-    "startMs": 43520,
-    "endMs": 44140,
-    "timestampMs": 43830,
-    "confidence": 0.991
-  },
-  {
-    "text": " releasing",
-    "startMs": 44700,
-    "endMs": 44860,
-    "timestampMs": 44780,
-    "confidence": 0.997
-  },
-  {
-    "text": " radioactive",
-    "startMs": 44860,
-    "endMs": 45520,
-    "timestampMs": 45190,
+    "startMs": 35620,
+    "endMs": 35840,
+    "timestampMs": 35730,
     "confidence": 0.998
   },
   {
+    "text": " the",
+    "startMs": 35840,
+    "endMs": 36080,
+    "timestampMs": 35960,
+    "confidence": 0.943
+  },
+  {
+    "text": " Chernobyl",
+    "startMs": 36080,
+    "endMs": 36400,
+    "timestampMs": 36240,
+    "confidence": 0.995
+  },
+  {
+    "text": " nuclear",
+    "startMs": 36400,
+    "endMs": 36820,
+    "timestampMs": 36610,
+    "confidence": 0.799
+  },
+  {
+    "text": " power",
+    "startMs": 36820,
+    "endMs": 37240,
+    "timestampMs": 37030,
+    "confidence": 0.993
+  },
+  {
+    "text": " plant.",
+    "startMs": 37240,
+    "endMs": 37640,
+    "timestampMs": 37440,
+    "confidence": 0.934
+  },
+  {
+    "text": " Reactor",
+    "startMs": 38280,
+    "endMs": 38620,
+    "timestampMs": 38450,
+    "confidence": 0.9
+  },
+  {
+    "text": " number",
+    "startMs": 38620,
+    "endMs": 39000,
+    "timestampMs": 38810,
+    "confidence": 0.771
+  },
+  {
+    "text": " four",
+    "startMs": 39000,
+    "endMs": 39400,
+    "timestampMs": 39200,
+    "confidence": 0.719
+  },
+  {
+    "text": " was",
+    "startMs": 39400,
+    "endMs": 39760,
+    "timestampMs": 39580,
+    "confidence": 0.997
+  },
+  {
+    "text": " destroyed,",
+    "startMs": 39760,
+    "endMs": 40300,
+    "timestampMs": 40030,
+    "confidence": 0.999
+  },
+  {
+    "text": " releasing",
+    "startMs": 40940,
+    "endMs": 41080,
+    "timestampMs": 41010,
+    "confidence": 0.999
+  },
+  {
+    "text": " radioactive",
+    "startMs": 41080,
+    "endMs": 41740,
+    "timestampMs": 41410,
+    "confidence": 0.997
+  },
+  {
     "text": " materials",
-    "startMs": 45520,
-    "endMs": 46220,
-    "timestampMs": 45870,
-    "confidence": 0.959
+    "startMs": 41740,
+    "endMs": 42420,
+    "timestampMs": 42080,
+    "confidence": 0.992
   },
   {
     "text": " into",
-    "startMs": 46220,
-    "endMs": 46740,
-    "timestampMs": 46480,
-    "confidence": 0.969
+    "startMs": 42420,
+    "endMs": 42780,
+    "timestampMs": 42600,
+    "confidence": 0.998
   },
   {
     "text": " the",
-    "startMs": 46740,
-    "endMs": 47000,
-    "timestampMs": 46870,
-    "confidence": 0.93
+    "startMs": 42780,
+    "endMs": 43040,
+    "timestampMs": 42910,
+    "confidence": 0.999
   },
   {
     "text": " surrounding",
-    "startMs": 47000,
-    "endMs": 47480,
-    "timestampMs": 47240,
+    "startMs": 43040,
+    "endMs": 43360,
+    "timestampMs": 43200,
     "confidence": 0.999
   },
   {
     "text": " environment.",
-    "startMs": 47480,
-    "endMs": 48280,
-    "timestampMs": 47880,
-    "confidence": 0.997
+    "startMs": 43360,
+    "endMs": 44040,
+    "timestampMs": 43700,
+    "confidence": 1.0
   },
   {
     "text": " At",
-    "startMs": 49000,
-    "endMs": 49300,
-    "timestampMs": 49150,
-    "confidence": 0.978
+    "startMs": 44680,
+    "endMs": 44900,
+    "timestampMs": 44790,
+    "confidence": 0.997
   },
   {
     "text": " first,",
-    "startMs": 49300,
-    "endMs": 49880,
-    "timestampMs": 49590,
-    "confidence": 0.983
+    "startMs": 44900,
+    "endMs": 45500,
+    "timestampMs": 45200,
+    "confidence": 0.999
   },
   {
     "text": " daily",
-    "startMs": 50000,
-    "endMs": 50200,
-    "timestampMs": 50100,
-    "confidence": 0.991
+    "startMs": 45820,
+    "endMs": 45840,
+    "timestampMs": 45830,
+    "confidence": 0.996
   },
   {
     "text": " life",
-    "startMs": 50200,
-    "endMs": 50600,
-    "timestampMs": 50400,
+    "startMs": 45840,
+    "endMs": 46180,
+    "timestampMs": 46010,
     "confidence": 0.998
   },
   {
     "text": " in",
-    "startMs": 50600,
-    "endMs": 50860,
-    "timestampMs": 50730,
-    "confidence": 0.972
+    "startMs": 46180,
+    "endMs": 46360,
+    "timestampMs": 46270,
+    "confidence": 0.885
   },
   {
     "text": " Pripyat",
-    "startMs": 50860,
-    "endMs": 51360,
-    "timestampMs": 51110,
-    "confidence": 0.472
+    "startMs": 46360,
+    "endMs": 46740,
+    "timestampMs": 46550,
+    "confidence": 0.8
   },
   {
     "text": " continued,",
-    "startMs": 51360,
-    "endMs": 51940,
-    "timestampMs": 51650,
-    "confidence": 0.994
+    "startMs": 46740,
+    "endMs": 47260,
+    "timestampMs": 47000,
+    "confidence": 0.999
   },
   {
     "text": " but",
-    "startMs": 52640,
-    "endMs": 52860,
-    "timestampMs": 52750,
-    "confidence": 0.986
-  },
-  {
-    "text": " the",
-    "startMs": 52860,
-    "endMs": 53020,
-    "timestampMs": 52940,
-    "confidence": 0.864
-  },
-  {
-    "text": " danger",
-    "startMs": 53020,
-    "endMs": 53320,
-    "timestampMs": 53170,
-    "confidence": 0.945
-  },
-  {
-    "text": " was",
-    "startMs": 53320,
-    "endMs": 53680,
-    "timestampMs": 53500,
-    "confidence": 0.996
-  },
-  {
-    "text": " growing",
-    "startMs": 53680,
-    "endMs": 54080,
-    "timestampMs": 53880,
-    "confidence": 0.56
-  },
-  {
-    "text": " and",
-    "startMs": 54080,
-    "endMs": 54680,
-    "timestampMs": 54380,
-    "confidence": 0.569
-  },
-  {
-    "text": " authorities",
-    "startMs": 54680,
-    "endMs": 55160,
-    "timestampMs": 54920,
-    "confidence": 0.975
-  },
-  {
-    "text": " began",
-    "startMs": 55160,
-    "endMs": 55720,
-    "timestampMs": 55440,
-    "confidence": 0.995
-  },
-  {
-    "text": " preparing",
-    "startMs": 55720,
-    "endMs": 56200,
-    "timestampMs": 55960,
-    "confidence": 0.977
-  },
-  {
-    "text": " an",
-    "startMs": 56200,
-    "endMs": 56540,
-    "timestampMs": 56370,
-    "confidence": 0.786
-  },
-  {
-    "text": " evacuation.",
-    "startMs": 56540,
-    "endMs": 57180,
-    "timestampMs": 56860,
-    "confidence": 0.962
-  },
-  {
-    "text": " On",
-    "startMs": 57180,
-    "endMs": 58280,
-    "timestampMs": 57730,
-    "confidence": 0.172
-  },
-  {
-    "text": " April",
-    "startMs": 58280,
-    "endMs": 58720,
-    "timestampMs": 58500,
+    "startMs": 47760,
+    "endMs": 48080,
+    "timestampMs": 47920,
     "confidence": 0.997
   },
   {
-    "text": " 27,",
-    "startMs": 58720,
-    "endMs": 59420,
-    "timestampMs": 59070,
-    "confidence": 0.962
-  },
-  {
-    "text": " buses",
-    "startMs": 60080,
-    "endMs": 60340,
-    "timestampMs": 60210,
-    "confidence": 0.136
-  },
-  {
-    "text": " arrived",
-    "startMs": 60340,
-    "endMs": 60900,
-    "timestampMs": 60620,
-    "confidence": 0.986
-  },
-  {
-    "text": " throughout",
-    "startMs": 60900,
-    "endMs": 61380,
-    "timestampMs": 61140,
-    "confidence": 0.917
-  },
-  {
     "text": " the",
-    "startMs": 61380,
-    "endMs": 61660,
-    "timestampMs": 61520,
-    "confidence": 0.957
+    "startMs": 48080,
+    "endMs": 48280,
+    "timestampMs": 48180,
+    "confidence": 0.997
   },
   {
-    "text": " city.",
-    "startMs": 61660,
-    "endMs": 62400,
-    "timestampMs": 62030,
-    "confidence": 0.984
+    "text": " danger",
+    "startMs": 48280,
+    "endMs": 48560,
+    "timestampMs": 48420,
+    "confidence": 0.996
   },
   {
-    "text": " Residents",
-    "startMs": 63080,
-    "endMs": 63100,
-    "timestampMs": 63090,
-    "confidence": 0.82
-  },
-  {
-    "text": " were",
-    "startMs": 63100,
-    "endMs": 63640,
-    "timestampMs": 63370,
-    "confidence": 0.989
-  },
-  {
-    "text": " instructed",
-    "startMs": 63640,
-    "endMs": 64080,
-    "timestampMs": 63860,
-    "confidence": 0.994
-  },
-  {
-    "text": " to",
-    "startMs": 64080,
-    "endMs": 64480,
-    "timestampMs": 64280,
+    "text": " was",
+    "startMs": 48560,
+    "endMs": 48960,
+    "timestampMs": 48760,
     "confidence": 0.998
   },
   {
-    "text": " take",
-    "startMs": 64480,
-    "endMs": 64840,
-    "timestampMs": 64660,
-    "confidence": 0.992
-  },
-  {
-    "text": " essential",
-    "startMs": 64840,
-    "endMs": 65360,
-    "timestampMs": 65100,
-    "confidence": 0.631
-  },
-  {
-    "text": " belongings",
-    "startMs": 65360,
-    "endMs": 65980,
-    "timestampMs": 65670,
+    "text": " growing",
+    "startMs": 48960,
+    "endMs": 49380,
+    "timestampMs": 49170,
     "confidence": 0.999
   },
   {
     "text": " and",
-    "startMs": 65980,
-    "endMs": 66560,
-    "timestampMs": 66270,
-    "confidence": 0.722
+    "startMs": 49380,
+    "endMs": 49940,
+    "timestampMs": 49660,
+    "confidence": 0.561
   },
   {
-    "text": " prepare",
-    "startMs": 66560,
-    "endMs": 66840,
-    "timestampMs": 66700,
-    "confidence": 0.996
+    "text": " authorities",
+    "startMs": 49940,
+    "endMs": 50360,
+    "timestampMs": 50150,
+    "confidence": 0.999
   },
   {
-    "text": " for",
-    "startMs": 66840,
-    "endMs": 67240,
-    "timestampMs": 67040,
-    "confidence": 0.994
+    "text": " began",
+    "startMs": 50360,
+    "endMs": 50760,
+    "timestampMs": 50560,
+    "confidence": 0.998
   },
   {
-    "text": " what",
-    "startMs": 67240,
-    "endMs": 67500,
-    "timestampMs": 67370,
-    "confidence": 0.996
-  },
-  {
-    "text": " was",
-    "startMs": 67500,
-    "endMs": 67900,
-    "timestampMs": 67700,
+    "text": " preparing",
+    "startMs": 50760,
+    "endMs": 51220,
+    "timestampMs": 50990,
     "confidence": 0.997
   },
   {
-    "text": " described",
-    "startMs": 67900,
-    "endMs": 68280,
-    "timestampMs": 68090,
+    "text": " an",
+    "startMs": 51220,
+    "endMs": 51420,
+    "timestampMs": 51320,
+    "confidence": 0.884
+  },
+  {
+    "text": " evacuation.",
+    "startMs": 51420,
+    "endMs": 51980,
+    "timestampMs": 51700,
+    "confidence": 0.999
+  },
+  {
+    "text": " On",
+    "startMs": 52920,
+    "endMs": 53120,
+    "timestampMs": 53020,
+    "confidence": 0.797
+  },
+  {
+    "text": " April",
+    "startMs": 53120,
+    "endMs": 53380,
+    "timestampMs": 53250,
+    "confidence": 0.996
+  },
+  {
+    "text": " 27,",
+    "startMs": 53380,
+    "endMs": 54000,
+    "timestampMs": 53690,
+    "confidence": 0.99
+  },
+  {
+    "text": " buses",
+    "startMs": 54520,
+    "endMs": 54760,
+    "timestampMs": 54640,
+    "confidence": 0.873
+  },
+  {
+    "text": " arrived",
+    "startMs": 54760,
+    "endMs": 55280,
+    "timestampMs": 55020,
+    "confidence": 0.762
+  },
+  {
+    "text": " throughout",
+    "startMs": 55280,
+    "endMs": 55660,
+    "timestampMs": 55470,
+    "confidence": 0.996
+  },
+  {
+    "text": " the",
+    "startMs": 55660,
+    "endMs": 55940,
+    "timestampMs": 55800,
+    "confidence": 0.999
+  },
+  {
+    "text": " city.",
+    "startMs": 55940,
+    "endMs": 56380,
+    "timestampMs": 56160,
+    "confidence": 0.974
+  },
+  {
+    "text": " Residents",
+    "startMs": 57100,
+    "endMs": 57180,
+    "timestampMs": 57140,
+    "confidence": 0.954
+  },
+  {
+    "text": " were",
+    "startMs": 57100,
+    "endMs": 57760,
+    "timestampMs": 57430,
     "confidence": 0.998
   },
   {
-    "text": " as",
-    "startMs": 68280,
-    "endMs": 68880,
-    "timestampMs": 68580,
-    "confidence": 0.982
+    "text": " instructed",
+    "startMs": 57760,
+    "endMs": 57860,
+    "timestampMs": 57810,
+    "confidence": 0.999
   },
   {
-    "text": " a",
-    "startMs": 68880,
-    "endMs": 68960,
-    "timestampMs": 68920,
-    "confidence": 0.771
+    "text": " to",
+    "startMs": 57860,
+    "endMs": 58080,
+    "timestampMs": 57970,
+    "confidence": 0.999
   },
   {
-    "text": " temporary",
-    "startMs": 68960,
-    "endMs": 69280,
-    "timestampMs": 69120,
+    "text": " take",
+    "startMs": 58080,
+    "endMs": 58320,
+    "timestampMs": 58200,
+    "confidence": 0.999
+  },
+  {
+    "text": " essential",
+    "startMs": 58320,
+    "endMs": 58800,
+    "timestampMs": 58560,
+    "confidence": 0.979
+  },
+  {
+    "text": " belongings",
+    "startMs": 58800,
+    "endMs": 59260,
+    "timestampMs": 59030,
     "confidence": 0.998
   },
   {
-    "text": " departure.",
-    "startMs": 69280,
-    "endMs": 69940,
-    "timestampMs": 69610,
+    "text": " and",
+    "startMs": 59260,
+    "endMs": 59800,
+    "timestampMs": 59530,
+    "confidence": 0.942
+  },
+  {
+    "text": " prepare",
+    "startMs": 59800,
+    "endMs": 60100,
+    "timestampMs": 59950,
+    "confidence": 0.998
+  },
+  {
+    "text": " for",
+    "startMs": 60100,
+    "endMs": 60380,
+    "timestampMs": 60240,
+    "confidence": 0.999
+  },
+  {
+    "text": " what",
+    "startMs": 60380,
+    "endMs": 60520,
+    "timestampMs": 60450,
     "confidence": 1.0
   },
   {
+    "text": " was",
+    "startMs": 60520,
+    "endMs": 60700,
+    "timestampMs": 60610,
+    "confidence": 0.999
+  },
+  {
+    "text": " described",
+    "startMs": 60700,
+    "endMs": 61160,
+    "timestampMs": 60930,
+    "confidence": 0.999
+  },
+  {
+    "text": " as",
+    "startMs": 61160,
+    "endMs": 61520,
+    "timestampMs": 61340,
+    "confidence": 0.999
+  },
+  {
+    "text": " a",
+    "startMs": 61520,
+    "endMs": 61800,
+    "timestampMs": 61660,
+    "confidence": 0.958
+  },
+  {
+    "text": " temporary",
+    "startMs": 61800,
+    "endMs": 62180,
+    "timestampMs": 61990,
+    "confidence": 0.81
+  },
+  {
+    "text": " departure.",
+    "startMs": 62180,
+    "endMs": 62800,
+    "timestampMs": 62490,
+    "confidence": 0.999
+  },
+  {
     "text": " Thousands",
-    "startMs": 70940,
-    "endMs": 71200,
-    "timestampMs": 71070,
-    "confidence": 0.777
+    "startMs": 63840,
+    "endMs": 63920,
+    "timestampMs": 63880,
+    "confidence": 0.992
   },
   {
     "text": " of",
-    "startMs": 71200,
-    "endMs": 71600,
-    "timestampMs": 71400,
-    "confidence": 0.995
+    "startMs": 63920,
+    "endMs": 64220,
+    "timestampMs": 64070,
+    "confidence": 0.999
   },
   {
     "text": " people",
-    "startMs": 71600,
-    "endMs": 71920,
-    "timestampMs": 71760,
-    "confidence": 0.998
+    "startMs": 64220,
+    "endMs": 64560,
+    "timestampMs": 64390,
+    "confidence": 0.999
   },
   {
     "text": " left",
-    "startMs": 71920,
-    "endMs": 72340,
-    "timestampMs": 72130,
+    "startMs": 64560,
+    "endMs": 64800,
+    "timestampMs": 64680,
     "confidence": 0.998
   },
   {
     "text": " their",
-    "startMs": 72340,
-    "endMs": 72700,
-    "timestampMs": 72520,
-    "confidence": 0.979
+    "startMs": 64800,
+    "endMs": 65080,
+    "timestampMs": 64940,
+    "confidence": 0.999
   },
   {
     "text": " homes,",
-    "startMs": 72700,
-    "endMs": 73340,
-    "timestampMs": 73020,
-    "confidence": 0.995
+    "startMs": 65080,
+    "endMs": 65440,
+    "timestampMs": 65260,
+    "confidence": 0.998
   },
   {
     "text": " believing",
-    "startMs": 73460,
-    "endMs": 73780,
-    "timestampMs": 73620,
-    "confidence": 0.98
+    "startMs": 65800,
+    "endMs": 66040,
+    "timestampMs": 65920,
+    "confidence": 0.997
   },
   {
     "text": " they",
-    "startMs": 73780,
-    "endMs": 74280,
-    "timestampMs": 74030,
-    "confidence": 0.991
-  },
-  {
-    "text": " might",
-    "startMs": 74280,
-    "endMs": 74540,
-    "timestampMs": 74410,
-    "confidence": 0.982
-  },
-  {
-    "text": " return",
-    "startMs": 74540,
-    "endMs": 74900,
-    "timestampMs": 74720,
+    "startMs": 66040,
+    "endMs": 66380,
+    "timestampMs": 66210,
     "confidence": 0.993
   },
   {
-    "text": " in",
-    "startMs": 74900,
-    "endMs": 75220,
-    "timestampMs": 75060,
-    "confidence": 0.973
-  },
-  {
-    "text": " a",
-    "startMs": 75220,
-    "endMs": 75340,
-    "timestampMs": 75280,
-    "confidence": 0.961
-  },
-  {
-    "text": " few",
-    "startMs": 75340,
-    "endMs": 75620,
-    "timestampMs": 75480,
-    "confidence": 1.0
-  },
-  {
-    "text": " days.",
-    "startMs": 75620,
-    "endMs": 76100,
-    "timestampMs": 75860,
-    "confidence": 0.998
-  },
-  {
-    "text": " But",
-    "startMs": 76100,
-    "endMs": 76860,
-    "timestampMs": 76480,
-    "confidence": 0.38
-  },
-  {
-    "text": " that",
-    "startMs": 76860,
-    "endMs": 77280,
-    "timestampMs": 77070,
-    "confidence": 0.367
+    "text": " might",
+    "startMs": 66380,
+    "endMs": 66600,
+    "timestampMs": 66490,
+    "confidence": 0.994
   },
   {
     "text": " return",
-    "startMs": 77280,
-    "endMs": 77680,
-    "timestampMs": 77480,
-    "confidence": 0.94
+    "startMs": 66600,
+    "endMs": 67000,
+    "timestampMs": 66800,
+    "confidence": 0.999
   },
   {
-    "text": " never",
-    "startMs": 77680,
-    "endMs": 78080,
-    "timestampMs": 77880,
-    "confidence": 0.941
-  },
-  {
-    "text": " happened.",
-    "startMs": 78080,
-    "endMs": 79080,
-    "timestampMs": 78580,
-    "confidence": 0.99
-  },
-  {
-    "text": " Pripyat",
-    "startMs": 79500,
-    "endMs": 79860,
-    "timestampMs": 79680,
-    "confidence": 0.556
-  },
-  {
-    "text": " remained",
-    "startMs": 79860,
-    "endMs": 80280,
-    "timestampMs": 80070,
-    "confidence": 0.952
-  },
-  {
-    "text": " abandoned.",
-    "startMs": 80280,
-    "endMs": 81100,
-    "timestampMs": 80690,
-    "confidence": 0.984
-  },
-  {
-    "text": " Apartments,",
-    "startMs": 81560,
-    "endMs": 82160,
-    "timestampMs": 81860,
-    "confidence": 0.754
-  },
-  {
-    "text": " schools",
-    "startMs": 82520,
-    "endMs": 82780,
-    "timestampMs": 82650,
-    "confidence": 0.652
-  },
-  {
-    "text": " and",
-    "startMs": 82780,
-    "endMs": 83180,
-    "timestampMs": 82980,
-    "confidence": 0.955
-  },
-  {
-    "text": " public",
-    "startMs": 83180,
-    "endMs": 83560,
-    "timestampMs": 83370,
+    "text": " in",
+    "startMs": 67000,
+    "endMs": 67200,
+    "timestampMs": 67100,
     "confidence": 0.998
   },
   {
+    "text": " a",
+    "startMs": 67200,
+    "endMs": 67320,
+    "timestampMs": 67260,
+    "confidence": 0.992
+  },
+  {
+    "text": " few",
+    "startMs": 67320,
+    "endMs": 67500,
+    "timestampMs": 67410,
+    "confidence": 1.0
+  },
+  {
+    "text": " days,",
+    "startMs": 67500,
+    "endMs": 67920,
+    "timestampMs": 67710,
+    "confidence": 1.0
+  },
+  {
+    "text": " but",
+    "startMs": 68460,
+    "endMs": 68660,
+    "timestampMs": 68560,
+    "confidence": 0.997
+  },
+  {
+    "text": " that",
+    "startMs": 68660,
+    "endMs": 68900,
+    "timestampMs": 68780,
+    "confidence": 0.997
+  },
+  {
+    "text": " return",
+    "startMs": 68900,
+    "endMs": 69360,
+    "timestampMs": 69130,
+    "confidence": 0.995
+  },
+  {
+    "text": " never",
+    "startMs": 69360,
+    "endMs": 70020,
+    "timestampMs": 69690,
+    "confidence": 0.995
+  },
+  {
+    "text": " happened.",
+    "startMs": 70020,
+    "endMs": 70580,
+    "timestampMs": 70300,
+    "confidence": 0.999
+  },
+  {
+    "text": " Pripyat",
+    "startMs": 71300,
+    "endMs": 71680,
+    "timestampMs": 71490,
+    "confidence": 0.833
+  },
+  {
+    "text": " remained",
+    "startMs": 71680,
+    "endMs": 72220,
+    "timestampMs": 71950,
+    "confidence": 0.999
+  },
+  {
+    "text": " abandoned.",
+    "startMs": 72220,
+    "endMs": 72900,
+    "timestampMs": 72560,
+    "confidence": 0.994
+  },
+  {
+    "text": " Apartments,",
+    "startMs": 73640,
+    "endMs": 74200,
+    "timestampMs": 73920,
+    "confidence": 0.901
+  },
+  {
+    "text": " schools,",
+    "startMs": 74580,
+    "endMs": 74940,
+    "timestampMs": 74760,
+    "confidence": 0.996
+  },
+  {
+    "text": " and",
+    "startMs": 75180,
+    "endMs": 75640,
+    "timestampMs": 75410,
+    "confidence": 0.999
+  },
+  {
+    "text": " public",
+    "startMs": 75640,
+    "endMs": 75720,
+    "timestampMs": 75680,
+    "confidence": 0.999
+  },
+  {
     "text": " buildings",
-    "startMs": 83560,
-    "endMs": 84060,
-    "timestampMs": 83810,
+    "startMs": 75720,
+    "endMs": 76120,
+    "timestampMs": 75920,
     "confidence": 0.997
   },
   {
     "text": " were",
-    "startMs": 84060,
-    "endMs": 84440,
-    "timestampMs": 84250,
-    "confidence": 0.99
+    "startMs": 76120,
+    "endMs": 76460,
+    "timestampMs": 76290,
+    "confidence": 0.995
   },
   {
     "text": " left",
-    "startMs": 84440,
-    "endMs": 84720,
-    "timestampMs": 84580,
+    "startMs": 76460,
+    "endMs": 76640,
+    "timestampMs": 76550,
     "confidence": 1.0
   },
   {
     "text": " behind.",
-    "startMs": 84720,
-    "endMs": 85680,
-    "timestampMs": 85200,
+    "startMs": 76640,
+    "endMs": 77200,
+    "timestampMs": 76920,
     "confidence": 0.999
   },
   {
     "text": " Over",
-    "startMs": 85940,
-    "endMs": 86220,
-    "timestampMs": 86080,
-    "confidence": 0.988
+    "startMs": 77200,
+    "endMs": 77960,
+    "timestampMs": 77580,
+    "confidence": 0.852
   },
   {
     "text": " the",
-    "startMs": 86220,
-    "endMs": 86540,
-    "timestampMs": 86380,
-    "confidence": 0.938
+    "startMs": 77960,
+    "endMs": 78220,
+    "timestampMs": 78090,
+    "confidence": 0.999
   },
   {
     "text": " years,",
-    "startMs": 86540,
-    "endMs": 87160,
-    "timestampMs": 86850,
-    "confidence": 0.995
+    "startMs": 78220,
+    "endMs": 78880,
+    "timestampMs": 78550,
+    "confidence": 1.0
   },
   {
     "text": " nature",
-    "startMs": 87540,
-    "endMs": 87620,
-    "timestampMs": 87580,
-    "confidence": 0.912
+    "startMs": 79120,
+    "endMs": 79340,
+    "timestampMs": 79230,
+    "confidence": 0.9
   },
   {
     "text": " gradually",
-    "startMs": 87620,
-    "endMs": 88120,
-    "timestampMs": 87870,
-    "confidence": 0.997
+    "startMs": 79340,
+    "endMs": 80020,
+    "timestampMs": 79680,
+    "confidence": 0.999
   },
   {
     "text": " reclaimed",
-    "startMs": 88120,
-    "endMs": 88640,
-    "timestampMs": 88380,
-    "confidence": 0.922
+    "startMs": 80020,
+    "endMs": 80540,
+    "timestampMs": 80280,
+    "confidence": 0.988
   },
   {
     "text": " parts",
-    "startMs": 88640,
-    "endMs": 89260,
-    "timestampMs": 88950,
-    "confidence": 0.989
+    "startMs": 80540,
+    "endMs": 80940,
+    "timestampMs": 80740,
+    "confidence": 0.999
   },
   {
     "text": " of",
-    "startMs": 89260,
-    "endMs": 89420,
-    "timestampMs": 89340,
-    "confidence": 0.984
+    "startMs": 80940,
+    "endMs": 81140,
+    "timestampMs": 81040,
+    "confidence": 0.999
   },
   {
     "text": " the",
-    "startMs": 89420,
-    "endMs": 89620,
-    "timestampMs": 89520,
-    "confidence": 0.982
+    "startMs": 81140,
+    "endMs": 81260,
+    "timestampMs": 81200,
+    "confidence": 0.999
   },
   {
     "text": " city.",
-    "startMs": 89620,
-    "endMs": 90120,
-    "timestampMs": 89870,
-    "confidence": 0.993
+    "startMs": 81260,
+    "endMs": 81700,
+    "timestampMs": 81480,
+    "confidence": 0.98
   },
   {
     "text": " Trees",
-    "startMs": 90400,
-    "endMs": 90680,
-    "timestampMs": 90540,
-    "confidence": 0.728
+    "startMs": 82600,
+    "endMs": 82680,
+    "timestampMs": 82640,
+    "confidence": 0.976
   },
   {
     "text": " grew",
-    "startMs": 90680,
-    "endMs": 91040,
-    "timestampMs": 90860,
-    "confidence": 0.686
+    "startMs": 82600,
+    "endMs": 82900,
+    "timestampMs": 82750,
+    "confidence": 0.992
   },
   {
     "text": " through",
-    "startMs": 91040,
-    "endMs": 91360,
-    "timestampMs": 91200,
-    "confidence": 0.548
+    "startMs": 82900,
+    "endMs": 83280,
+    "timestampMs": 83090,
+    "confidence": 0.987
   },
   {
-    "text": " streets.",
-    "startMs": 91360,
-    "endMs": 91780,
-    "timestampMs": 91570,
-    "confidence": 0.672
+    "text": " streets,",
+    "startMs": 83280,
+    "endMs": 83820,
+    "timestampMs": 83550,
+    "confidence": 0.992
   },
   {
-    "text": " Vegetation",
-    "startMs": 92440,
-    "endMs": 92860,
-    "timestampMs": 92650,
-    "confidence": 0.756
+    "text": " vegetation",
+    "startMs": 84280,
+    "endMs": 84680,
+    "timestampMs": 84480,
+    "confidence": 0.999
   },
   {
     "text": " covered",
-    "startMs": 92860,
-    "endMs": 93320,
-    "timestampMs": 93090,
-    "confidence": 0.979
-  },
-  {
-    "text": " empty",
-    "startMs": 93320,
-    "endMs": 93820,
-    "timestampMs": 93570,
-    "confidence": 0.949
-  },
-  {
-    "text": " spaces",
-    "startMs": 93820,
-    "endMs": 94380,
-    "timestampMs": 94100,
-    "confidence": 0.961
-  },
-  {
-    "text": " and",
-    "startMs": 94380,
-    "endMs": 94940,
-    "timestampMs": 94660,
-    "confidence": 0.686
-  },
-  {
-    "text": " buildings",
-    "startMs": 94940,
-    "endMs": 95500,
-    "timestampMs": 95220,
-    "confidence": 0.994
-  },
-  {
-    "text": " slowly",
-    "startMs": 95500,
-    "endMs": 95900,
-    "timestampMs": 95700,
-    "confidence": 0.986
-  },
-  {
-    "text": " deteriorated.",
-    "startMs": 95900,
-    "endMs": 96460,
-    "timestampMs": 96180,
-    "confidence": 0.97
-  },
-  {
-    "text": " Today,",
-    "startMs": 96460,
-    "endMs": 97840,
-    "timestampMs": 97150,
-    "confidence": 0.111
-  },
-  {
-    "text": " Pripyat",
-    "startMs": 98380,
-    "endMs": 98760,
-    "timestampMs": 98570,
-    "confidence": 0.512
-  },
-  {
-    "text": " stands",
-    "startMs": 98760,
-    "endMs": 99280,
-    "timestampMs": 99020,
-    "confidence": 0.621
-  },
-  {
-    "text": " as",
-    "startMs": 99280,
-    "endMs": 99700,
-    "timestampMs": 99490,
-    "confidence": 0.939
-  },
-  {
-    "text": " a",
-    "startMs": 99700,
-    "endMs": 99940,
-    "timestampMs": 99820,
-    "confidence": 0.835
-  },
-  {
-    "text": " powerful",
-    "startMs": 99940,
-    "endMs": 100200,
-    "timestampMs": 100070,
-    "confidence": 0.995
-  },
-  {
-    "text": " reminder",
-    "startMs": 100200,
-    "endMs": 100680,
-    "timestampMs": 100440,
-    "confidence": 0.995
-  },
-  {
-    "text": " of",
-    "startMs": 100680,
-    "endMs": 101040,
-    "timestampMs": 100860,
-    "confidence": 0.924
-  },
-  {
-    "text": " human",
-    "startMs": 101040,
-    "endMs": 101560,
-    "timestampMs": 101300,
-    "confidence": 0.627
-  },
-  {
-    "text": " and",
-    "startMs": 101560,
-    "endMs": 101980,
-    "timestampMs": 101770,
-    "confidence": 0.927
-  },
-  {
-    "text": " environmental",
-    "startMs": 101980,
-    "endMs": 102540,
-    "timestampMs": 102260,
-    "confidence": 0.969
-  },
-  {
-    "text": " consequences",
-    "startMs": 102540,
-    "endMs": 103360,
-    "timestampMs": 102950,
-    "confidence": 0.99
-  },
-  {
-    "text": " of",
-    "startMs": 103360,
-    "endMs": 103980,
-    "timestampMs": 103670,
-    "confidence": 0.908
-  },
-  {
-    "text": " the",
-    "startMs": 103980,
-    "endMs": 104120,
-    "timestampMs": 104050,
-    "confidence": 0.515
-  },
-  {
-    "text": " Chernobyl",
-    "startMs": 104120,
-    "endMs": 104580,
-    "timestampMs": 104350,
-    "confidence": 0.936
-  },
-  {
-    "text": " disaster.",
-    "startMs": 104580,
-    "endMs": 105140,
-    "timestampMs": 104860,
-    "confidence": 0.859
-  },
-  {
-    "text": " A",
-    "startMs": 106120,
-    "endMs": 106240,
-    "timestampMs": 106180,
-    "confidence": 0.198
-  },
-  {
-    "text": " city",
-    "startMs": 106240,
-    "endMs": 106340,
-    "timestampMs": 106290,
-    "confidence": 0.966
-  },
-  {
-    "text": " built",
-    "startMs": 106340,
-    "endMs": 106760,
-    "timestampMs": 106550,
-    "confidence": 0.891
-  },
-  {
-    "text": " for",
-    "startMs": 106760,
-    "endMs": 106940,
-    "timestampMs": 106850,
-    "confidence": 0.912
-  },
-  {
-    "text": " the",
-    "startMs": 106940,
-    "endMs": 107140,
-    "timestampMs": 107040,
-    "confidence": 0.807
-  },
-  {
-    "text": " future",
-    "startMs": 107140,
-    "endMs": 107500,
-    "timestampMs": 107320,
-    "confidence": 0.985
-  },
-  {
-    "text": " became",
-    "startMs": 107500,
-    "endMs": 107960,
-    "timestampMs": 107730,
-    "confidence": 0.982
-  },
-  {
-    "text": " a",
-    "startMs": 107960,
-    "endMs": 108260,
-    "timestampMs": 108110,
-    "confidence": 0.982
-  },
-  {
-    "text": " place",
-    "startMs": 108260,
-    "endMs": 108600,
-    "timestampMs": 108430,
-    "confidence": 0.995
-  },
-  {
-    "text": " preserved",
-    "startMs": 108600,
-    "endMs": 109060,
-    "timestampMs": 108830,
-    "confidence": 0.408
-  },
-  {
-    "text": " in",
-    "startMs": 109060,
-    "endMs": 109400,
-    "timestampMs": 109230,
-    "confidence": 0.997
-  },
-  {
-    "text": " history.",
-    "startMs": 109400,
-    "endMs": 109840,
-    "timestampMs": 109620,
-    "confidence": 0.998
-  },
-  {
-    "text": " And",
-    "startMs": 110520,
-    "endMs": 110780,
-    "timestampMs": 110650,
+    "startMs": 84680,
+    "endMs": 85280,
+    "timestampMs": 84980,
     "confidence": 0.975
   },
   {
-    "text": " its",
-    "startMs": 110780,
-    "endMs": 111200,
-    "timestampMs": 110990,
-    "confidence": 0.92
+    "text": " empty",
+    "startMs": 85280,
+    "endMs": 85620,
+    "timestampMs": 85450,
+    "confidence": 0.998
   },
   {
-    "text": " story",
-    "startMs": 111200,
-    "endMs": 111500,
-    "timestampMs": 111350,
-    "confidence": 0.865
-  },
-  {
-    "text": " reminds",
-    "startMs": 111500,
-    "endMs": 111980,
-    "timestampMs": 111740,
-    "confidence": 0.78
-  },
-  {
-    "text": " us",
-    "startMs": 111980,
-    "endMs": 112400,
-    "timestampMs": 112190,
-    "confidence": 0.994
-  },
-  {
-    "text": " that",
-    "startMs": 112400,
-    "endMs": 112700,
-    "timestampMs": 112550,
-    "confidence": 0.981
-  },
-  {
-    "text": " the",
-    "startMs": 112700,
-    "endMs": 112980,
-    "timestampMs": 112840,
-    "confidence": 0.928
-  },
-  {
-    "text": " consequences",
-    "startMs": 112980,
-    "endMs": 113500,
-    "timestampMs": 113240,
-    "confidence": 0.957
-  },
-  {
-    "text": " of",
-    "startMs": 113500,
-    "endMs": 113900,
-    "timestampMs": 113700,
-    "confidence": 0.991
-  },
-  {
-    "text": " a",
-    "startMs": 113900,
-    "endMs": 114140,
-    "timestampMs": 114020,
-    "confidence": 0.968
-  },
-  {
-    "text": " single",
-    "startMs": 114140,
-    "endMs": 114460,
-    "timestampMs": 114300,
+    "text": " spaces,",
+    "startMs": 85620,
+    "endMs": 86180,
+    "timestampMs": 85900,
     "confidence": 0.996
   },
   {
-    "text": " disaster",
-    "startMs": 114460,
-    "endMs": 114940,
-    "timestampMs": 114700,
-    "confidence": 0.942
+    "text": " and",
+    "startMs": 86620,
+    "endMs": 86940,
+    "timestampMs": 86780,
+    "confidence": 0.996
   },
   {
-    "text": " can",
-    "startMs": 114940,
-    "endMs": 115380,
-    "timestampMs": 115160,
-    "confidence": 0.972
+    "text": " buildings",
+    "startMs": 86940,
+    "endMs": 87260,
+    "timestampMs": 87100,
+    "confidence": 0.997
   },
   {
-    "text": " last",
-    "startMs": 115380,
-    "endMs": 115800,
-    "timestampMs": 115590,
-    "confidence": 0.981
+    "text": " slowly",
+    "startMs": 87260,
+    "endMs": 87980,
+    "timestampMs": 87620,
+    "confidence": 0.996
+  },
+  {
+    "text": " deteriorated.",
+    "startMs": 87980,
+    "endMs": 88640,
+    "timestampMs": 88310,
+    "confidence": 0.996
+  },
+  {
+    "text": " Today,",
+    "startMs": 89520,
+    "endMs": 90020,
+    "timestampMs": 89770,
+    "confidence": 0.995
+  },
+  {
+    "text": " Pripyat",
+    "startMs": 90500,
+    "endMs": 90780,
+    "timestampMs": 90640,
+    "confidence": 0.887
+  },
+  {
+    "text": " stands",
+    "startMs": 90780,
+    "endMs": 91140,
+    "timestampMs": 90960,
+    "confidence": 0.978
+  },
+  {
+    "text": " as",
+    "startMs": 91140,
+    "endMs": 91480,
+    "timestampMs": 91310,
+    "confidence": 0.999
+  },
+  {
+    "text": " a",
+    "startMs": 91480,
+    "endMs": 91620,
+    "timestampMs": 91550,
+    "confidence": 0.994
+  },
+  {
+    "text": " powerful",
+    "startMs": 91620,
+    "endMs": 92100,
+    "timestampMs": 91860,
+    "confidence": 0.998
+  },
+  {
+    "text": " reminder",
+    "startMs": 92100,
+    "endMs": 92580,
+    "timestampMs": 92340,
+    "confidence": 0.997
+  },
+  {
+    "text": " of",
+    "startMs": 92580,
+    "endMs": 92940,
+    "timestampMs": 92760,
+    "confidence": 0.998
+  },
+  {
+    "text": " the",
+    "startMs": 92940,
+    "endMs": 93140,
+    "timestampMs": 93040,
+    "confidence": 0.992
+  },
+  {
+    "text": " human",
+    "startMs": 93140,
+    "endMs": 93420,
+    "timestampMs": 93280,
+    "confidence": 0.997
+  },
+  {
+    "text": " and",
+    "startMs": 93420,
+    "endMs": 93780,
+    "timestampMs": 93600,
+    "confidence": 0.996
+  },
+  {
+    "text": " environmental",
+    "startMs": 93780,
+    "endMs": 94380,
+    "timestampMs": 94080,
+    "confidence": 0.997
+  },
+  {
+    "text": " consequences",
+    "startMs": 94380,
+    "endMs": 95060,
+    "timestampMs": 94720,
+    "confidence": 0.994
+  },
+  {
+    "text": " of",
+    "startMs": 95060,
+    "endMs": 95500,
+    "timestampMs": 95280,
+    "confidence": 0.999
+  },
+  {
+    "text": " the",
+    "startMs": 95500,
+    "endMs": 95640,
+    "timestampMs": 95570,
+    "confidence": 0.857
+  },
+  {
+    "text": " Chernobyl",
+    "startMs": 95640,
+    "endMs": 96020,
+    "timestampMs": 95830,
+    "confidence": 0.998
+  },
+  {
+    "text": " disaster.",
+    "startMs": 96020,
+    "endMs": 96580,
+    "timestampMs": 96300,
+    "confidence": 0.99
+  },
+  {
+    "text": " A",
+    "startMs": 97240,
+    "endMs": 97500,
+    "timestampMs": 97370,
+    "confidence": 0.995
+  },
+  {
+    "text": " city",
+    "startMs": 97500,
+    "endMs": 97820,
+    "timestampMs": 97660,
+    "confidence": 0.998
+  },
+  {
+    "text": " built",
+    "startMs": 97820,
+    "endMs": 98140,
+    "timestampMs": 97980,
+    "confidence": 0.997
   },
   {
     "text": " for",
-    "startMs": 115800,
-    "endMs": 116060,
-    "timestampMs": 115930,
-    "confidence": 0.96
+    "startMs": 98140,
+    "endMs": 98280,
+    "timestampMs": 98210,
+    "confidence": 0.999
+  },
+  {
+    "text": " the",
+    "startMs": 98280,
+    "endMs": 98480,
+    "timestampMs": 98380,
+    "confidence": 0.998
+  },
+  {
+    "text": " future",
+    "startMs": 98480,
+    "endMs": 98960,
+    "timestampMs": 98720,
+    "confidence": 0.999
+  },
+  {
+    "text": " became",
+    "startMs": 98960,
+    "endMs": 99480,
+    "timestampMs": 99220,
+    "confidence": 0.963
+  },
+  {
+    "text": " a",
+    "startMs": 99480,
+    "endMs": 99740,
+    "timestampMs": 99610,
+    "confidence": 0.999
+  },
+  {
+    "text": " place",
+    "startMs": 99740,
+    "endMs": 100100,
+    "timestampMs": 99920,
+    "confidence": 0.999
+  },
+  {
+    "text": " preserved",
+    "startMs": 100100,
+    "endMs": 100700,
+    "timestampMs": 100400,
+    "confidence": 0.995
+  },
+  {
+    "text": " in",
+    "startMs": 100700,
+    "endMs": 101060,
+    "timestampMs": 100880,
+    "confidence": 0.999
+  },
+  {
+    "text": " history.",
+    "startMs": 101060,
+    "endMs": 101600,
+    "timestampMs": 101330,
+    "confidence": 0.999
+  },
+  {
+    "text": " And",
+    "startMs": 101600,
+    "endMs": 102260,
+    "timestampMs": 101930,
+    "confidence": 0.646
+  },
+  {
+    "text": " its",
+    "startMs": 102260,
+    "endMs": 102520,
+    "timestampMs": 102390,
+    "confidence": 0.885
+  },
+  {
+    "text": " story",
+    "startMs": 102520,
+    "endMs": 102840,
+    "timestampMs": 102680,
+    "confidence": 0.999
+  },
+  {
+    "text": " reminds",
+    "startMs": 102840,
+    "endMs": 103240,
+    "timestampMs": 103040,
+    "confidence": 0.992
+  },
+  {
+    "text": " us",
+    "startMs": 103240,
+    "endMs": 103700,
+    "timestampMs": 103470,
+    "confidence": 0.998
+  },
+  {
+    "text": " that",
+    "startMs": 103700,
+    "endMs": 103920,
+    "timestampMs": 103810,
+    "confidence": 0.989
+  },
+  {
+    "text": " the",
+    "startMs": 103920,
+    "endMs": 104420,
+    "timestampMs": 104170,
+    "confidence": 0.99
+  },
+  {
+    "text": " consequences",
+    "startMs": 104420,
+    "endMs": 104540,
+    "timestampMs": 104480,
+    "confidence": 0.994
+  },
+  {
+    "text": " of",
+    "startMs": 104540,
+    "endMs": 105040,
+    "timestampMs": 104790,
+    "confidence": 0.998
+  },
+  {
+    "text": " a",
+    "startMs": 105040,
+    "endMs": 105260,
+    "timestampMs": 105150,
+    "confidence": 0.997
+  },
+  {
+    "text": " single",
+    "startMs": 105260,
+    "endMs": 105480,
+    "timestampMs": 105370,
+    "confidence": 0.997
+  },
+  {
+    "text": " disaster",
+    "startMs": 105480,
+    "endMs": 106020,
+    "timestampMs": 105750,
+    "confidence": 0.988
+  },
+  {
+    "text": " can",
+    "startMs": 106020,
+    "endMs": 106640,
+    "timestampMs": 106330,
+    "confidence": 0.979
+  },
+  {
+    "text": " last",
+    "startMs": 106640,
+    "endMs": 107040,
+    "timestampMs": 106840,
+    "confidence": 0.997
+  },
+  {
+    "text": " for",
+    "startMs": 107040,
+    "endMs": 107380,
+    "timestampMs": 107210,
+    "confidence": 0.998
   },
   {
     "text": " generations.",
-    "startMs": 116060,
-    "endMs": 116520,
-    "timestampMs": 116290,
-    "confidence": 0.983
+    "startMs": 107380,
+    "endMs": 108020,
+    "timestampMs": 107700,
+    "confidence": 0.997
   }
 ]

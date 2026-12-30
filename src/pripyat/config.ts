@@ -36,7 +36,7 @@ const RAW_SCENES = [
     number: 1,
     title: 'Pripyat, Ukraine',
     subtitle: 'Exclusion Zone • Abandoned City',
-    durationSec: 13, // 0-13s (narration 2-12.6s: Imagine waking up... This is Pripyat, Ukraine.)
+    durationSec: 13.0, // 0.0-13.0s (390f) — lead-in 0-2s + "Imagine waking up... Ukraine." (ends 12.56s)
     previewSec: 5.5,
   },
   {
@@ -45,7 +45,7 @@ const RAW_SCENES = [
     number: 2,
     title: 'A Modern Soviet City',
     subtitle: 'Built in 1970 • Nearly 49,000 Residents',
-    durationSec: 22, // 13-35s (Built in 1970... Nearly 49,000 people called this city home.)
+    durationSec: 19.5, // 13.0-32.5s (585f) — "Built in 1970... home." (13.34-32.12s)
     previewSec: 8.5,
   },
   {
@@ -54,8 +54,8 @@ const RAW_SCENES = [
     number: 3,
     title: 'Chernobyl Nuclear Power Plant',
     subtitle: 'April 26, 1986 • Northern Ukraine',
-    durationSec: 9, // 35-44s (But on April 26, 1986, a devastating accident occurred...)
-    previewSec: 4.5,
+    durationSec: 7.5, // 32.5-40.0s (225f) — "But on April 26, 1986... plant." (32.72-39.64s)
+    previewSec: 4.0,
   },
   {
     id: 'pripyat-04',
@@ -63,8 +63,8 @@ const RAW_SCENES = [
     number: 4,
     title: 'Reactor Number Four',
     subtitle: 'April 26, 1986 • Accident',
-    durationSec: 9, // 44-53s (Reactor Number Four was destroyed...)
-    previewSec: 4.5,
+    durationSec: 6.5, // 40.0-46.5s (195f) — "Reactor number four... environment." (40.28-46.04s)
+    previewSec: 3.5,
   },
   {
     id: 'pripyat-05',
@@ -72,7 +72,7 @@ const RAW_SCENES = [
     number: 5,
     title: 'Growing Uncertainty',
     subtitle: 'Pripyat • April 26, 1986',
-    durationSec: 8, // 53-61s (At first, daily life... preparing an evacuation.)
+    durationSec: 8.0, // 46.5-54.5s (240f) — "At first, daily life... evacuation." (46.68-54.14s)
     previewSec: 4.0,
   },
   {
@@ -81,8 +81,8 @@ const RAW_SCENES = [
     number: 6,
     title: 'The Evacuation',
     subtitle: 'April 27, 1986 • Temporary Departure',
-    durationSec: 21, // 61-82s (On April 27, buses arrived... But that return never happened.)
-    previewSec: 9.0,
+    durationSec: 18.5, // 54.5-73.0s (555f) — "On April 27... return never happened." (54.94-72.46s)
+    previewSec: 8.5,
   },
   {
     id: 'pripyat-07',
@@ -90,7 +90,7 @@ const RAW_SCENES = [
     number: 7,
     title: 'Nature Reclaims the City',
     subtitle: 'Decades After Abandonment',
-    durationSec: 17, // 82-99s (Pripyat remained abandoned... buildings slowly deteriorated.)
+    durationSec: 18.0, // 73.0-91.0s (540f) — "Pripyat remained abandoned... deteriorated." (73.30-90.64s)
     previewSec: 7.5,
   },
   {
@@ -99,7 +99,7 @@ const RAW_SCENES = [
     number: 8,
     title: 'The City That Time Forgot',
     subtitle: 'Historical Legacy • Pripyat, Ukraine',
-    durationSec: 31, // 99-130s (Today, Pripyat stands... can last for generations + closing hold)
+    durationSec: 39.0, // 91.0-130.0s (1170f) — "Today, Pripyat... generations." (91.52-110.02s) + 20s closing hold
     previewSec: 10.0,
   },
 ] as const;
