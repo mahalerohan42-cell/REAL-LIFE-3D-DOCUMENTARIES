@@ -7,6 +7,10 @@ import {
   VIDEO_CONFIG,
 } from './config/video';
 import {TestScene} from './scenes/TestScene';
+import {
+  SAMPLE_SCENE_CONFIG,
+  SampleDocumentaryScene,
+} from './scenes/SampleDocumentaryScene';
 import {FullDocumentary} from './scenes/FullDocumentary';
 import {Scene01Intro} from './scenes/Scene01Intro';
 import {Scene02Expedition} from './scenes/Scene02Expedition';
@@ -17,12 +21,22 @@ import {Scene05Conclusion} from './scenes/Scene05Conclusion';
 /**
  * Remotion Root — registers:
  * 1. Full-Documentary (2m10s = 3900 frames @ 1920x1080 30 FPS)
- * 2. Test-Scene (10s fast pipeline check)
- * 3. Every individual scene inside "Scene-Previews" for scene-by-scene review
+ * 2. Sample-Documentary-Scene (13s STYLE.md realistic sample preview)
+ * 3. Test-Scene (10s fast pipeline check)
+ * 4. Every individual scene inside "Scene-Previews" for scene-by-scene review
  */
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id={SAMPLE_SCENE_CONFIG.compositionId}
+        component={SampleDocumentaryScene}
+        durationInFrames={SAMPLE_SCENE_CONFIG.durationFrames}
+        fps={VIDEO_CONFIG.fps}
+        width={VIDEO_CONFIG.width}
+        height={VIDEO_CONFIG.height}
+      />
+
       <Composition
         id="Full-Documentary"
         component={FullDocumentary}

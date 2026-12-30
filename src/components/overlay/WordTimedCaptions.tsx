@@ -82,23 +82,29 @@ export const WordTimedCaptions: React.FC<WordTimedCaptionsProps> = ({
           }}
         >
           {activePage.words.map((word, idx) => {
+            const nextWord = activePage.words[idx + 1];
+            const wordEnd = nextWord
+              ? Math.min(word.endMs, nextWord.startMs)
+              : word.endMs + 40;
             const isActive =
-              currentMs >= word.startMs - 30 && currentMs <= word.endMs + 40;
-            const isPast = currentMs > word.endMs + 40;
+              currentMs >= word.startMs && currentMs < wordEnd;
+            const isPast = currentMs >= wordEnd;
             return (
               <span
                 key={`${word.startMs}-${idx}`}
                 style={{
                   display: 'inline-block',
-                  marginRight: 11,
+                  marginLeft: 4,
+                  marginRight: 12,
+                  padding: '0 2px',
                   color: isActive
                     ? '#ffd166'
                     : isPast
                       ? '#ffffff'
                       : 'rgba(235, 240, 248, 0.78)',
-                  transform: isActive ? 'scale(1.06)' : 'scale(1)',
+                  transform: isActive ? 'scale(1.05)' : 'scale(1)',
                   textShadow: isActive
-                    ? '0 0 18px rgba(255, 209, 102, 0.5)'
+                    ? '0 0 18px rgba(255, 209, 102, 0.45)'
                     : '0 2px 6px rgba(0, 0, 0, 0.5)',
                 }}
               >

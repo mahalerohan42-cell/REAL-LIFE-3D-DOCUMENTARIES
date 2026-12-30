@@ -1,0 +1,184 @@
+[
+  {
+    "text": " Surface",
+    "startMs": 0,
+    "endMs": 540,
+    "timestampMs": 270,
+    "confidence": 0.67
+  },
+  {
+    "text": " weather",
+    "startMs": 540,
+    "endMs": 940,
+    "timestampMs": 740,
+    "confidence": 0.925
+  },
+  {
+    "text": " stations",
+    "startMs": 940,
+    "endMs": 1520,
+    "timestampMs": 1230,
+    "confidence": 0.744
+  },
+  {
+    "text": " record",
+    "startMs": 1520,
+    "endMs": 1980,
+    "timestampMs": 1750,
+    "confidence": 0.848
+  },
+  {
+    "text": " temperature,",
+    "startMs": 1980,
+    "endMs": 2640,
+    "timestampMs": 2310,
+    "confidence": 0.991
+  },
+  {
+    "text": " wind",
+    "startMs": 3040,
+    "endMs": 3340,
+    "timestampMs": 3190,
+    "confidence": 0.966
+  },
+  {
+    "text": " speed,",
+    "startMs": 3340,
+    "endMs": 3740,
+    "timestampMs": 3540,
+    "confidence": 0.911
+  },
+  {
+    "text": " and",
+    "startMs": 4180,
+    "endMs": 4260,
+    "timestampMs": 4220,
+    "confidence": 0.976
+  },
+  {
+    "text": " air",
+    "startMs": 4260,
+    "endMs": 4400,
+    "timestampMs": 4330,
+    "confidence": 0.66
+  },
+  {
+    "text": " pressure",
+    "startMs": 4400,
+    "endMs": 4740,
+    "timestampMs": 4570,
+    "confidence": 0.91
+  },
+  {
+    "text": " each",
+    "startMs": 4740,
+    "endMs": 5100,
+    "timestampMs": 4920,
+    "confidence": 0.922
+  },
+  {
+    "text": " hour.",
+    "startMs": 5100,
+    "endMs": 5780,
+    "timestampMs": 5440,
+    "confidence": 0.996
+  },
+  {
+    "text": " Scientists",
+    "startMs": 6140,
+    "endMs": 6340,
+    "timestampMs": 6240,
+    "confidence": 0.767
+  },
+  {
+    "text": " separate",
+    "startMs": 6340,
+    "endMs": 6860,
+    "timestampMs": 6600,
+    "confidence": 0.821
+  },
+  {
+    "text": " these",
+    "startMs": 6860,
+    "endMs": 7160,
+    "timestampMs": 7010,
+    "confidence": 0.9
+  },
+  {
+    "text": " confirmed",
+    "startMs": 7160,
+    "endMs": 7760,
+    "timestampMs": 7460,
+    "confidence": 0.956
+  },
+  {
+    "text": " readings",
+    "startMs": 7760,
+    "endMs": 8200,
+    "timestampMs": 7980,
+    "confidence": 0.988
+  },
+  {
+    "text": " from",
+    "startMs": 8200,
+    "endMs": 8700,
+    "timestampMs": 8450,
+    "confidence": 0.989
+  },
+  {
+    "text": " forecast",
+    "startMs": 8700,
+    "endMs": 9100,
+    "timestampMs": 8900,
+    "confidence": 0.971
+  },
+  {
+    "text": " models",
+    "startMs": 9100,
+    "endMs": 9600,
+    "timestampMs": 9350,
+    "confidence": 0.986
+  },
+  {
+    "text": " when",
+    "startMs": 9600,
+    "endMs": 9900,
+    "timestampMs": 9750,
+    "confidence": 0.965
+  },
+  {
+    "text": " studying",
+    "startMs": 9900,
+    "endMs": 10300,
+    "timestampMs": 10100,
+    "confidence": 0.527
+  },
+  {
+    "text": " long",
+    "startMs": 10300,
+    "endMs": 10640,
+    "timestampMs": 10470,
+    "confidence": 0.994
+  },
+  {
+    "text": " term",
+    "startMs": 10640,
+    "endMs": 10980,
+    "timestampMs": 10810,
+    "confidence": 0.57
+  },
+  {
+    "text": " climate",
+    "startMs": 10980,
+    "endMs": 11340,
+    "timestampMs": 11160,
+    "confidence": 0.99
+  },
+  {
+    "text": " change.",
+    "startMs": 11340,
+    "endMs": 11940,
+    "timestampMs": 11640,
+    "confidence": 0.995
+  }
+]

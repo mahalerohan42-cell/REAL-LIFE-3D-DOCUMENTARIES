@@ -1,0 +1,1 @@
+Surface weather stations record temperature, wind speed, and air pressure each hour. Scientists separate these confirmed readings from forecast models when studying long-term climate change.

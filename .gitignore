@@ -7,3 +7,4 @@ dist/
 __pycache__/
 *.pyc
 .remotion/
+public/pripyat/audio/master-mix.wav

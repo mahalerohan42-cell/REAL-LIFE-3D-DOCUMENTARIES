@@ -178,13 +178,21 @@ export const ProceduralCharacter: React.FC<ProceduralCharacterProps> = ({
             position={[-0.24 * b, 0.46, 0]}
             rotation={[j.leftArmX, 0, j.leftArmZ]}
           >
+            <mesh castShadow position={[0, 0, 0]}>
+              <sphereGeometry args={[0.062 * b, 10, 10]} />
+              <meshStandardMaterial color={profile.jacketColor} roughness={0.7} />
+            </mesh>
             <mesh castShadow receiveShadow position={[0, -0.14, 0]}>
-              <capsuleGeometry args={[0.055 * b, 0.2, 6, 10]} />
+              <capsuleGeometry args={[0.055 * b, 0.22, 6, 10]} />
               <meshStandardMaterial color={profile.jacketColor} roughness={0.7} />
             </mesh>
             <group position={[0, -0.28, 0]} rotation={[j.leftForearmX, 0, 0]}>
+              <mesh castShadow position={[0, 0, 0]}>
+                <sphereGeometry args={[0.05 * b, 10, 10]} />
+                <meshStandardMaterial color={profile.jacketColor} roughness={0.7} />
+              </mesh>
               <mesh castShadow receiveShadow position={[0, -0.13, 0]}>
-                <capsuleGeometry args={[0.046 * b, 0.18, 6, 10]} />
+                <capsuleGeometry args={[0.046 * b, 0.19, 6, 10]} />
                 <meshStandardMaterial color={profile.jacketColor} roughness={0.7} />
               </mesh>
               {/* Hand */}
@@ -200,13 +208,21 @@ export const ProceduralCharacter: React.FC<ProceduralCharacterProps> = ({
             position={[0.24 * b, 0.46, 0]}
             rotation={[j.rightArmX, 0, j.rightArmZ]}
           >
+            <mesh castShadow position={[0, 0, 0]}>
+              <sphereGeometry args={[0.062 * b, 10, 10]} />
+              <meshStandardMaterial color={profile.jacketColor} roughness={0.7} />
+            </mesh>
             <mesh castShadow receiveShadow position={[0, -0.14, 0]}>
-              <capsuleGeometry args={[0.055 * b, 0.2, 6, 10]} />
+              <capsuleGeometry args={[0.055 * b, 0.22, 6, 10]} />
               <meshStandardMaterial color={profile.jacketColor} roughness={0.7} />
             </mesh>
             <group position={[0, -0.28, 0]} rotation={[j.rightForearmX, 0, 0]}>
+              <mesh castShadow position={[0, 0, 0]}>
+                <sphereGeometry args={[0.05 * b, 10, 10]} />
+                <meshStandardMaterial color={profile.jacketColor} roughness={0.7} />
+              </mesh>
               <mesh castShadow receiveShadow position={[0, -0.13, 0]}>
-                <capsuleGeometry args={[0.046 * b, 0.18, 6, 10]} />
+                <capsuleGeometry args={[0.046 * b, 0.19, 6, 10]} />
                 <meshStandardMaterial color={profile.jacketColor} roughness={0.7} />
               </mesh>
               <mesh castShadow position={[0, -0.26, 0]}>
