@@ -1,0 +1,1857 @@
+[
+  {
+    "text": " 15",
+    "startMs": 0,
+    "endMs": 740,
+    "timestampMs": 370,
+    "confidence": 0.728
+  },
+  {
+    "text": " kilometers",
+    "startMs": 740,
+    "endMs": 1120,
+    "timestampMs": 930,
+    "confidence": 0.352
+  },
+  {
+    "text": " off",
+    "startMs": 1120,
+    "endMs": 1520,
+    "timestampMs": 1320,
+    "confidence": 0.98
+  },
+  {
+    "text": " the",
+    "startMs": 1520,
+    "endMs": 1680,
+    "timestampMs": 1600,
+    "confidence": 0.986
+  },
+  {
+    "text": " coast",
+    "startMs": 1680,
+    "endMs": 1860,
+    "timestampMs": 1770,
+    "confidence": 0.989
+  },
+  {
+    "text": " of",
+    "startMs": 1860,
+    "endMs": 2020,
+    "timestampMs": 1940,
+    "confidence": 0.998
+  },
+  {
+    "text": " Nagasaki,",
+    "startMs": 2020,
+    "endMs": 2560,
+    "timestampMs": 2290,
+    "confidence": 0.992
+  },
+  {
+    "text": " Japan,",
+    "startMs": 2940,
+    "endMs": 3300,
+    "timestampMs": 3120,
+    "confidence": 0.997
+  },
+  {
+    "text": " a",
+    "startMs": 3760,
+    "endMs": 3840,
+    "timestampMs": 3800,
+    "confidence": 0.986
+  },
+  {
+    "text": " silhouette",
+    "startMs": 3760,
+    "endMs": 4000,
+    "timestampMs": 3880,
+    "confidence": 0.995
+  },
+  {
+    "text": " of",
+    "startMs": 4000,
+    "endMs": 4240,
+    "timestampMs": 4120,
+    "confidence": 0.999
+  },
+  {
+    "text": " concrete",
+    "startMs": 4240,
+    "endMs": 4620,
+    "timestampMs": 4430,
+    "confidence": 0.998
+  },
+  {
+    "text": " rises",
+    "startMs": 4620,
+    "endMs": 4980,
+    "timestampMs": 4800,
+    "confidence": 0.921
+  },
+  {
+    "text": " from",
+    "startMs": 4980,
+    "endMs": 5260,
+    "timestampMs": 5120,
+    "confidence": 0.999
+  },
+  {
+    "text": " the",
+    "startMs": 5260,
+    "endMs": 5420,
+    "timestampMs": 5340,
+    "confidence": 0.997
+  },
+  {
+    "text": " open",
+    "startMs": 5420,
+    "endMs": 5680,
+    "timestampMs": 5550,
+    "confidence": 0.789
+  },
+  {
+    "text": " sea.",
+    "startMs": 5680,
+    "endMs": 6360,
+    "timestampMs": 6020,
+    "confidence": 0.994
+  },
+  {
+    "text": " This",
+    "startMs": 6840,
+    "endMs": 7040,
+    "timestampMs": 6940,
+    "confidence": 0.988
+  },
+  {
+    "text": " is",
+    "startMs": 7040,
+    "endMs": 7260,
+    "timestampMs": 7150,
+    "confidence": 0.996
+  },
+  {
+    "text": " Hashima",
+    "startMs": 7260,
+    "endMs": 7660,
+    "timestampMs": 7460,
+    "confidence": 0.643
+  },
+  {
+    "text": " Island,",
+    "startMs": 7660,
+    "endMs": 8020,
+    "timestampMs": 7840,
+    "confidence": 0.9
+  },
+  {
+    "text": " known",
+    "startMs": 8280,
+    "endMs": 8500,
+    "timestampMs": 8390,
+    "confidence": 0.992
+  },
+  {
+    "text": " across",
+    "startMs": 8500,
+    "endMs": 8800,
+    "timestampMs": 8650,
+    "confidence": 0.998
+  },
+  {
+    "text": " the",
+    "startMs": 8800,
+    "endMs": 9020,
+    "timestampMs": 8910,
+    "confidence": 0.998
+  },
+  {
+    "text": " world",
+    "startMs": 9020,
+    "endMs": 9200,
+    "timestampMs": 9110,
+    "confidence": 0.992
+  },
+  {
+    "text": " as",
+    "startMs": 9200,
+    "endMs": 9380,
+    "timestampMs": 9290,
+    "confidence": 0.993
+  },
+  {
+    "text": " Gunkinjima,",
+    "startMs": 9380,
+    "endMs": 9920,
+    "timestampMs": 9650,
+    "confidence": 0.579
+  },
+  {
+    "text": " Battleship",
+    "startMs": 10360,
+    "endMs": 10660,
+    "timestampMs": 10510,
+    "confidence": 0.714
+  },
+  {
+    "text": " Island.",
+    "startMs": 10660,
+    "endMs": 11040,
+    "timestampMs": 10850,
+    "confidence": 0.963
+  },
+  {
+    "text": " In",
+    "startMs": 11920,
+    "endMs": 12120,
+    "timestampMs": 12020,
+    "confidence": 0.992
+  },
+  {
+    "text": " 1890,",
+    "startMs": 12120,
+    "endMs": 12760,
+    "timestampMs": 12440,
+    "confidence": 0.996
+  },
+  {
+    "text": " Mitsubishi",
+    "startMs": 13200,
+    "endMs": 13620,
+    "timestampMs": 13410,
+    "confidence": 0.997
+  },
+  {
+    "text": " acquired",
+    "startMs": 13620,
+    "endMs": 14000,
+    "timestampMs": 13810,
+    "confidence": 0.999
+  },
+  {
+    "text": " the",
+    "startMs": 14000,
+    "endMs": 14280,
+    "timestampMs": 14140,
+    "confidence": 0.998
+  },
+  {
+    "text": " island",
+    "startMs": 14280,
+    "endMs": 14480,
+    "timestampMs": 14380,
+    "confidence": 0.959
+  },
+  {
+    "text": " to",
+    "startMs": 14480,
+    "endMs": 14800,
+    "timestampMs": 14640,
+    "confidence": 0.998
+  },
+  {
+    "text": " extract",
+    "startMs": 14800,
+    "endMs": 15100,
+    "timestampMs": 14950,
+    "confidence": 0.995
+  },
+  {
+    "text": " rich",
+    "startMs": 15100,
+    "endMs": 15420,
+    "timestampMs": 15260,
+    "confidence": 0.993
+  },
+  {
+    "text": " coal",
+    "startMs": 15420,
+    "endMs": 15740,
+    "timestampMs": 15580,
+    "confidence": 0.983
+  },
+  {
+    "text": " seams",
+    "startMs": 15740,
+    "endMs": 16060,
+    "timestampMs": 15900,
+    "confidence": 0.503
+  },
+  {
+    "text": " running",
+    "startMs": 16060,
+    "endMs": 16320,
+    "timestampMs": 16190,
+    "confidence": 0.996
+  },
+  {
+    "text": " deep",
+    "startMs": 16320,
+    "endMs": 16600,
+    "timestampMs": 16460,
+    "confidence": 0.999
+  },
+  {
+    "text": " beneath",
+    "startMs": 16600,
+    "endMs": 16900,
+    "timestampMs": 16750,
+    "confidence": 1.0
+  },
+  {
+    "text": " the",
+    "startMs": 16900,
+    "endMs": 17160,
+    "timestampMs": 17030,
+    "confidence": 0.999
+  },
+  {
+    "text": " seabed.",
+    "startMs": 17160,
+    "endMs": 17500,
+    "timestampMs": 17330,
+    "confidence": 0.689
+  },
+  {
+    "text": " Massive",
+    "startMs": 18460,
+    "endMs": 18740,
+    "timestampMs": 18600,
+    "confidence": 0.903
+  },
+  {
+    "text": " seawalls",
+    "startMs": 18740,
+    "endMs": 19160,
+    "timestampMs": 18950,
+    "confidence": 0.712
+  },
+  {
+    "text": " rose",
+    "startMs": 19160,
+    "endMs": 19480,
+    "timestampMs": 19320,
+    "confidence": 0.997
+  },
+  {
+    "text": " to",
+    "startMs": 19480,
+    "endMs": 19680,
+    "timestampMs": 19580,
+    "confidence": 1.0
+  },
+  {
+    "text": " hold",
+    "startMs": 19680,
+    "endMs": 19820,
+    "timestampMs": 19750,
+    "confidence": 0.892
+  },
+  {
+    "text": " back",
+    "startMs": 19820,
+    "endMs": 20080,
+    "timestampMs": 19950,
+    "confidence": 0.894
+  },
+  {
+    "text": " typhoons,",
+    "startMs": 20080,
+    "endMs": 20580,
+    "timestampMs": 20330,
+    "confidence": 0.94
+  },
+  {
+    "text": " while",
+    "startMs": 20940,
+    "endMs": 21140,
+    "timestampMs": 21040,
+    "confidence": 0.996
+  },
+  {
+    "text": " shaft",
+    "startMs": 21140,
+    "endMs": 21460,
+    "timestampMs": 21300,
+    "confidence": 0.953
+  },
+  {
+    "text": " towers,",
+    "startMs": 21460,
+    "endMs": 21780,
+    "timestampMs": 21620,
+    "confidence": 0.994
+  },
+  {
+    "text": " cranes,",
+    "startMs": 22160,
+    "endMs": 22500,
+    "timestampMs": 22330,
+    "confidence": 0.977
+  },
+  {
+    "text": " and",
+    "startMs": 22880,
+    "endMs": 23060,
+    "timestampMs": 22970,
+    "confidence": 0.999
+  },
+  {
+    "text": " steel",
+    "startMs": 23060,
+    "endMs": 23340,
+    "timestampMs": 23200,
+    "confidence": 0.989
+  },
+  {
+    "text": " conveyors",
+    "startMs": 23340,
+    "endMs": 23760,
+    "timestampMs": 23550,
+    "confidence": 0.815
+  },
+  {
+    "text": " transformed",
+    "startMs": 23760,
+    "endMs": 24380,
+    "timestampMs": 24070,
+    "confidence": 0.978
+  },
+  {
+    "text": " bare",
+    "startMs": 24380,
+    "endMs": 24700,
+    "timestampMs": 24540,
+    "confidence": 0.545
+  },
+  {
+    "text": " rock",
+    "startMs": 24700,
+    "endMs": 24900,
+    "timestampMs": 24800,
+    "confidence": 0.971
+  },
+  {
+    "text": " into",
+    "startMs": 24900,
+    "endMs": 25120,
+    "timestampMs": 25010,
+    "confidence": 0.999
+  },
+  {
+    "text": " an",
+    "startMs": 25120,
+    "endMs": 25320,
+    "timestampMs": 25220,
+    "confidence": 0.998
+  },
+  {
+    "text": " industrial",
+    "startMs": 25320,
+    "endMs": 25740,
+    "timestampMs": 25530,
+    "confidence": 0.998
+  },
+  {
+    "text": " fortress.",
+    "startMs": 25740,
+    "endMs": 26200,
+    "timestampMs": 25970,
+    "confidence": 0.997
+  },
+  {
+    "text": " By",
+    "startMs": 26980,
+    "endMs": 27280,
+    "timestampMs": 27130,
+    "confidence": 0.283
+  },
+  {
+    "text": " 1959,",
+    "startMs": 27280,
+    "endMs": 28160,
+    "timestampMs": 27720,
+    "confidence": 0.989
+  },
+  {
+    "text": " more",
+    "startMs": 28640,
+    "endMs": 28760,
+    "timestampMs": 28700,
+    "confidence": 0.984
+  },
+  {
+    "text": " than",
+    "startMs": 28760,
+    "endMs": 29140,
+    "timestampMs": 28950,
+    "confidence": 0.998
+  },
+  {
+    "text": " 5,200",
+    "startMs": 29140,
+    "endMs": 29880,
+    "timestampMs": 29510,
+    "confidence": 0.945
+  },
+  {
+    "text": " people",
+    "startMs": 29880,
+    "endMs": 30320,
+    "timestampMs": 30100,
+    "confidence": 0.996
+  },
+  {
+    "text": " lived",
+    "startMs": 30320,
+    "endMs": 30580,
+    "timestampMs": 30450,
+    "confidence": 0.997
+  },
+  {
+    "text": " on",
+    "startMs": 30580,
+    "endMs": 30760,
+    "timestampMs": 30670,
+    "confidence": 0.994
+  },
+  {
+    "text": " just",
+    "startMs": 30760,
+    "endMs": 31100,
+    "timestampMs": 30930,
+    "confidence": 0.996
+  },
+  {
+    "text": " 6.3",
+    "startMs": 31100,
+    "endMs": 31800,
+    "timestampMs": 31450,
+    "confidence": 0.984
+  },
+  {
+    "text": " hectares,",
+    "startMs": 31800,
+    "endMs": 32180,
+    "timestampMs": 31990,
+    "confidence": 0.992
+  },
+  {
+    "text": " one",
+    "startMs": 32680,
+    "endMs": 32800,
+    "timestampMs": 32740,
+    "confidence": 0.985
+  },
+  {
+    "text": " of",
+    "startMs": 32800,
+    "endMs": 32940,
+    "timestampMs": 32870,
+    "confidence": 0.999
+  },
+  {
+    "text": " the",
+    "startMs": 32940,
+    "endMs": 33120,
+    "timestampMs": 33030,
+    "confidence": 0.999
+  },
+  {
+    "text": " highest",
+    "startMs": 33120,
+    "endMs": 33280,
+    "timestampMs": 33200,
+    "confidence": 0.997
+  },
+  {
+    "text": " population",
+    "startMs": 33280,
+    "endMs": 33840,
+    "timestampMs": 33560,
+    "confidence": 0.975
+  },
+  {
+    "text": " densities",
+    "startMs": 33840,
+    "endMs": 34280,
+    "timestampMs": 34060,
+    "confidence": 0.997
+  },
+  {
+    "text": " ever",
+    "startMs": 34280,
+    "endMs": 34660,
+    "timestampMs": 34470,
+    "confidence": 0.997
+  },
+  {
+    "text": " recorded.",
+    "startMs": 34660,
+    "endMs": 35160,
+    "timestampMs": 34910,
+    "confidence": 0.997
+  },
+  {
+    "text": " Stacked",
+    "startMs": 36080,
+    "endMs": 36380,
+    "timestampMs": 36230,
+    "confidence": 0.776
+  },
+  {
+    "text": " concrete",
+    "startMs": 36380,
+    "endMs": 36780,
+    "timestampMs": 36580,
+    "confidence": 0.986
+  },
+  {
+    "text": " apartments",
+    "startMs": 36780,
+    "endMs": 37320,
+    "timestampMs": 37050,
+    "confidence": 0.928
+  },
+  {
+    "text": " stood",
+    "startMs": 37320,
+    "endMs": 37540,
+    "timestampMs": 37430,
+    "confidence": 0.999
+  },
+  {
+    "text": " beside",
+    "startMs": 37540,
+    "endMs": 37880,
+    "timestampMs": 37710,
+    "confidence": 0.909
+  },
+  {
+    "text": " schools,",
+    "startMs": 37880,
+    "endMs": 38380,
+    "timestampMs": 38130,
+    "confidence": 0.997
+  },
+  {
+    "text": " a",
+    "startMs": 38660,
+    "endMs": 38800,
+    "timestampMs": 38730,
+    "confidence": 0.997
+  },
+  {
+    "text": " hospital,",
+    "startMs": 38800,
+    "endMs": 39100,
+    "timestampMs": 38950,
+    "confidence": 0.997
+  },
+  {
+    "text": " shops,",
+    "startMs": 39500,
+    "endMs": 39820,
+    "timestampMs": 39660,
+    "confidence": 0.995
+  },
+  {
+    "text": " and",
+    "startMs": 40060,
+    "endMs": 40260,
+    "timestampMs": 40160,
+    "confidence": 0.999
+  },
+  {
+    "text": " rooftop",
+    "startMs": 40260,
+    "endMs": 40600,
+    "timestampMs": 40430,
+    "confidence": 0.99
+  },
+  {
+    "text": " gardens",
+    "startMs": 40600,
+    "endMs": 41100,
+    "timestampMs": 40850,
+    "confidence": 0.997
+  },
+  {
+    "text": " forming",
+    "startMs": 41100,
+    "endMs": 41680,
+    "timestampMs": 41390,
+    "confidence": 0.6
+  },
+  {
+    "text": " a",
+    "startMs": 41680,
+    "endMs": 41920,
+    "timestampMs": 41800,
+    "confidence": 0.999
+  },
+  {
+    "text": " self",
+    "startMs": 41920,
+    "endMs": 42080,
+    "timestampMs": 42000,
+    "confidence": 0.969
+  },
+  {
+    "text": " -contained",
+    "startMs": 42080,
+    "endMs": 42380,
+    "timestampMs": 42230,
+    "confidence": 0.941
+  },
+  {
+    "text": " city",
+    "startMs": 42380,
+    "endMs": 42740,
+    "timestampMs": 42560,
+    "confidence": 0.998
+  },
+  {
+    "text": " without",
+    "startMs": 42740,
+    "endMs": 43100,
+    "timestampMs": 42920,
+    "confidence": 0.966
+  },
+  {
+    "text": " roads",
+    "startMs": 43100,
+    "endMs": 43420,
+    "timestampMs": 43260,
+    "confidence": 0.997
+  },
+  {
+    "text": " or",
+    "startMs": 43420,
+    "endMs": 43680,
+    "timestampMs": 43550,
+    "confidence": 0.997
+  },
+  {
+    "text": " cars.",
+    "startMs": 43680,
+    "endMs": 44100,
+    "timestampMs": 43890,
+    "confidence": 0.998
+  },
+  {
+    "text": " Yet",
+    "startMs": 44920,
+    "endMs": 45140,
+    "timestampMs": 45030,
+    "confidence": 0.96
+  },
+  {
+    "text": " Hashima",
+    "startMs": 45140,
+    "endMs": 45620,
+    "timestampMs": 45380,
+    "confidence": 0.519
+  },
+  {
+    "text": " also",
+    "startMs": 45620,
+    "endMs": 46000,
+    "timestampMs": 45810,
+    "confidence": 0.998
+  },
+  {
+    "text": " carries",
+    "startMs": 46000,
+    "endMs": 46260,
+    "timestampMs": 46130,
+    "confidence": 0.984
+  },
+  {
+    "text": " a",
+    "startMs": 46260,
+    "endMs": 46480,
+    "timestampMs": 46370,
+    "confidence": 0.998
+  },
+  {
+    "text": " painful",
+    "startMs": 46480,
+    "endMs": 46760,
+    "timestampMs": 46620,
+    "confidence": 0.997
+  },
+  {
+    "text": " history.",
+    "startMs": 46760,
+    "endMs": 47320,
+    "timestampMs": 47040,
+    "confidence": 0.999
+  },
+  {
+    "text": " During",
+    "startMs": 48080,
+    "endMs": 48280,
+    "timestampMs": 48180,
+    "confidence": 0.998
+  },
+  {
+    "text": " the",
+    "startMs": 48280,
+    "endMs": 48800,
+    "timestampMs": 48540,
+    "confidence": 0.999
+  },
+  {
+    "text": " 1930s",
+    "startMs": 48800,
+    "endMs": 49220,
+    "timestampMs": 49010,
+    "confidence": 0.991
+  },
+  {
+    "text": " and",
+    "startMs": 49220,
+    "endMs": 49360,
+    "timestampMs": 49290,
+    "confidence": 0.629
+  },
+  {
+    "text": " World",
+    "startMs": 49360,
+    "endMs": 49600,
+    "timestampMs": 49480,
+    "confidence": 0.935
+  },
+  {
+    "text": " War",
+    "startMs": 49600,
+    "endMs": 49840,
+    "timestampMs": 49720,
+    "confidence": 0.999
+  },
+  {
+    "text": " II,",
+    "startMs": 49840,
+    "endMs": 50200,
+    "timestampMs": 50020,
+    "confidence": 0.922
+  },
+  {
+    "text": " Koreans",
+    "startMs": 50700,
+    "endMs": 50780,
+    "timestampMs": 50740,
+    "confidence": 0.986
+  },
+  {
+    "text": " and",
+    "startMs": 50700,
+    "endMs": 50960,
+    "timestampMs": 50830,
+    "confidence": 0.999
+  },
+  {
+    "text": " others",
+    "startMs": 50960,
+    "endMs": 51180,
+    "timestampMs": 51070,
+    "confidence": 0.998
+  },
+  {
+    "text": " were",
+    "startMs": 51180,
+    "endMs": 51440,
+    "timestampMs": 51310,
+    "confidence": 0.999
+  },
+  {
+    "text": " brought",
+    "startMs": 51440,
+    "endMs": 51640,
+    "timestampMs": 51540,
+    "confidence": 0.97
+  },
+  {
+    "text": " against",
+    "startMs": 51640,
+    "endMs": 51920,
+    "timestampMs": 51780,
+    "confidence": 0.997
+  },
+  {
+    "text": " their",
+    "startMs": 51920,
+    "endMs": 52140,
+    "timestampMs": 52030,
+    "confidence": 0.999
+  },
+  {
+    "text": " will",
+    "startMs": 52140,
+    "endMs": 52280,
+    "timestampMs": 52210,
+    "confidence": 0.978
+  },
+  {
+    "text": " and",
+    "startMs": 52280,
+    "endMs": 52500,
+    "timestampMs": 52390,
+    "confidence": 0.964
+  },
+  {
+    "text": " forced",
+    "startMs": 52500,
+    "endMs": 52740,
+    "timestampMs": 52620,
+    "confidence": 0.583
+  },
+  {
+    "text": " to",
+    "startMs": 52740,
+    "endMs": 52920,
+    "timestampMs": 52830,
+    "confidence": 0.982
+  },
+  {
+    "text": " labor",
+    "startMs": 52920,
+    "endMs": 53100,
+    "timestampMs": 53010,
+    "confidence": 0.665
+  },
+  {
+    "text": " deep",
+    "startMs": 53100,
+    "endMs": 53380,
+    "timestampMs": 53240,
+    "confidence": 0.971
+  },
+  {
+    "text": " underground.",
+    "startMs": 53380,
+    "endMs": 53940,
+    "timestampMs": 53660,
+    "confidence": 0.991
+  },
+  {
+    "text": " In",
+    "startMs": 53940,
+    "endMs": 54960,
+    "timestampMs": 54450,
+    "confidence": 0.426
+  },
+  {
+    "text": " extreme",
+    "startMs": 54960,
+    "endMs": 55360,
+    "timestampMs": 55160,
+    "confidence": 0.976
+  },
+  {
+    "text": " heat",
+    "startMs": 55360,
+    "endMs": 55680,
+    "timestampMs": 55520,
+    "confidence": 0.999
+  },
+  {
+    "text": " and",
+    "startMs": 55680,
+    "endMs": 55900,
+    "timestampMs": 55790,
+    "confidence": 0.945
+  },
+  {
+    "text": " constant",
+    "startMs": 55900,
+    "endMs": 56240,
+    "timestampMs": 56070,
+    "confidence": 0.995
+  },
+  {
+    "text": " danger,",
+    "startMs": 56240,
+    "endMs": 56620,
+    "timestampMs": 56430,
+    "confidence": 0.999
+  },
+  {
+    "text": " many",
+    "startMs": 57000,
+    "endMs": 57060,
+    "timestampMs": 57030,
+    "confidence": 0.995
+  },
+  {
+    "text": " lost",
+    "startMs": 57060,
+    "endMs": 57340,
+    "timestampMs": 57200,
+    "confidence": 0.997
+  },
+  {
+    "text": " their",
+    "startMs": 57340,
+    "endMs": 57560,
+    "timestampMs": 57450,
+    "confidence": 0.996
+  },
+  {
+    "text": " lives",
+    "startMs": 57560,
+    "endMs": 57780,
+    "timestampMs": 57670,
+    "confidence": 1.0
+  },
+  {
+    "text": " to",
+    "startMs": 57780,
+    "endMs": 58020,
+    "timestampMs": 57900,
+    "confidence": 0.998
+  },
+  {
+    "text": " cave",
+    "startMs": 58020,
+    "endMs": 58200,
+    "timestampMs": 58110,
+    "confidence": 0.563
+  },
+  {
+    "text": " -ins,",
+    "startMs": 58200,
+    "endMs": 58500,
+    "timestampMs": 58350,
+    "confidence": 0.806
+  },
+  {
+    "text": " exhaustion,",
+    "startMs": 58820,
+    "endMs": 59180,
+    "timestampMs": 59000,
+    "confidence": 0.998
+  },
+  {
+    "text": " and",
+    "startMs": 59480,
+    "endMs": 59700,
+    "timestampMs": 59590,
+    "confidence": 0.998
+  },
+  {
+    "text": " deprivation.",
+    "startMs": 59700,
+    "endMs": 60160,
+    "timestampMs": 59930,
+    "confidence": 0.988
+  },
+  {
+    "text": " By",
+    "startMs": 61100,
+    "endMs": 61240,
+    "timestampMs": 61170,
+    "confidence": 0.995
+  },
+  {
+    "text": " the",
+    "startMs": 61240,
+    "endMs": 61400,
+    "timestampMs": 61320,
+    "confidence": 0.999
+  },
+  {
+    "text": " 1960s,",
+    "startMs": 61400,
+    "endMs": 62460,
+    "timestampMs": 61930,
+    "confidence": 0.967
+  },
+  {
+    "text": " Japan",
+    "startMs": 62620,
+    "endMs": 62800,
+    "timestampMs": 62710,
+    "confidence": 0.995
+  },
+  {
+    "text": " shifted",
+    "startMs": 62800,
+    "endMs": 63180,
+    "timestampMs": 62990,
+    "confidence": 0.995
+  },
+  {
+    "text": " away",
+    "startMs": 63180,
+    "endMs": 63400,
+    "timestampMs": 63290,
+    "confidence": 0.999
+  },
+  {
+    "text": " from",
+    "startMs": 63400,
+    "endMs": 63740,
+    "timestampMs": 63570,
+    "confidence": 0.999
+  },
+  {
+    "text": " coal",
+    "startMs": 63740,
+    "endMs": 64040,
+    "timestampMs": 63890,
+    "confidence": 0.23
+  },
+  {
+    "text": " toward",
+    "startMs": 64040,
+    "endMs": 64320,
+    "timestampMs": 64180,
+    "confidence": 0.32
+  },
+  {
+    "text": " oil",
+    "startMs": 64320,
+    "endMs": 64600,
+    "timestampMs": 64460,
+    "confidence": 0.998
+  },
+  {
+    "text": " and",
+    "startMs": 64600,
+    "endMs": 64800,
+    "timestampMs": 64700,
+    "confidence": 0.998
+  },
+  {
+    "text": " imported",
+    "startMs": 64800,
+    "endMs": 65080,
+    "timestampMs": 64940,
+    "confidence": 0.986
+  },
+  {
+    "text": " energy.",
+    "startMs": 65080,
+    "endMs": 65740,
+    "timestampMs": 65410,
+    "confidence": 0.999
+  },
+  {
+    "text": " One",
+    "startMs": 66480,
+    "endMs": 66680,
+    "timestampMs": 66580,
+    "confidence": 0.887
+  },
+  {
+    "text": " by",
+    "startMs": 66680,
+    "endMs": 66900,
+    "timestampMs": 66790,
+    "confidence": 0.929
+  },
+  {
+    "text": " one,",
+    "startMs": 66900,
+    "endMs": 67320,
+    "timestampMs": 67110,
+    "confidence": 0.996
+  },
+  {
+    "text": " coal",
+    "startMs": 67540,
+    "endMs": 67600,
+    "timestampMs": 67570,
+    "confidence": 0.997
+  },
+  {
+    "text": " mines",
+    "startMs": 67600,
+    "endMs": 67940,
+    "timestampMs": 67770,
+    "confidence": 0.982
+  },
+  {
+    "text": " closed,",
+    "startMs": 67940,
+    "endMs": 68460,
+    "timestampMs": 68200,
+    "confidence": 0.998
+  },
+  {
+    "text": " and",
+    "startMs": 68640,
+    "endMs": 68860,
+    "timestampMs": 68750,
+    "confidence": 0.998
+  },
+  {
+    "text": " Hashima's",
+    "startMs": 68860,
+    "endMs": 69640,
+    "timestampMs": 69250,
+    "confidence": 0.567
+  },
+  {
+    "text": " future",
+    "startMs": 69640,
+    "endMs": 69720,
+    "timestampMs": 69680,
+    "confidence": 0.989
+  },
+  {
+    "text": " faded",
+    "startMs": 69640,
+    "endMs": 69960,
+    "timestampMs": 69800,
+    "confidence": 0.966
+  },
+  {
+    "text": " with",
+    "startMs": 69960,
+    "endMs": 70200,
+    "timestampMs": 70080,
+    "confidence": 0.996
+  },
+  {
+    "text": " them.",
+    "startMs": 70200,
+    "endMs": 70700,
+    "timestampMs": 70450,
+    "confidence": 0.999
+  },
+  {
+    "text": " On",
+    "startMs": 71220,
+    "endMs": 71480,
+    "timestampMs": 71350,
+    "confidence": 0.995
+  },
+  {
+    "text": " January",
+    "startMs": 71480,
+    "endMs": 71820,
+    "timestampMs": 71650,
+    "confidence": 0.966
+  },
+  {
+    "text": " 15,",
+    "startMs": 71820,
+    "endMs": 72460,
+    "timestampMs": 72140,
+    "confidence": 0.997
+  },
+  {
+    "text": " 1974,",
+    "startMs": 73400,
+    "endMs": 73560,
+    "timestampMs": 73480,
+    "confidence": 0.997
+  },
+  {
+    "text": " Mitsubishi",
+    "startMs": 74200,
+    "endMs": 74540,
+    "timestampMs": 74370,
+    "confidence": 0.997
+  },
+  {
+    "text": " officially",
+    "startMs": 74540,
+    "endMs": 75080,
+    "timestampMs": 74810,
+    "confidence": 0.995
+  },
+  {
+    "text": " closed",
+    "startMs": 75080,
+    "endMs": 75420,
+    "timestampMs": 75250,
+    "confidence": 0.998
+  },
+  {
+    "text": " the",
+    "startMs": 75420,
+    "endMs": 75640,
+    "timestampMs": 75530,
+    "confidence": 0.998
+  },
+  {
+    "text": " mine.",
+    "startMs": 75640,
+    "endMs": 76020,
+    "timestampMs": 75830,
+    "confidence": 0.969
+  },
+  {
+    "text": " Within",
+    "startMs": 76740,
+    "endMs": 76980,
+    "timestampMs": 76860,
+    "confidence": 0.991
+  },
+  {
+    "text": " three",
+    "startMs": 76980,
+    "endMs": 77360,
+    "timestampMs": 77170,
+    "confidence": 0.891
+  },
+  {
+    "text": " months,",
+    "startMs": 77360,
+    "endMs": 77720,
+    "timestampMs": 77540,
+    "confidence": 1.0
+  },
+  {
+    "text": " by",
+    "startMs": 77940,
+    "endMs": 78140,
+    "timestampMs": 78040,
+    "confidence": 0.996
+  },
+  {
+    "text": " April",
+    "startMs": 78140,
+    "endMs": 78380,
+    "timestampMs": 78260,
+    "confidence": 1.0
+  },
+  {
+    "text": " 20,",
+    "startMs": 78380,
+    "endMs": 78800,
+    "timestampMs": 78590,
+    "confidence": 0.995
+  },
+  {
+    "text": " every",
+    "startMs": 79060,
+    "endMs": 79340,
+    "timestampMs": 79200,
+    "confidence": 0.998
+  },
+  {
+    "text": " resident",
+    "startMs": 79340,
+    "endMs": 79640,
+    "timestampMs": 79490,
+    "confidence": 0.994
+  },
+  {
+    "text": " had",
+    "startMs": 79640,
+    "endMs": 79960,
+    "timestampMs": 79800,
+    "confidence": 0.995
+  },
+  {
+    "text": " boarded",
+    "startMs": 79960,
+    "endMs": 80140,
+    "timestampMs": 80050,
+    "confidence": 0.911
+  },
+  {
+    "text": " the",
+    "startMs": 80140,
+    "endMs": 80400,
+    "timestampMs": 80270,
+    "confidence": 0.997
+  },
+  {
+    "text": " ferry",
+    "startMs": 80400,
+    "endMs": 80620,
+    "timestampMs": 80510,
+    "confidence": 0.963
+  },
+  {
+    "text": " and",
+    "startMs": 80620,
+    "endMs": 80880,
+    "timestampMs": 80750,
+    "confidence": 0.997
+  },
+  {
+    "text": " left",
+    "startMs": 80880,
+    "endMs": 81040,
+    "timestampMs": 80960,
+    "confidence": 0.999
+  },
+  {
+    "text": " the",
+    "startMs": 81040,
+    "endMs": 81260,
+    "timestampMs": 81150,
+    "confidence": 0.999
+  },
+  {
+    "text": " island",
+    "startMs": 81260,
+    "endMs": 81480,
+    "timestampMs": 81370,
+    "confidence": 0.996
+  },
+  {
+    "text": " behind.",
+    "startMs": 81480,
+    "endMs": 82080,
+    "timestampMs": 81780,
+    "confidence": 0.999
+  },
+  {
+    "text": " Without",
+    "startMs": 82080,
+    "endMs": 83060,
+    "timestampMs": 82570,
+    "confidence": 0.803
+  },
+  {
+    "text": " people",
+    "startMs": 83060,
+    "endMs": 83460,
+    "timestampMs": 83260,
+    "confidence": 0.997
+  },
+  {
+    "text": " to",
+    "startMs": 83460,
+    "endMs": 83680,
+    "timestampMs": 83570,
+    "confidence": 0.999
+  },
+  {
+    "text": " maintain",
+    "startMs": 83680,
+    "endMs": 84020,
+    "timestampMs": 83850,
+    "confidence": 0.998
+  },
+  {
+    "text": " it,",
+    "startMs": 84020,
+    "endMs": 84420,
+    "timestampMs": 84220,
+    "confidence": 0.998
+  },
+  {
+    "text": " decades",
+    "startMs": 84600,
+    "endMs": 84760,
+    "timestampMs": 84680,
+    "confidence": 0.994
+  },
+  {
+    "text": " of",
+    "startMs": 84760,
+    "endMs": 85020,
+    "timestampMs": 84890,
+    "confidence": 0.998
+  },
+  {
+    "text": " typhoons",
+    "startMs": 85020,
+    "endMs": 85460,
+    "timestampMs": 85240,
+    "confidence": 0.925
+  },
+  {
+    "text": " and",
+    "startMs": 85460,
+    "endMs": 85860,
+    "timestampMs": 85660,
+    "confidence": 0.996
+  },
+  {
+    "text": " salt",
+    "startMs": 85860,
+    "endMs": 86020,
+    "timestampMs": 85940,
+    "confidence": 0.929
+  },
+  {
+    "text": " spray",
+    "startMs": 86020,
+    "endMs": 86300,
+    "timestampMs": 86160,
+    "confidence": 0.885
+  },
+  {
+    "text": " broke",
+    "startMs": 86300,
+    "endMs": 86560,
+    "timestampMs": 86430,
+    "confidence": 0.953
+  },
+  {
+    "text": " windows,",
+    "startMs": 86560,
+    "endMs": 86960,
+    "timestampMs": 86760,
+    "confidence": 0.996
+  },
+  {
+    "text": " stripped",
+    "startMs": 87360,
+    "endMs": 87660,
+    "timestampMs": 87510,
+    "confidence": 0.965
+  },
+  {
+    "text": " concrete,",
+    "startMs": 87660,
+    "endMs": 88180,
+    "timestampMs": 87920,
+    "confidence": 0.999
+  },
+  {
+    "text": " and",
+    "startMs": 88420,
+    "endMs": 88580,
+    "timestampMs": 88500,
+    "confidence": 0.998
+  },
+  {
+    "text": " rusted",
+    "startMs": 88580,
+    "endMs": 88900,
+    "timestampMs": 88740,
+    "confidence": 0.734
+  },
+  {
+    "text": " steel.",
+    "startMs": 88900,
+    "endMs": 89460,
+    "timestampMs": 89180,
+    "confidence": 0.991
+  },
+  {
+    "text": " Wild",
+    "startMs": 90220,
+    "endMs": 90520,
+    "timestampMs": 90370,
+    "confidence": 0.928
+  },
+  {
+    "text": " grasses",
+    "startMs": 90520,
+    "endMs": 90980,
+    "timestampMs": 90750,
+    "confidence": 0.959
+  },
+  {
+    "text": " and",
+    "startMs": 90980,
+    "endMs": 91220,
+    "timestampMs": 91100,
+    "confidence": 0.995
+  },
+  {
+    "text": " coastal",
+    "startMs": 91220,
+    "endMs": 91540,
+    "timestampMs": 91380,
+    "confidence": 0.982
+  },
+  {
+    "text": " shrubs",
+    "startMs": 91540,
+    "endMs": 91860,
+    "timestampMs": 91700,
+    "confidence": 0.988
+  },
+  {
+    "text": " slowly",
+    "startMs": 91860,
+    "endMs": 92320,
+    "timestampMs": 92090,
+    "confidence": 0.997
+  },
+  {
+    "text": " crept",
+    "startMs": 92320,
+    "endMs": 92520,
+    "timestampMs": 92420,
+    "confidence": 0.99
+  },
+  {
+    "text": " across",
+    "startMs": 92520,
+    "endMs": 92960,
+    "timestampMs": 92740,
+    "confidence": 0.999
+  },
+  {
+    "text": " empty",
+    "startMs": 92960,
+    "endMs": 93220,
+    "timestampMs": 93090,
+    "confidence": 0.989
+  },
+  {
+    "text": " courtyards",
+    "startMs": 93220,
+    "endMs": 93640,
+    "timestampMs": 93430,
+    "confidence": 0.957
+  },
+  {
+    "text": " and",
+    "startMs": 93640,
+    "endMs": 93900,
+    "timestampMs": 93770,
+    "confidence": 0.997
+  },
+  {
+    "text": " rooftops.",
+    "startMs": 93900,
+    "endMs": 94620,
+    "timestampMs": 94260,
+    "confidence": 0.993
+  },
+  {
+    "text": " In",
+    "startMs": 95400,
+    "endMs": 95540,
+    "timestampMs": 95470,
+    "confidence": 0.996
+  },
+  {
+    "text": " July",
+    "startMs": 95540,
+    "endMs": 95840,
+    "timestampMs": 95690,
+    "confidence": 0.998
+  },
+  {
+    "text": " 2015,",
+    "startMs": 95840,
+    "endMs": 96680,
+    "timestampMs": 96260,
+    "confidence": 0.985
+  },
+  {
+    "text": " Hashima",
+    "startMs": 97180,
+    "endMs": 97520,
+    "timestampMs": 97350,
+    "confidence": 0.589
+  },
+  {
+    "text": " was",
+    "startMs": 97520,
+    "endMs": 97760,
+    "timestampMs": 97640,
+    "confidence": 0.999
+  },
+  {
+    "text": " inscribed",
+    "startMs": 97760,
+    "endMs": 98080,
+    "timestampMs": 97920,
+    "confidence": 0.977
+  },
+  {
+    "text": " as",
+    "startMs": 98080,
+    "endMs": 98380,
+    "timestampMs": 98230,
+    "confidence": 0.997
+  },
+  {
+    "text": " a",
+    "startMs": 98380,
+    "endMs": 98460,
+    "timestampMs": 98420,
+    "confidence": 0.976
+  },
+  {
+    "text": " UNESCO",
+    "startMs": 98460,
+    "endMs": 98780,
+    "timestampMs": 98620,
+    "confidence": 0.997
+  },
+  {
+    "text": " World",
+    "startMs": 98780,
+    "endMs": 99200,
+    "timestampMs": 98990,
+    "confidence": 0.978
+  },
+  {
+    "text": " Heritage",
+    "startMs": 99200,
+    "endMs": 99540,
+    "timestampMs": 99370,
+    "confidence": 0.991
+  },
+  {
+    "text": " Site",
+    "startMs": 99540,
+    "endMs": 99820,
+    "timestampMs": 99680,
+    "confidence": 0.851
+  },
+  {
+    "text": " as",
+    "startMs": 99820,
+    "endMs": 100060,
+    "timestampMs": 99940,
+    "confidence": 0.992
+  },
+  {
+    "text": " part",
+    "startMs": 100060,
+    "endMs": 100220,
+    "timestampMs": 100140,
+    "confidence": 0.99
+  },
+  {
+    "text": " of",
+    "startMs": 100220,
+    "endMs": 100400,
+    "timestampMs": 100310,
+    "confidence": 0.999
+  },
+  {
+    "text": " Japan's",
+    "startMs": 100400,
+    "endMs": 100840,
+    "timestampMs": 100620,
+    "confidence": 0.994
+  },
+  {
+    "text": " major",
+    "startMs": 100840,
+    "endMs": 101100,
+    "timestampMs": 100970,
+    "confidence": 0.372
+  },
+  {
+    "text": " industrial",
+    "startMs": 101100,
+    "endMs": 101600,
+    "timestampMs": 101350,
+    "confidence": 0.902
+  },
+  {
+    "text": " revolution.",
+    "startMs": 101600,
+    "endMs": 102160,
+    "timestampMs": 101880,
+    "confidence": 0.996
+  },
+  {
+    "text": " Today,",
+    "startMs": 102160,
+    "endMs": 103300,
+    "timestampMs": 102730,
+    "confidence": 0.935
+  },
+  {
+    "text": " it",
+    "startMs": 103640,
+    "endMs": 103840,
+    "timestampMs": 103740,
+    "confidence": 0.972
+  },
+  {
+    "text": " stands",
+    "startMs": 103840,
+    "endMs": 104140,
+    "timestampMs": 103990,
+    "confidence": 0.993
+  },
+  {
+    "text": " silent",
+    "startMs": 104140,
+    "endMs": 104460,
+    "timestampMs": 104300,
+    "confidence": 0.998
+  },
+  {
+    "text": " in",
+    "startMs": 104460,
+    "endMs": 104680,
+    "timestampMs": 104570,
+    "confidence": 0.994
+  },
+  {
+    "text": " the",
+    "startMs": 104680,
+    "endMs": 104820,
+    "timestampMs": 104750,
+    "confidence": 0.967
+  },
+  {
+    "text": " sea,",
+    "startMs": 104820,
+    "endMs": 105300,
+    "timestampMs": 105060,
+    "confidence": 0.947
+  },
+  {
+    "text": " a",
+    "startMs": 105420,
+    "endMs": 105480,
+    "timestampMs": 105450,
+    "confidence": 0.757
+  },
+  {
+    "text": " monument",
+    "startMs": 105480,
+    "endMs": 105720,
+    "timestampMs": 105600,
+    "confidence": 0.998
+  },
+  {
+    "text": " to",
+    "startMs": 105720,
+    "endMs": 106040,
+    "timestampMs": 105880,
+    "confidence": 0.998
+  },
+  {
+    "text": " human",
+    "startMs": 106040,
+    "endMs": 106220,
+    "timestampMs": 106130,
+    "confidence": 0.995
+  },
+  {
+    "text": " ambition,",
+    "startMs": 106220,
+    "endMs": 106680,
+    "timestampMs": 106450,
+    "confidence": 0.993
+  },
+  {
+    "text": " hardship,",
+    "startMs": 107140,
+    "endMs": 107320,
+    "timestampMs": 107230,
+    "confidence": 0.996
+  },
+  {
+    "text": " and",
+    "startMs": 107700,
+    "endMs": 107880,
+    "timestampMs": 107790,
+    "confidence": 0.996
+  },
+  {
+    "text": " memory.",
+    "startMs": 107880,
+    "endMs": 108240,
+    "timestampMs": 108060,
+    "confidence": 0.999
+  }
+]

@@ -8,3 +8,4 @@ __pycache__/
 *.pyc
 .remotion/
 public/pripyat/audio/master-mix.wav
+public/hashima/audio/master-mix.wav
