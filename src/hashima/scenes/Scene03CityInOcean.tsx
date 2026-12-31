@@ -18,8 +18,8 @@ const CAPTIONS = captionsRaw as WordCaption[];
 // Inspired by ref-03 & ref-05: dense thriving city in the ocean at its 1959 peak (5,259 residents)
 const CAMERA: CameraKeyframe[] = [
   {time: 0, position: [12, 36, 92], lookAt: [-6, 9.5, 2], fov: 39},
-  {time: 9, position: [-2, 31, 78], lookAt: [-5, 10.0, 1], fov: 38},
-  {time: 18, position: [-18, 26, 68], lookAt: [-2, 10.2, 0], fov: 37},
+  {time: 11.0, position: [-2, 31, 78], lookAt: [-5, 10.0, 1], fov: 38},
+  {time: 22.0, position: [-18, 26, 68], lookAt: [-2, 10.2, 0], fov: 37},
 ];
 
 export const Scene03CityInOcean: React.FC<{standalone?: boolean}> = ({standalone = true}) => (

@@ -77,7 +77,7 @@ export const HashimaFullDocumentary: React.FC = () => {
       <Sequence from={HASHIMA_SCENES[4].startFrame} durationInFrames={HASHIMA_SCENES[4].durationFrames}>
         <Audio src={staticFile('hashima/audio/sfx/coastal-wind.wav')} volume={0.11} loop />
       </Sequence>
-      <Sequence from={HASHIMA_SCENES[5].startFrame + 45} durationInFrames={240}>
+      <Sequence from={HASHIMA_SCENES[5].startFrame + 36} durationInFrames={240}>
         <Audio src={staticFile('hashima/audio/sfx/ferry-horn.wav')} volume={0.22} />
       </Sequence>
       <Sequence from={HASHIMA_SCENES[6].startFrame} durationInFrames={HASHIMA_SCENES[6].durationFrames + HASHIMA_SCENES[7].durationFrames}>

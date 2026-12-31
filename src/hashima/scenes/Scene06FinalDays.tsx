@@ -22,8 +22,8 @@ const CAPTIONS = captionsRaw as WordCaption[];
 // Inspired by ref-06: somber departure along the towering slanted concrete seawall toward the ferry
 const CAMERA: CameraKeyframe[] = [
   {time: 0, position: [-22, 8.8, 30], lookAt: [4.5, 5.2, -2], fov: 40},
-  {time: 7.5, position: [-16, 8.2, 25], lookAt: [5.0, 5.0, -2], fov: 39},
-  {time: 15, position: [-10, 7.6, 22], lookAt: [5.5, 4.9, -3], fov: 38},
+  {time: 6.1, position: [-16, 8.2, 25], lookAt: [5.0, 5.0, -2], fov: 39},
+  {time: 12.2, position: [-10, 7.6, 22], lookAt: [5.5, 4.9, -3], fov: 38},
 ];
 
 export const Scene06FinalDays: React.FC<{standalone?: boolean}> = ({standalone = true}) => {

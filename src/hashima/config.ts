@@ -23,7 +23,7 @@ export const HASHIMA_VIDEO = {
   totalFrames: 130 * 30, // 3900 frames
 } as const;
 
-export const HASHIMA_NARRATION_OFFSET_SEC = 2.0;
+export const HASHIMA_NARRATION_OFFSET_SEC = 0.5;
 
 export interface HashimaSceneSpec {
   id: string;
@@ -46,7 +46,7 @@ const RAW_SCENES = [
     number: 1,
     title: 'Hashima Island (Gunkanjima)',
     subtitle: '15 km Off Nagasaki, Japan • East China Sea',
-    durationSec: 14, // 0:00–0:14 (420f)
+    durationSec: 17.9, // 0.0-17.9s (537f) — "Hashima Island... nickname Battleship Island." (0.50-17.48s)
     previewSec: 6.5,
   },
   {
@@ -55,35 +55,35 @@ const RAW_SCENES = [
     number: 2,
     title: 'Discovery of Coal',
     subtitle: '1890 • Mitsubishi Undersea Coal Mine',
-    durationSec: 16, // 0:14–0:30 (480f)
-    previewSec: 7.5,
+    durationSec: 13.0, // 17.9-30.9s (390f) — "In 1890, Mitsubishi... industrial community." (18.28-30.50s)
+    previewSec: 5.5,
   },
   {
     id: 'hashima-03',
     compositionId: 'Hashima-Scene-03-CityInOcean',
     number: 3,
     title: 'A City in the Ocean',
-    subtitle: '1959 Peak • 5,259 Residents on 6.3 Hectares',
-    durationSec: 18, // 0:30–0:48 (540f)
-    previewSec: 8.5,
+    subtitle: 'Over 5,000 Residents • Crowded Island City',
+    durationSec: 22.0, // 30.9-52.9s (660f) — "As mining expanded... surrounded by ocean." (31.26-52.36s)
+    previewSec: 11.0,
   },
   {
     id: 'hashima-04',
     compositionId: 'Hashima-Scene-04-DifficultHistory',
     number: 4,
     title: 'The Difficult History',
-    subtitle: '1930s–1945 • Forced Labour & Harsh Conditions',
-    durationSec: 17, // 0:48–1:05 (510f)
-    previewSec: 8.0,
+    subtitle: 'World War II • Forced Labour & Harsh Conditions',
+    durationSec: 16.2, // 52.9-69.1s (486f) — "But this prosperity... Hashima's history." (53.34-68.74s)
+    previewSec: 7.5,
   },
   {
     id: 'hashima-05',
     compositionId: 'Hashima-Scene-05-BeginningOfEnd',
     number: 5,
     title: 'The Beginning of the End',
-    subtitle: '1960s • Japan Shifts from Coal to Oil',
-    durationSec: 14, // 1:05–1:19 (420f)
-    previewSec: 6.5,
+    subtitle: 'Post-War Shift • From Coal Towards Oil',
+    durationSec: 7.7, // 69.1-76.8s (231f) — "After the war... towards oil." (69.46-76.42s)
+    previewSec: 3.8,
   },
   {
     id: 'hashima-06',
@@ -91,26 +91,26 @@ const RAW_SCENES = [
     number: 6,
     title: 'The Final Days',
     subtitle: 'January 15, 1974 • Mine Closure & Departure',
-    durationSec: 15, // 1:19–1:34 (450f)
-    previewSec: 7.0,
+    durationSec: 12.2, // 76.8-89.0s (366f) — "On January 15, 1974... deserted." (77.10-88.46s)
+    previewSec: 5.5,
   },
   {
     id: 'hashima-07',
     compositionId: 'Hashima-Scene-07-NatureTakesOver',
     number: 7,
     title: 'Nature Takes Over',
-    subtitle: 'Decades of Salt Spray, Typhoons & Decay',
-    durationSec: 17, // 1:34–1:51 (510f)
-    previewSec: 8.0,
+    subtitle: 'Decades of Wind, Rain & Saltwater',
+    durationSec: 11.5, // 89.0-100.5s (345f) — "For decades... parts of the island." (89.38-99.88s)
+    previewSec: 5.5,
   },
   {
     id: 'hashima-08',
     compositionId: 'Hashima-Scene-08-ForgottenIsland',
     number: 8,
     title: 'The Forgotten Island',
-    subtitle: 'UNESCO World Heritage Site • Inscribed July 2015',
-    durationSec: 19, // 1:51–2:10 (570f)
-    previewSec: 9.0,
+    subtitle: 'UNESCO World Heritage Site • Inscribed 2015',
+    durationSec: 29.5, // 100.5-130.0s (885f) — "In 2015... never be forgotten." (100.80-128.78s) + 1.22s hold
+    previewSec: 10.0,
   },
 ] as const;
 

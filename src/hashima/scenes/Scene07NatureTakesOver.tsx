@@ -16,8 +16,8 @@ const CAPTIONS = captionsRaw as WordCaption[];
 // Inspired by ref-07: dramatic upward courtyard view inside abandoned Building 65 with overgrown weeds
 const CAMERA: CameraKeyframe[] = [
   {time: 0, position: [0.4, 2.85, 13.8], lookAt: [-0.2, 12.2, -10.5], fov: 62},
-  {time: 8.5, position: [0.1, 3.05, 11.4], lookAt: [0.0, 13.0, -11.5], fov: 60},
-  {time: 17, position: [-0.3, 3.25, 9.5], lookAt: [0.2, 13.8, -12.0], fov: 58},
+  {time: 5.75, position: [0.1, 3.05, 11.4], lookAt: [0.0, 13.0, -11.5], fov: 60},
+  {time: 11.5, position: [-0.3, 3.25, 9.5], lookAt: [0.2, 13.8, -12.0], fov: 58},
 ];
 
 export const Scene07NatureTakesOver: React.FC<{standalone?: boolean}> = ({standalone = true}) => {

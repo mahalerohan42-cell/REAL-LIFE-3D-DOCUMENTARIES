@@ -17,8 +17,8 @@ const CAPTIONS = captionsRaw as WordCaption[];
 // Inspired by ref-04: deep undersea arched steel-ribbed coal mine tunnel & man-riding rail car
 const CAMERA: CameraKeyframe[] = [
   {time: 0, position: [-0.85, 1.85, 12.8], lookAt: [0.35, 1.55, -8.0], fov: 42},
-  {time: 8.5, position: [-0.55, 1.78, 10.2], lookAt: [0.45, 1.50, -9.0], fov: 41},
-  {time: 17, position: [-0.25, 1.72, 7.8], lookAt: [0.5, 1.48, -10.0], fov: 40},
+  {time: 8.1, position: [-0.55, 1.78, 10.2], lookAt: [0.45, 1.50, -9.0], fov: 41},
+  {time: 16.2, position: [-0.25, 1.72, 7.8], lookAt: [0.5, 1.48, -10.0], fov: 40},
 ];
 
 export const Scene04DifficultHistory: React.FC<{standalone?: boolean}> = ({standalone = true}) => {

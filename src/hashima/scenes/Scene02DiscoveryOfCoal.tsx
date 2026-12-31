@@ -20,8 +20,8 @@ const CAPTIONS = captionsRaw as WordCaption[];
 // Inspired by ref-02: 1890s–early industrial coal-loading dock, cranes, steam chimney & harbor boats
 const CAMERA: CameraKeyframe[] = [
   {time: 0, position: [-26, 6.2, 34], lookAt: [2, 5.2, -4], fov: 38},
-  {time: 8, position: [-18, 5.4, 27], lookAt: [3, 5.5, -5], fov: 37},
-  {time: 16, position: [-10, 4.8, 22], lookAt: [4, 5.6, -5], fov: 36},
+  {time: 6.5, position: [-18, 5.4, 27], lookAt: [3, 5.5, -5], fov: 37},
+  {time: 13.0, position: [-10, 4.8, 22], lookAt: [4, 5.6, -5], fov: 36},
 ];
 
 export const Scene02DiscoveryOfCoal: React.FC<{standalone?: boolean}> = ({standalone = true}) => {

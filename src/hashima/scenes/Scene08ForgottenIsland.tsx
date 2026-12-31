@@ -12,8 +12,8 @@ const CAPTIONS = captionsRaw as WordCaption[];
 // Inspired by ref-08: dramatic sunset aerial looking down the length of the battleship island
 const CAMERA: CameraKeyframe[] = [
   {time: 0, position: [-106, 26, 24], lookAt: [4, 7.5, 0], fov: 39},
-  {time: 9.5, position: [-118, 29, 16], lookAt: [2, 8.0, 0], fov: 40},
-  {time: 19, position: [-132, 33, 8], lookAt: [0, 8.5, 0], fov: 41},
+  {time: 14.75, position: [-118, 29, 16], lookAt: [2, 8.0, 0], fov: 40},
+  {time: 29.5, position: [-132, 33, 8], lookAt: [0, 8.5, 0], fov: 41},
 ];
 
 export const Scene08ForgottenIsland: React.FC<{standalone?: boolean}> = ({standalone = true}) => (
@@ -58,7 +58,7 @@ export const HashimaClosingTitle: React.FC = () => (
     kicker="UNESCO WORLD HERITAGE SITE • JULY 2015"
     title="Hashima Island"
     subtitle="The Forgotten Island • Nagasaki, Japan"
-    startSec={11.5}
-    durationSec={6.5}
+    startSec={21.0}
+    durationSec={8.0}
   />
 );

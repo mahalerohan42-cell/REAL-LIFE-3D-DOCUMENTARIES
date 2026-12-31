@@ -11,8 +11,8 @@ const CAPTIONS = captionsRaw as WordCaption[];
 // Inspired by ref-01: iconic battleship ("Gunkanjima") side-profile silhouette rising from the sea
 const CAMERA: CameraKeyframe[] = [
   {time: 0, position: [-32, 14.5, 128], lookAt: [2, 9.0, 0], fov: 36},
-  {time: 7, position: [-16, 12.2, 108], lookAt: [2, 9.5, 0], fov: 36},
-  {time: 14, position: [4, 10.5, 94], lookAt: [1, 10.0, 0], fov: 37},
+  {time: 8.95, position: [-16, 12.2, 108], lookAt: [2, 9.5, 0], fov: 36},
+  {time: 17.9, position: [4, 10.5, 94], lookAt: [1, 10.0, 0], fov: 37},
 ];
 
 export const Scene01IslandInSea: React.FC<{standalone?: boolean}> = ({standalone = true}) => (

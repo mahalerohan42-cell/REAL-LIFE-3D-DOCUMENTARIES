@@ -11,8 +11,8 @@ const CAPTIONS = captionsRaw as WordCaption[];
 // Inspired by ref-03: overcast fading industrial silhouette in the late 1960s
 const CAMERA: CameraKeyframe[] = [
   {time: 0, position: [44, 15.5, 86], lookAt: [2, 9.5, -2], fov: 38},
-  {time: 7, position: [52, 17.5, 98], lookAt: [1, 9.5, -2], fov: 39},
-  {time: 14, position: [60, 19.5, 112], lookAt: [0, 9.2, -1], fov: 40},
+  {time: 3.85, position: [52, 17.5, 98], lookAt: [1, 9.5, -2], fov: 39},
+  {time: 7.7, position: [60, 19.5, 112], lookAt: [0, 9.2, -1], fov: 40},
 ];
 
 export const Scene05BeginningOfEnd: React.FC<{standalone?: boolean}> = ({standalone = true}) => (
